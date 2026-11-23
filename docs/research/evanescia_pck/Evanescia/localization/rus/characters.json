@@ -1,0 +1,17 @@
+{
+  "EVANESCIA-EVANESCIA_CHARACTER.title": "Эванесса",
+  "EVANESCIA-EVANESCIA_CHARACTER.titleObject": "Эванесса",
+  "EVANESCIA-EVANESCIA_CHARACTER.description": "Прирождённая 2D-богиня, вечная старшеклассница.",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounSubject": "она",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounObject": "её",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounPossessive": "её",
+  "EVANESCIA-EVANESCIA_CHARACTER.possessiveAdjective": "её",
+  "EVANESCIA-EVANESCIA_CHARACTER.aromaPrinciple": "(заглушка) В воздухе витает слабый запах тлеющих углей.",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierTitle": "Карты Эванессы",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierDescription": "Карты Эванессы теперь появляются в наградах и магазинах.",
+  "EVANESCIA-EVANESCIA_CHARACTER.eventDeathPrevention": "(заглушка) Эванесса не намерена пасть здесь.",
+  "EVANESCIA-EVANESCIA_CHARACTER.goldMonologue": "(заглушка) Эти монеты... могут пригодиться.",
+  "EVANESCIA-EVANESCIA_CHARACTER.unlockText": "(заглушка) Открыть Эванессу.",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.alive.endTurnPing": "(заглушка) Ещё не всё!",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.dead.endTurnPing": "..."
+}

@@ -1,0 +1,52 @@
+﻿{
+  "TargetCharacter": "SiCharacter",
+  "Resolution": 1536,
+  "ViewportAspect": 2.0,
+  "HideFxParts": true,
+  "BlendSeconds": 0.2,
+  "PoseTransition": true,
+  "AttackComboWindow": 1.2,
+  "AttackSegmentBlend": 0.08,
+  "AttackFromTrigger": false,
+  "EnableVoice": true,
+  "VoiceVolume": 0.7,
+  "CameraPadding": 2.6,
+  "CameraLift": 1.0,
+  "FollowMotion": true,
+  "Outline": true,
+  "PosterizeLevels": 0,
+  "FacingYawDegrees": 90,
+  "Scale": 0.85,
+  "VerticalOffset": 0.0,
+  "HideVanillaBody": true,
+
+  "Ramp": false,
+  "RampShift": 0.0,
+  "Flat": false,
+  "Stylized": false,
+  "StylizedShadeLow": 0.89,
+  "StylizedRim": 0.10,
+
+  "Toon": false,
+  "ToonShadowThreshold": 0.34,
+  "ToonRim": 0.32,
+
+  "PbrRoughness": 1.0,
+  "PbrSpecular": 0.0,
+  "PbrMetallic": 0.0,
+  "AlbedoScale": 0.82,
+
+  "AmbientEnergy": 0.35,
+  "KeyLightEnergy": 0.8,
+  "FillLightEnergy": 0.2,
+  "Exposure": 0.9,
+  "Brightness": 0.98,
+  "Contrast": 1.06,
+  "Saturation": 1.05
+}
+
+
+
+
+
+

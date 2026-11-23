@@ -1,0 +1,30 @@
+打击|SiStrike|attack|basic|1|AnyEnemy|
+防御|SiDefend|skill|basic|1|Self|
+封印|SiSeal|skill|basic|0|AnyEnemy|造成{Damage:diff()}点伤害。<br>消耗1张[gold]息壤[/gold]。<br>给予{VulnerablePower:diff()}层[gold]易伤[/gold]。<br>给予{WeakPower:diff()}层[gold]虚弱[/gold]。
+天有洪炉|SiFurnace|skill|basic|1|Self|
+小憩|SiRest|skill|common|1|Self|
+当烫则烫|SiDust|attack|common|1|AnyEnemy|
+向渊行|SiAbyssWalk|attack|uncommon|1|AnyEnemy|造成{Damage:diff()}点伤害。<br>本回合内每消耗1张[gold]息壤[/gold]，就额外攻击1次。
+息壤爆发|SiBurst|attack|common|1|AnyEnemy|
+禁区|SiForbiddenZone|power|uncommon|1|Self|
+宏桥|SiGrandBridge|skill|uncommon|1|Self|获得{Block:diff()}点[gold]格挡[/gold]。<br>如果你在本回合[gold]消耗[/gold]过[gold]息壤[/gold]，则额外获得{Block:diff()}点[gold]格挡[/gold]。
+喷涌|SiXirangForge|power|uncommon|2|Self|每回合开始时，将{PerTurn:diff()}张[gold]息壤[/gold]加入手牌。
+丹青不渝|SiUnfading|power|rare|0|Self|将{Xirang:diff()}张[gold]息壤[/gold]加入手牌。<br>获得{Energy:energyIcons()}。<br>抽{Cards:diff()}张牌。
+壤镜|SiMirror|skill|rare|1|Self|复制手牌中所有[gold]息壤[/gold]。<br>复制品具有[gold]消耗[/gold]和[gold]虚无[/gold]。
+伏龙|SiDragon|skill|rare|1|AnyEnemy|将手牌中1张[gold]息壤[/gold]置于目标敌人身上。<br>2回合后破体，对该敌人造成[D]点伤害，其它敌人受到其一半伤害。<br>若该敌人先死，立即破体。
+镇渊|SiQuell|attack|rare|2|AllEnemies|消耗手牌中所有的[gold]息壤[/gold]。<br>每消耗1张，对所有敌人造成8点伤害。
+净水节点|SiCleanseNode|skill|uncommon|1|Self|将抽牌堆的{Cards:diff()}张牌变为[gold]息壤[/gold]。
+巨兽心脏|SiBeastHeart|power|uncommon|1|Self|回合结束时，手牌中每有1张[gold]息壤[/gold]，获得{BlockPerXirang:diff()}点[gold]格挡[/gold]。
+壤崩|SiCollapse|attack|common|1|AllEnemies|对所有敌人造成{Damage:diff()}点伤害。<br>本场战斗每消耗过2张[gold]息壤[/gold]，就额外攻击1次（最多额外2次）。
+枢转|SiPivot|skill|common|0|Self|消耗1张[gold]息壤[/gold]。<br>获得{Energy:energyIcons()}。
+存禄|SiFortune|power|common|1|Self|回合开始时，获得 2 + 层数 点格挡。
+用奇|SiStratagem|power|uncommon|1|Self|每打出 1 张攻击牌，对随机敌人造成 1 + 层数 点伤害。
+解燥|SiQuench|power|uncommon|1|Self|回合开始时，可消耗手牌中 1 张[gold]状态[/gold]或[gold]诅咒[/gold]牌；每次消耗获得 3 点格挡。
+行度|SiCadence|power|rare|2|Self|回合结束时，对所有敌人造成 1 + 层数 点伤害。
+点睛之笔|SiBrushTip|skill|uncommon|1|Self|使最新打出的[gold]化物[/gold]获得1点化物层数。
+泼墨成雨|SiInkDownpour|skill|rare|2|Self|使场上所有[gold]化物[/gold]各获得3点化物层数。
+画中争锋|SiContest|skill|uncommon|0|Self|消耗1张[gold]息壤[/gold]。<br>随机1个化物获得3层（升级4层）。
+墨涌|SiInkSurge|attack|common|1|AllEnemies|对所有敌人造成 8 点伤害；场上每有 1 个化物，额外造成 4 点伤害。
+墨阵|SiInkArray|skill|common|1|Self|获得 6 点格挡；场上每有 1 个化物，额外获得 3 点格挡。
+灌壤|SiSoilPour|attack|common|1|AnyEnemy|造成 11 点伤害。将 1 张息壤加入手牌。
+息壤|SiXirang|skill|token|0|Self|

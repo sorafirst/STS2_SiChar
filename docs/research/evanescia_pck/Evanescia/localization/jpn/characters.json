@@ -1,0 +1,17 @@
+{
+  "EVANESCIA-EVANESCIA_CHARACTER.title": "緋英",
+  "EVANESCIA-EVANESCIA_CHARACTER.titleObject": "緋英",
+  "EVANESCIA-EVANESCIA_CHARACTER.description": "生まれながらの二次元聖体、永遠の女子高生。",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounSubject": "彼女",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounObject": "彼女",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounPossessive": "彼女の",
+  "EVANESCIA-EVANESCIA_CHARACTER.possessiveAdjective": "彼女の",
+  "EVANESCIA-EVANESCIA_CHARACTER.aromaPrinciple": "（仮）空気にはほのかに灼けた燼の匂いが残っている。",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierTitle": "緋英のカード",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierDescription": "緋英のカードが報酬とショップに出現するようになる。",
+  "EVANESCIA-EVANESCIA_CHARACTER.eventDeathPrevention": "（仮）緋英はここで倒れはしない。",
+  "EVANESCIA-EVANESCIA_CHARACTER.goldMonologue": "（仮）このお金……何かに使えるかも。",
+  "EVANESCIA-EVANESCIA_CHARACTER.unlockText": "（仮）緋英を解放する。",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.alive.endTurnPing": "（仮）まだ終わってないよ。",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.dead.endTurnPing": "……"
+}

@@ -1,0 +1,34 @@
+{
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.title": "尺剑",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.description": "解锁[color=#B07BE0]阿哈时刻[/color] | [color=#4FC3F7]助攻[/color] | [color=#F2C14E]命座[/color]\n战斗开始时，获得[blue]3[/blue]点[color=#FF6FB5]好活当赏[/color]。\n[color=#B07BE0]阿哈时刻[/color]发动时，获得[blue]1[/blue]点能量。\n你的回合结束时，每持有[blue]3[/blue]点[color=#B07BE0]笑点[/color]，获得[blue]1[/blue]点格挡。",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.title": "尺剑·强化",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.description": "解锁[color=#B07BE0]阿哈时刻[/color] | [color=#4FC3F7]助攻[/color] | [color=#F2C14E]命座[/color]\n战斗开始时，获得[blue]9[/blue]点[color=#FF6FB5]好活当赏[/color]。\n[color=#B07BE0]阿哈时刻[/color]发动时，获得[blue]2[/blue]点能量。\n你的回合结束时，每持有[blue]2[/blue]点[color=#B07BE0]笑点[/color]，获得[blue]1[/blue]点格挡。",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.title": "E1·故乡，为祈福起舞",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.description": "你的[color=#FF6FB5]欢愉伤害[/color]提高[blue]15[/blue]%。\n你造成[color=#FF6FB5]欢愉伤害[/color]时，获得[blue]2[/blue]点格挡。",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.title": "E2·遥途，求长开不谢",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.description": "[color=#4FC3F7]狐狸老师[/color]发出的援助牌将以强化形态出现。\n[color=#B07BE0]阿哈时刻[/color]后，获得{energyPrefix:energyIcons(1)}。",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.title": "E3·尺剑，吞赤月妖邪",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.description": "你[gold]发现[/gold]的牌将以强化形态出现。\n每次[gold]发现[/gold]牌后，有[blue]20[/blue]%几率使[color=#B07BE0]阿哈进度[/color]增加[blue]1[/blue]格。",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.title": "E4·花田，遭恶徒摘落",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.description": "你的回合开始时，获得[blue]5[/blue]点[color=#B07BE0]笑点[/color]。",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.title": "E5·乐园，见悲喜苦乐",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.description": "[color=#B07BE0]阿哈时刻[/color]的伤害改为命中所有敌人。\n触发[color=#B07BE0]阿哈时刻[/color]所需的进度减少[blue]1[/blue]。",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.title": "E6·少女，见浮生入梦",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.description": "你的[color=#FF6FB5]好活当赏[/color]持续时间增加[blue]1[/blue]回合。\n你的[color=#FF6FB5]好活当赏[/color]改为每[blue]2[/blue]点使[color=#FF6FB5]欢愉伤害[/color]提高[blue]1[/blue]。",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.flavor": "[red]这个遗物的细节将在未来揭晓……[/red]",
+
+  "SEA_GLASS.EVANESCIA-EVANESCIA_CHARACTER.title": "绯英玻璃"
+}

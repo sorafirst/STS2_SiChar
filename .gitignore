@@ -1,0 +1,39 @@
+# ---- 构建产物 / 大二进制（不进版本库）----
+dist/
+*.pck
+*.pck.bak*
+*.zip
+*.bak
+*.bak-*
+
+# ---- 工具与外部资源 ----
+.tools/
+.tmp_*/
+tmp/
+_decomp_*/
+_backup/
+_archive/
+ModUploader-win-x64/
+screenshots/
+webui/
+
+# ---- 美术/音频源文件（体积大，单独放素材库）----
+素材库/
+*.blend
+*.mp4
+*.mov
+*.otf
+*.ttf
+
+# ---- Godot 导入缓存 ----
+mods_src/GodotSiChar/.godot/
+
+# ---- 3D 素材（89 MB，单独归档；打包时从 mods/SiChar 拷贝）----
+mods_src/ModSiChar/assets3d/
+
+# ---- 构建中间产物 ----
+mods_src/ModSiChar/bin/
+mods_src/ModSiChar/obj/
+
+# ---- 临时脚本 ----
+tools_tmp/

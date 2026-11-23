@@ -1,0 +1,17 @@
+{
+  "EVANESCIA-EVANESCIA_CHARACTER.title": "에바네시아",
+  "EVANESCIA-EVANESCIA_CHARACTER.titleObject": "에바네시아",
+  "EVANESCIA-EVANESCIA_CHARACTER.description": "타고난 2차원 성체, 영원한 여고생.",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounSubject": "그녀",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounObject": "그녀",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounPossessive": "그녀의",
+  "EVANESCIA-EVANESCIA_CHARACTER.possessiveAdjective": "그녀의",
+  "EVANESCIA-EVANESCIA_CHARACTER.aromaPrinciple": "(임시) 공기에 희미하게 타다 남은 잿불 냄새가 남아 있다.",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierTitle": "에바네시아의 카드",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierDescription": "에바네시아의 카드가 이제 보상과 상점에 등장합니다.",
+  "EVANESCIA-EVANESCIA_CHARACTER.eventDeathPrevention": "(임시) 에바네시아는 여기서 쓰러지지 않는다.",
+  "EVANESCIA-EVANESCIA_CHARACTER.goldMonologue": "(임시) 이 골드…… 어딘가 쓸모가 있겠지.",
+  "EVANESCIA-EVANESCIA_CHARACTER.unlockText": "(임시) 에바네시아를 해방합니다.",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.alive.endTurnPing": "(임시) 아직 안 끝났어.",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.dead.endTurnPing": "……"
+}

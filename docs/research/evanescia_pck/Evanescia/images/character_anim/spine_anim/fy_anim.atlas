@@ -1,0 +1,961 @@
+fy_anim_page00.webp
+size:2048,2048
+filter:Linear,Linear
+idle000
+  bounds:499,1452,225,479
+  offsets:363,12,946,495
+idle001
+  bounds:726,1452,225,479
+  offsets:363,12,946,495
+idle002
+  bounds:953,1452,225,479
+  offsets:363,12,946,495
+idle003
+  bounds:1180,1452,225,479
+  offsets:363,12,946,495
+idle004
+  bounds:1407,1452,225,479
+  offsets:363,12,946,495
+idle005
+  bounds:1634,1452,224,479
+  offsets:364,12,946,495
+attack013
+  bounds:964,2,230,481
+  offsets:362,11,946,495
+attack014
+  bounds:2,2,241,484
+  offsets:362,9,946,495
+attack015
+  bounds:245,2,241,483
+  offsets:367,9,946,495
+attack016
+  bounds:488,2,233,483
+  offsets:378,8,946,495
+attack017
+  bounds:723,2,239,482
+  offsets:374,7,946,495
+attack047
+  bounds:2,488,860,480
+  offsets:82,11,946,495
+attack048
+  bounds:864,488,861,480
+  offsets:80,11,946,495
+attack049
+  bounds:2,970,863,480
+  offsets:80,11,946,495
+attack050
+  bounds:867,970,751,480
+  offsets:126,11,946,495
+attack051
+  bounds:2,1452,495,480
+  offsets:360,11,946,495
+
+fy_anim_page01.webp
+size:2048,2048
+filter:Linear,Linear
+idle006
+  bounds:2,2,224,479
+  offsets:364,12,946,495
+idle007
+  bounds:228,2,224,479
+  offsets:364,12,946,495
+idle008
+  bounds:454,2,224,479
+  offsets:364,12,946,495
+idle009
+  bounds:680,2,225,479
+  offsets:363,12,946,495
+idle010
+  bounds:907,2,225,479
+  offsets:363,12,946,495
+idle011
+  bounds:1134,2,225,479
+  offsets:363,12,946,495
+idle012
+  bounds:1361,2,225,479
+  offsets:362,12,946,495
+idle013
+  bounds:1588,2,225,479
+  offsets:362,12,946,495
+idle014
+  bounds:1815,2,225,479
+  offsets:362,12,946,495
+idle015
+  bounds:2,483,225,479
+  offsets:362,12,946,495
+idle034
+  bounds:229,483,224,479
+  offsets:363,12,946,495
+idle035
+  bounds:455,483,225,479
+  offsets:363,12,946,495
+idle036
+  bounds:682,483,225,479
+  offsets:363,12,946,495
+idle037
+  bounds:909,483,225,479
+  offsets:364,12,946,495
+idle038
+  bounds:1136,483,225,479
+  offsets:364,12,946,495
+idle039
+  bounds:1363,483,225,479
+  offsets:364,12,946,495
+idle040
+  bounds:1590,483,225,479
+  offsets:364,12,946,495
+idle041
+  bounds:1817,483,225,479
+  offsets:364,12,946,495
+idle042
+  bounds:2,964,225,479
+  offsets:364,12,946,495
+idle043
+  bounds:229,964,225,479
+  offsets:364,12,946,495
+idle044
+  bounds:456,964,225,479
+  offsets:364,12,946,495
+idle045
+  bounds:683,964,225,479
+  offsets:364,12,946,495
+idle046
+  bounds:910,964,225,479
+  offsets:364,12,946,495
+idle047
+  bounds:1137,964,226,479
+  offsets:363,12,946,495
+idle048
+  bounds:1365,964,226,479
+  offsets:363,12,946,495
+idle049
+  bounds:1593,964,227,479
+  offsets:363,12,946,495
+idle050
+  bounds:2,1445,227,479
+  offsets:363,12,946,495
+idle051
+  bounds:231,1445,227,479
+  offsets:363,12,946,495
+idle082
+  bounds:460,1445,224,479
+  offsets:363,12,946,495
+idle083
+  bounds:686,1445,225,479
+  offsets:363,12,946,495
+idle084
+  bounds:913,1445,225,479
+  offsets:363,12,946,495
+idle085
+  bounds:1140,1445,225,479
+  offsets:363,12,946,495
+idle086
+  bounds:1367,1445,225,479
+  offsets:363,12,946,495
+idle087
+  bounds:1594,1445,225,479
+  offsets:363,12,946,495
+idle088
+  bounds:1821,1445,225,479
+  offsets:363,12,946,495
+
+fy_anim_page02.webp
+size:2048,2048
+filter:Linear,Linear
+idle089
+  bounds:2,2,225,479
+  offsets:363,12,946,495
+idle090
+  bounds:229,2,225,479
+  offsets:363,12,946,495
+idle091
+  bounds:456,2,225,479
+  offsets:363,12,946,495
+idle092
+  bounds:683,2,225,479
+  offsets:363,12,946,495
+idle093
+  bounds:910,2,225,479
+  offsets:363,12,946,495
+idle094
+  bounds:1137,2,225,479
+  offsets:363,12,946,495
+attack000
+  bounds:1364,2,227,479
+  offsets:361,11,946,495
+attack001
+  bounds:1593,2,227,479
+  offsets:361,11,946,495
+attack002
+  bounds:2,483,227,479
+  offsets:361,11,946,495
+attack003
+  bounds:231,483,227,479
+  offsets:361,11,946,495
+attack004
+  bounds:460,483,227,479
+  offsets:361,11,946,495
+attack005
+  bounds:689,483,227,479
+  offsets:361,11,946,495
+attack006
+  bounds:918,483,227,479
+  offsets:361,11,946,495
+attack007
+  bounds:1147,483,227,479
+  offsets:361,11,946,495
+attack008
+  bounds:1376,483,227,479
+  offsets:361,11,946,495
+attack009
+  bounds:1605,483,227,479
+  offsets:361,11,946,495
+attack010
+  bounds:2,964,228,479
+  offsets:360,11,946,495
+attack011
+  bounds:232,964,227,479
+  offsets:361,11,946,495
+attack012
+  bounds:461,964,227,479
+  offsets:361,11,946,495
+attack046
+  bounds:690,964,858,479
+  offsets:83,11,946,495
+attack052
+  bounds:1550,964,426,479
+  offsets:360,11,946,495
+attack053
+  bounds:2,1445,228,479
+  offsets:360,11,946,495
+attack054
+  bounds:232,1445,228,479
+  offsets:360,11,946,495
+hurt005
+  bounds:462,1445,229,479
+  offsets:361,12,946,495
+hurt006
+  bounds:693,1445,229,479
+  offsets:362,12,946,495
+hurt007
+  bounds:924,1445,581,479
+  offsets:362,12,946,495
+die000
+  bounds:1507,1445,229,479
+  offsets:362,11,946,495
+die001
+  bounds:1738,1445,229,479
+  offsets:362,11,946,495
+
+fy_anim_page03.webp
+size:2048,2048
+filter:Linear,Linear
+idle016
+  bounds:2,964,226,478
+  offsets:361,12,946,495
+idle052
+  bounds:230,964,226,478
+  offsets:363,12,946,495
+idle080
+  bounds:458,964,225,478
+  offsets:362,12,946,495
+idle081
+  bounds:685,964,225,478
+  offsets:363,12,946,495
+hurt000
+  bounds:912,964,229,478
+  offsets:361,12,946,495
+hurt001
+  bounds:1143,964,228,478
+  offsets:362,12,946,495
+hurt002
+  bounds:1373,964,228,478
+  offsets:362,12,946,495
+hurt003
+  bounds:1603,964,229,478
+  offsets:361,12,946,495
+hurt004
+  bounds:2,1444,229,478
+  offsets:361,12,946,495
+hurt055
+  bounds:233,1444,228,478
+  offsets:362,12,946,495
+hurt056
+  bounds:463,1444,228,478
+  offsets:362,12,946,495
+hurt057
+  bounds:693,1444,228,478
+  offsets:362,12,946,495
+hurt058
+  bounds:923,1444,228,478
+  offsets:362,12,946,495
+hurt059
+  bounds:1153,1444,228,478
+  offsets:362,12,946,495
+hurt060
+  bounds:1383,1444,228,478
+  offsets:362,12,946,495
+hurt061
+  bounds:1613,1444,228,478
+  offsets:362,12,946,495
+die002
+  bounds:2,2,229,479
+  offsets:362,11,946,495
+die003
+  bounds:233,2,229,479
+  offsets:362,11,946,495
+die004
+  bounds:464,2,228,479
+  offsets:362,11,946,495
+die005
+  bounds:694,2,228,479
+  offsets:362,11,946,495
+die006
+  bounds:924,2,228,479
+  offsets:362,11,946,495
+die007
+  bounds:1154,2,228,479
+  offsets:362,11,946,495
+die008
+  bounds:1384,2,228,479
+  offsets:362,11,946,495
+die009
+  bounds:1614,2,228,479
+  offsets:362,11,946,495
+die010
+  bounds:2,483,230,479
+  offsets:361,11,946,495
+die011
+  bounds:234,483,229,479
+  offsets:361,11,946,495
+die012
+  bounds:465,483,229,479
+  offsets:361,11,946,495
+die013
+  bounds:696,483,229,479
+  offsets:361,11,946,495
+die014
+  bounds:927,483,229,479
+  offsets:361,11,946,495
+die015
+  bounds:1158,483,229,479
+  offsets:361,11,946,495
+die016
+  bounds:1389,483,229,479
+  offsets:361,11,946,495
+die017
+  bounds:1620,483,229,479
+  offsets:361,11,946,495
+
+fy_anim_page04.webp
+size:2048,2048
+filter:Linear,Linear
+idle017
+  bounds:1390,2,227,477
+  offsets:360,12,946,495
+idle018
+  bounds:236,961,227,476
+  offsets:360,12,946,495
+idle032
+  bounds:936,1440,225,475
+  offsets:362,12,946,495
+idle033
+  bounds:1619,2,224,477
+  offsets:363,12,946,495
+idle053
+  bounds:2,482,226,477
+  offsets:363,12,946,495
+idle054
+  bounds:230,482,226,477
+  offsets:363,12,946,495
+idle055
+  bounds:465,961,226,476
+  offsets:363,12,946,495
+idle056
+  bounds:693,961,226,476
+  offsets:363,12,946,495
+idle057
+  bounds:1163,1440,225,475
+  offsets:363,12,946,495
+idle058
+  bounds:1390,1440,225,475
+  offsets:363,12,946,495
+idle077
+  bounds:1617,1440,226,475
+  offsets:361,12,946,495
+idle079
+  bounds:921,961,225,476
+  offsets:362,12,946,495
+attack045
+  bounds:1148,961,857,476
+  offsets:83,11,946,495
+hurt008
+  bounds:458,482,493,477
+  offsets:362,12,946,495
+hurt053
+  bounds:953,482,228,477
+  offsets:362,12,946,495
+hurt054
+  bounds:1183,482,228,477
+  offsets:362,12,946,495
+hurt062
+  bounds:2,2,228,478
+  offsets:362,12,946,495
+die018
+  bounds:232,2,229,478
+  offsets:361,11,946,495
+die019
+  bounds:463,2,229,478
+  offsets:361,11,946,495
+die020
+  bounds:694,2,230,478
+  offsets:360,11,946,495
+die021
+  bounds:926,2,230,478
+  offsets:360,11,946,495
+die022
+  bounds:1158,2,230,478
+  offsets:360,11,946,495
+die023
+  bounds:1413,482,230,477
+  offsets:360,11,946,495
+die024
+  bounds:1645,482,231,477
+  offsets:359,11,946,495
+die025
+  bounds:2,961,232,477
+  offsets:358,11,946,495
+die026
+  bounds:2,1440,232,476
+  offsets:358,11,946,495
+die027
+  bounds:236,1440,232,476
+  offsets:358,11,946,495
+die028
+  bounds:470,1440,231,476
+  offsets:358,11,946,495
+die029
+  bounds:703,1440,231,476
+  offsets:358,11,946,495
+
+fy_anim_page05.webp
+size:2048,2048
+filter:Linear,Linear
+idle019
+  bounds:1625,2,226,474
+  offsets:360,12,946,495
+idle020
+  bounds:1754,479,227,473
+  offsets:359,12,946,495
+idle021
+  bounds:701,1430,227,472
+  offsets:359,12,946,495
+idle029
+  bounds:930,1430,226,472
+  offsets:361,12,946,495
+idle030
+  bounds:2,955,226,473
+  offsets:361,12,946,495
+idle031
+  bounds:2,479,225,474
+  offsets:362,12,946,495
+idle059
+  bounds:229,479,225,474
+  offsets:363,12,946,495
+idle060
+  bounds:456,479,225,474
+  offsets:362,12,946,495
+idle061
+  bounds:230,955,225,473
+  offsets:362,12,946,495
+idle062
+  bounds:457,955,226,473
+  offsets:361,12,946,495
+idle063
+  bounds:1158,1430,226,472
+  offsets:360,12,946,495
+idle075
+  bounds:685,955,227,473
+  offsets:360,12,946,495
+idle076
+  bounds:683,479,226,474
+  offsets:361,12,946,495
+idle078
+  bounds:2,2,225,475
+  offsets:362,12,946,495
+attack018
+  bounds:911,479,251,474
+  offsets:367,8,946,495
+attack044
+  bounds:914,955,848,473
+  offsets:85,11,946,495
+hurt009
+  bounds:1164,479,356,474
+  offsets:362,12,946,495
+hurt049
+  bounds:1764,955,230,473
+  offsets:363,12,946,495
+hurt050
+  bounds:1522,479,230,474
+  offsets:362,12,946,495
+hurt051
+  bounds:229,2,229,475
+  offsets:362,12,946,495
+hurt052
+  bounds:460,2,229,475
+  offsets:362,12,946,495
+die030
+  bounds:691,2,231,475
+  offsets:358,11,946,495
+die031
+  bounds:924,2,231,475
+  offsets:358,11,946,495
+die032
+  bounds:1157,2,231,475
+  offsets:358,11,946,495
+die033
+  bounds:1390,2,233,475
+  offsets:356,11,946,495
+die034
+  bounds:2,1430,231,473
+  offsets:357,11,946,495
+die035
+  bounds:235,1430,231,473
+  offsets:357,11,946,495
+die036
+  bounds:468,1430,231,473
+  offsets:357,11,946,495
+die037
+  bounds:1386,1430,231,472
+  offsets:357,11,946,495
+die038
+  bounds:1619,1430,231,472
+  offsets:357,11,946,495
+
+fy_anim_page06.webp
+size:2048,2048
+filter:Linear,Linear
+idle022
+  bounds:701,2,227,471
+  offsets:359,12,946,495
+idle023
+  bounds:2,949,227,470
+  offsets:359,12,946,495
+idle024
+  bounds:231,949,227,470
+  offsets:359,12,946,495
+idle025
+  bounds:460,949,227,470
+  offsets:359,12,946,495
+idle026
+  bounds:689,949,227,470
+  offsets:359,12,946,495
+idle027
+  bounds:918,949,226,470
+  offsets:360,12,946,495
+idle028
+  bounds:930,2,227,471
+  offsets:360,12,946,495
+idle064
+  bounds:1159,2,226,471
+  offsets:360,12,946,495
+idle065
+  bounds:1146,949,227,470
+  offsets:359,12,946,495
+idle066
+  bounds:1375,949,227,470
+  offsets:359,12,946,495
+idle067
+  bounds:1604,949,227,470
+  offsets:359,12,946,495
+idle068
+  bounds:2,1421,227,470
+  offsets:359,12,946,495
+idle069
+  bounds:1161,1421,227,469
+  offsets:359,12,946,495
+idle070
+  bounds:1390,1421,227,469
+  offsets:359,12,946,495
+idle071
+  bounds:231,1421,227,470
+  offsets:359,12,946,495
+idle072
+  bounds:460,1421,227,470
+  offsets:359,12,946,495
+idle073
+  bounds:1387,2,227,471
+  offsets:360,12,946,495
+idle074
+  bounds:1616,2,226,471
+  offsets:360,12,946,495
+hurt010
+  bounds:2,476,238,471
+  offsets:362,12,946,495
+hurt047
+  bounds:689,1421,231,470
+  offsets:363,12,946,495
+hurt048
+  bounds:242,476,231,471
+  offsets:363,12,946,495
+die039
+  bounds:2,2,231,472
+  offsets:357,11,946,495
+die040
+  bounds:235,2,231,472
+  offsets:357,11,946,495
+die041
+  bounds:468,2,231,472
+  offsets:357,11,946,495
+die042
+  bounds:475,476,232,471
+  offsets:356,11,946,495
+die043
+  bounds:709,476,232,471
+  offsets:356,11,946,495
+die044
+  bounds:943,476,233,471
+  offsets:355,11,946,495
+die045
+  bounds:1178,476,233,471
+  offsets:355,11,946,495
+die046
+  bounds:1413,476,234,471
+  offsets:354,11,946,495
+die047
+  bounds:1649,476,234,471
+  offsets:354,11,946,495
+die048
+  bounds:922,1421,237,470
+  offsets:351,11,946,495
+die049
+  bounds:1619,1421,238,469
+  offsets:350,11,946,495
+
+fy_anim_page07.webp
+size:2048,2048
+filter:Linear,Linear
+attack019
+  bounds:2,941,248,464
+  offsets:369,9,946,495
+attack042
+  bounds:2,1407,855,462
+  offsets:86,10,946,495
+attack043
+  bounds:2,473,857,466
+  offsets:86,11,946,495
+hurt011
+  bounds:861,473,237,466
+  offsets:363,12,946,495
+hurt012
+  bounds:881,941,234,463
+  offsets:365,12,946,495
+hurt013
+  bounds:1288,1407,232,461
+  offsets:366,12,946,495
+hurt014
+  bounds:1757,1407,232,460
+  offsets:366,12,946,495
+hurt043
+  bounds:1522,1407,233,461
+  offsets:365,12,946,495
+hurt044
+  bounds:1117,941,232,463
+  offsets:365,12,946,495
+hurt045
+  bounds:252,941,232,464
+  offsets:365,12,946,495
+hurt046
+  bounds:1100,473,232,466
+  offsets:363,12,946,495
+die050
+  bounds:2,2,242,469
+  offsets:346,11,946,495
+die051
+  bounds:246,2,247,469
+  offsets:341,11,946,495
+die052
+  bounds:495,2,253,469
+  offsets:335,11,946,495
+die053
+  bounds:750,2,259,469
+  offsets:329,11,946,495
+die054
+  bounds:1011,2,274,468
+  offsets:314,11,946,495
+die055
+  bounds:1287,2,287,468
+  offsets:301,11,946,495
+die056
+  bounds:1576,2,313,467
+  offsets:275,12,946,495
+die057
+  bounds:1334,473,334,466
+  offsets:254,12,946,495
+die058
+  bounds:1670,473,369,465
+  offsets:219,13,946,495
+die059
+  bounds:486,941,393,464
+  offsets:195,14,946,495
+die060
+  bounds:859,1407,427,462
+  offsets:161,16,946,495
+
+fy_anim_page08.webp
+size:2048,2048
+filter:Linear,Linear
+hurt015
+  bounds:684,2,232,457
+  offsets:366,12,946,495
+hurt016
+  bounds:1152,2,232,455
+  offsets:366,12,946,495
+hurt017
+  bounds:693,462,232,453
+  offsets:366,12,946,495
+hurt018
+  bounds:1621,462,232,452
+  offsets:366,12,946,495
+hurt019
+  bounds:1643,1373,232,449
+  offsets:366,12,946,495
+hurt025
+  bounds:470,1373,232,450
+  offsets:366,12,946,495
+hurt026
+  bounds:704,1373,232,450
+  offsets:366,12,946,495
+hurt027
+  bounds:938,1373,232,450
+  offsets:366,12,946,495
+hurt028
+  bounds:2,919,232,452
+  offsets:366,12,946,495
+hurt029
+  bounds:236,919,232,452
+  offsets:366,12,946,495
+hurt030
+  bounds:470,919,232,452
+  offsets:366,12,946,495
+hurt031
+  bounds:704,919,232,452
+  offsets:366,12,946,495
+hurt032
+  bounds:938,919,232,452
+  offsets:366,12,946,495
+hurt033
+  bounds:1172,919,232,452
+  offsets:366,12,946,495
+hurt034
+  bounds:1406,919,232,452
+  offsets:366,12,946,495
+hurt035
+  bounds:1640,919,232,452
+  offsets:366,12,946,495
+hurt036
+  bounds:2,1373,232,452
+  offsets:366,12,946,495
+hurt037
+  bounds:236,1373,232,452
+  offsets:366,12,946,495
+hurt038
+  bounds:927,462,232,453
+  offsets:366,12,946,495
+hurt039
+  bounds:459,462,232,454
+  offsets:366,12,946,495
+hurt040
+  bounds:1386,2,232,455
+  offsets:366,12,946,495
+hurt041
+  bounds:918,2,232,456
+  offsets:366,12,946,495
+hurt042
+  bounds:2,2,232,458
+  offsets:366,12,946,495
+die061
+  bounds:236,2,446,458
+  offsets:142,18,946,495
+die062
+  bounds:2,462,455,455
+  offsets:134,21,946,495
+die063
+  bounds:1161,462,458,453
+  offsets:133,23,946,495
+die064
+  bounds:1172,1373,469,450
+  offsets:125,25,946,495
+
+fy_anim_page09.webp
+size:2048,2048
+filter:Linear,Linear
+attack020
+  bounds:856,453,501,441
+  offsets:136,1,946,495
+attack021
+  bounds:2,1342,729,433
+  offsets:122,1,946,495
+attack022
+  bounds:1230,1342,691,428
+  offsets:165,1,946,495
+attack040
+  bounds:2,900,849,440
+  offsets:88,2,946,495
+attack041
+  bounds:2,453,852,445
+  offsets:87,7,946,495
+hurt020
+  bounds:714,2,232,448
+  offsets:366,12,946,495
+hurt021
+  bounds:948,2,232,448
+  offsets:366,12,946,495
+hurt022
+  bounds:1416,2,232,447
+  offsets:366,12,946,495
+hurt023
+  bounds:1182,2,232,448
+  offsets:366,12,946,495
+hurt024
+  bounds:2,2,232,449
+  offsets:366,12,946,495
+die065
+  bounds:236,2,476,449
+  offsets:121,24,946,495
+die066
+  bounds:853,900,485,439
+  offsets:118,27,946,495
+die067
+  bounds:733,1342,495,432
+  offsets:114,25,946,495
+
+fy_anim_page10.webp
+size:2048,2048
+filter:Linear,Linear
+attack025
+  bounds:2,2,750,427
+  offsets:110,1,946,495
+attack026
+  bounds:754,2,774,427
+  offsets:104,1,946,495
+attack027
+  bounds:2,431,786,427
+  offsets:102,1,946,495
+attack029
+  bounds:790,431,804,427
+  offsets:98,1,946,495
+attack030
+  bounds:2,860,810,427
+  offsets:97,1,946,495
+attack031
+  bounds:814,860,813,427
+  offsets:96,1,946,495
+attack032
+  bounds:2,1289,818,427
+  offsets:95,1,946,495
+attack033
+  bounds:822,1289,821,427
+  offsets:94,1,946,495
+
+fy_anim_page11.webp
+size:2048,2048
+filter:Linear,Linear
+attack023
+  bounds:2,431,691,426
+  offsets:165,1,946,495
+attack024
+  bounds:695,431,744,426
+  offsets:112,1,946,495
+attack028
+  bounds:2,859,797,426
+  offsets:100,1,946,495
+attack034
+  bounds:2,2,824,427
+  offsets:93,1,946,495
+attack035
+  bounds:828,2,829,427
+  offsets:92,1,946,495
+attack036
+  bounds:801,859,834,426
+  offsets:91,1,946,495
+attack037
+  bounds:2,1287,838,426
+  offsets:90,1,946,495
+attack039
+  bounds:842,1287,845,424
+  offsets:89,2,946,495
+
+fy_anim_page12.webp
+size:2048,2048
+filter:Linear,Linear
+attack038
+  bounds:2,2,843,422
+  offsets:89,2,946,495
+die068
+  bounds:847,2,503,411
+  offsets:114,26,946,495
+die069
+  bounds:1352,2,510,390
+  offsets:114,27,946,495
+die070
+  bounds:2,426,523,345
+  offsets:114,30,946,495
+die071
+  bounds:527,426,534,325
+  offsets:114,31,946,495
+die072
+  bounds:1063,426,548,312
+  offsets:114,34,946,495
+die073
+  bounds:2,773,552,305
+  offsets:114,36,946,495
+die074
+  bounds:556,773,546,294
+  offsets:114,38,946,495
+die075
+  bounds:1104,773,541,288
+  offsets:114,40,946,495
+die076
+  bounds:2,1080,540,278
+  offsets:114,42,946,495
+die077
+  bounds:544,1080,540,266
+  offsets:114,44,946,495
+die078
+  bounds:1084,1608,539,243
+  offsets:114,45,946,495
+die082
+  bounds:2,1608,539,244
+  offsets:114,48,946,495
+die084
+  bounds:543,1608,539,244
+  offsets:114,49,946,495
+die085
+  bounds:1086,1080,539,246
+  offsets:114,49,946,495
+die086
+  bounds:1084,1360,539,245
+  offsets:114,50,946,495
+die087
+  bounds:2,1360,539,246
+  offsets:114,50,946,495
+die088
+  bounds:543,1360,539,246
+  offsets:114,50,946,495
+
+fy_anim_page13.webp
+size:2048,2048
+filter:Linear,Linear
+die079
+  bounds:543,2,539,242
+  offsets:114,46,946,495
+die080
+  bounds:1084,2,539,242
+  offsets:114,47,946,495
+die081
+  bounds:2,247,539,242
+  offsets:114,48,946,495
+die083
+  bounds:2,2,539,243
+  offsets:114,49,946,495

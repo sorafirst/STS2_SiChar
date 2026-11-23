@@ -1,0 +1,20 @@
+{
+  "SICHAR-SI_SHU_RANG.title": "枢壤仪",
+  "SICHAR-SI_SHU_RANG.description": "战斗开始时，将1张[gold]息壤[/gold]加入手牌。",
+  "SICHAR-SI_SHU_RANG.flavor": "枢壤仍在缓缓转动。",
+  "SICHAR-SI_SHU_RANG_MK2.title": "枢壤仪·扩容Ⅱ型",
+  "SICHAR-SI_SHU_RANG_MK2.description": "战斗开始时，将3张[gold]息壤[/gold]加入手牌。",
+  "SICHAR-SI_SHU_RANG_MK2.flavor": "扩容后的枢壤，转得更沉。",
+  "SICHAR-SI_PAIN_OINTMENT.title": "简易镇痛药膏",
+  "SICHAR-SI_PAIN_OINTMENT.description": "每当你消耗1张[gold]息壤[/gold]或[gold]墨壤[/gold]，获得2点[gold]格挡[/gold]。",
+  "SICHAR-SI_PAIN_OINTMENT.flavor": "根据卡贾提供的秘方制备的镇痛药膏，在他的家乡受到许多重体力劳动者居民的青睐。",
+  "SICHAR-SI_DRAGON_BUBBLE.title": "重息壤龙泡泡",
+  "SICHAR-SI_DRAGON_BUBBLE.description": "所有需要消耗[gold]息壤[/gold]的攻击牌伤害+5。",
+  "SICHAR-SI_DRAGON_BUBBLE.flavor": "强大！可爱！自动化！一往无前！",
+  "SICHAR-SI_LUCKY_SCRATCH.title": "宏运连连乐·福气款",
+  "SICHAR-SI_LUCKY_SCRATCH.description": "获得时，随机获得50、100或300[gold]金币[/gold]。",
+  "SICHAR-SI_LUCKY_SCRATCH.flavor": "代表着福气的精致连连乐。轻轻刮，无论数字大小，皆是福气，祝您宏运连连。",
+  "SICHAR-SI_YUAN_YUAN_PUZZLE.title": "缘缘庄拼图",
+  "SICHAR-SI_YUAN_YUAN_PUZZLE.description": "第3回合开始时，将1张[gold]缘缘庄[/gold]加入手牌，本回合可以免费打出。",
+  "SICHAR-SI_YUAN_YUAN_PUZZLE.flavor": "休闲减压，赏山玩水。全天下最好的客栈，期待您的光临。"
+}

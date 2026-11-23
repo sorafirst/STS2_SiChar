@@ -1,0 +1,34 @@
+{
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.title": "Мерный клинок",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.description": "Открывает [color=#B07BE0]Момент «Аха»[/color] | [color=#4FC3F7]Содействие[/color] | [color=#F2C14E]Эйдолон[/color]\nВ начале боя дает [blue]3[/blue] [color=#FF6FB5]Настоящего хита[/color].\nКогда срабатывает [color=#B07BE0]Момент «Аха»[/color], дает [blue]1[/blue] энергию.\nВ конце вашего хода дает [blue]1[/blue] защиты за каждые [blue]3[/blue] [color=#B07BE0]Юмора[/color] у вас.",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.title": "Мерный клинок+",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.description": "Открывает [color=#B07BE0]Момент «Аха»[/color] | [color=#4FC3F7]Содействие[/color] | [color=#F2C14E]Эйдолон[/color]\nВ начале боя дает [blue]9[/blue] [color=#FF6FB5]Настоящего хита[/color].\nКогда срабатывает [color=#B07BE0]Момент «Аха»[/color], дает [blue]2[/blue] энергию.\nВ конце вашего хода дает [blue]1[/blue] защиты за каждые [blue]2[/blue] [color=#B07BE0]Юмора[/color] у вас.",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.title": "E1 · Родина: Танец в молитве",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.description": "Ваш [color=#FF6FB5]урон Радости[/color] увеличен на [blue]15[/blue]%.\nКогда вы наносите [color=#FF6FB5]урон Радости[/color], дает [blue]2[/blue] защиты.",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.title": "E2 · Странствие: Мечта о вечном цвете",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.description": "Карты, предлагаемые [color=#4FC3F7]Учителем Лисой[/color], появляются улучшенными.\nПосле [color=#B07BE0]Момента «Аха»[/color] дает {energyPrefix:energyIcons(1)}.",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.title": "E3 · Клинок: Пир на нечисти",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.description": "Карты, которые вы [gold]находите[/gold], появляются улучшенными.\nПосле того как вы [gold]находите[/gold] карту, с шансом [blue]20[/blue]% [color=#B07BE0]Прогресс «Аха»[/color] +[blue]1[/blue].",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.title": "E4 · Луг: Гибель от порока",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.description": "В начале вашего хода дает [blue]5[/blue] [color=#B07BE0]Юмора[/color].",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.title": "E5 · Аркадия: Проблеск судеб",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.description": "Удары [color=#B07BE0]Момента «Аха»[/color] теперь поражают ВСЕХ врагов.\nПрогресс, нужный для [color=#B07BE0]Момента «Аха»[/color], снижен на [blue]1[/blue].",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.title": "E6 · Дева: Шаг в грёзы",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.description": "Ваш [color=#FF6FB5]Настоящий хит[/color] длится на 1 ход дольше.\nТеперь каждые [blue]2[/blue] [color=#FF6FB5]Настоящего хита[/color] увеличивают ваш [color=#FF6FB5]урон Радости[/color] на [blue]1[/blue] (вместо каждых 3).",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.flavor": "[red]Подробности об этой реликвии будут раскрыты позже...[/red]",
+
+  "SEA_GLASS.EVANESCIA-EVANESCIA_CHARACTER.title": "Стекло Эванессы"
+}

@@ -1,0 +1,63 @@
+#nullable enable
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.ValueProps;
+using SiChar.Keywords;
+
+namespace SiChar.Cards;
+
+/// <summary>
+/// 山河为墨：1 费 / 罕见 / 技能 / 自身。
+/// 获得 6（8）点格挡；场上所有敌人每有 1 层墨痕，额外获得 1（2）点格挡。
+/// 与 千层 正好互补：千层吃「打出的攻击次数」，这张吃「已经铺出去但还没兑现的墨痕」，
+/// 所以它不消耗墨痕 —— 铺得越厚、这张越像一张免费的防御大招。
+///
+/// 走 CalculatedBlockVar：卡面 {CalculatedBlock:diff()} 会跟敏捷等修正一起刷新。
+/// </summary>
+public sealed class SiMountainsInInk : SiCardModel
+{
+    public SiMountainsInInk() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
+
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkMark };
+
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
+    {
+        new CalculationBaseVar(6m),
+        new CalculationExtraVar(1m),
+        new CalculatedBlockVar(ValueProp.Move).WithMultiplier((card, _) => InkOnEnemies(card)),
+    };
+
+    private static decimal InkOnEnemies(CardModel card)
+    {
+        try
+        {
+            IReadOnlyList<Creature> enemies = card.CombatState?.HittableEnemies ?? Array.Empty<Creature>();
+            return enemies.Sum(SiInk.Stacks);
+        }
+        catch
+        {
+            return 0m;
+        }
+    }
+
+    protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    {
+        ArgumentNullException.ThrowIfNull(Owner, "Owner");
+
+        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.CalculatedBlock.Calculate(null), DynamicVars.CalculatedBlock.Props, cardPlay);
+    }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars.CalculationBase.UpgradeValueBy(2m);
+        DynamicVars.CalculationExtra.UpgradeValueBy(1m);
+    }
+}

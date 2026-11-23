@@ -1,0 +1,34 @@
+{
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.title": "자의 검",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.description": "[color=#B07BE0]아하 타임[/color] | [color=#4FC3F7]어시스트[/color] | [color=#F2C14E]성혼[/color] 해방\n전투 시작 시 [blue]3[/blue]점의 [color=#FF6FB5]훌륭한 솜씨에는 보상을[/color]을 얻습니다.\n[color=#B07BE0]아하 타임[/color] 발동 시 에너지를 [blue]1[/blue] 얻습니다.\n내 턴 종료 시 [color=#B07BE0]웃음 포인트[/color] [blue]3[/blue]점마다 방어도를 [blue]1[/blue] 얻습니다.",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.title": "자의 검・강화",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.description": "[color=#B07BE0]아하 타임[/color] | [color=#4FC3F7]어시스트[/color] | [color=#F2C14E]성혼[/color] 해방\n전투 시작 시 [blue]9[/blue]점의 [color=#FF6FB5]훌륭한 솜씨에는 보상을[/color]을 얻습니다.\n[color=#B07BE0]아하 타임[/color] 발동 시 에너지를 [blue]2[/blue] 얻습니다.\n내 턴 종료 시 [color=#B07BE0]웃음 포인트[/color] [blue]2[/blue]점마다 방어도를 [blue]1[/blue] 얻습니다.",
+  "EVANESCIA-MASTER_FOX_NOTEBOOK_PLUS_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.title": "E1・고향, 기원을 위해 춤추다",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.description": "[color=#FF6FB5]환락 피해[/color]가 [blue]15[/blue]% 증가합니다.\n[color=#FF6FB5]환락 피해[/color]를 입힐 때 방어도를 [blue]2[/blue] 얻습니다.",
+  "EVANESCIA-EIDOLON_E1_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.title": "E2・먼 길, 영원히 지지 않기를",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.description": "[color=#4FC3F7]여우 선생님[/color]이 보내는 지원 카드가 강화 형태로 등장합니다.\n[color=#B07BE0]아하 타임[/color] 후 {energyPrefix:energyIcons(1)}을 얻습니다.",
+  "EVANESCIA-EIDOLON_E2_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.title": "E3・자의 검, 붉은 달의 요마를 삼키다",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.description": "[gold]발견[/gold]한 카드가 강화 형태로 등장합니다.\n카드를 [gold]발견[/gold]할 때마다 [blue]20[/blue]% 확률로 [color=#B07BE0]아하 진행도[/color]가 [blue]1[/blue] 증가합니다.",
+  "EVANESCIA-EIDOLON_E3_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.title": "E4・꽃밭, 악인의 손에 꺾이다",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.description": "내 턴 시작 시 [blue]5[/blue]점의 [color=#B07BE0]웃음 포인트[/color]를 얻습니다.",
+  "EVANESCIA-EIDOLON_E4_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.title": "E5・낙원, 희로애락을 보다",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.description": "[color=#B07BE0]아하 타임[/color]의 피해가 모든 적에게 명중하도록 바뀝니다.\n[color=#B07BE0]아하 타임[/color] 발동에 필요한 진행도가 [blue]1[/blue] 감소합니다.",
+  "EVANESCIA-EIDOLON_E5_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.title": "E6・소녀, 덧없는 삶이 꿈에 드는 것을 보다",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.description": "[color=#FF6FB5]훌륭한 솜씨에는 보상을[/color]의 지속 시간이 [blue]1[/blue]턴 증가합니다.\n[color=#FF6FB5]훌륭한 솜씨에는 보상을[/color]이 [blue]2[/blue]점마다 [color=#FF6FB5]환락 피해[/color]를 [blue]1[/blue] 증가시키도록 바뀝니다.",
+  "EVANESCIA-EIDOLON_E6_EVANESCIA.flavor": "[red]이 유물에 관한 자세한 내용은 추후 공개될 예정입니다...[/red]",
+
+  "SEA_GLASS.EVANESCIA-EVANESCIA_CHARACTER.title": "에바네시아 유리"
+}

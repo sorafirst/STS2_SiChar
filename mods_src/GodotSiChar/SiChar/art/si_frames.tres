@@ -1,0 +1,522 @@
+[gd_resource type="SpriteFrames" load_steps=124 format=3]
+
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0000.webp" id="1_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0001.webp" id="2_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0002.webp" id="3_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0003.webp" id="4_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0004.webp" id="5_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0005.webp" id="6_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0006.webp" id="7_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0007.webp" id="8_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0008.webp" id="9_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0009.webp" id="10_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0010.webp" id="11_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0011.webp" id="12_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0012.webp" id="13_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0013.webp" id="14_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0014.webp" id="15_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0015.webp" id="16_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0016.webp" id="17_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0017.webp" id="18_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0018.webp" id="19_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0019.webp" id="20_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0020.webp" id="21_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0021.webp" id="22_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0022.webp" id="23_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0023.webp" id="24_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0024.webp" id="25_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0025.webp" id="26_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0026.webp" id="27_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0027.webp" id="28_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0028.webp" id="29_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0029.webp" id="30_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0030.webp" id="31_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0031.webp" id="32_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0032.webp" id="33_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0033.webp" id="34_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0034.webp" id="35_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0035.webp" id="36_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0036.webp" id="37_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0037.webp" id="38_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0038.webp" id="39_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0039.webp" id="40_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0040.webp" id="41_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0041.webp" id="42_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0042.webp" id="43_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0043.webp" id="44_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0044.webp" id="45_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0045.webp" id="46_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0046.webp" id="47_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0047.webp" id="48_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0048.webp" id="49_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0049.webp" id="50_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0050.webp" id="51_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0051.webp" id="52_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0052.webp" id="53_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0053.webp" id="54_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0054.webp" id="55_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0055.webp" id="56_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0056.webp" id="57_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0057.webp" id="58_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0058.webp" id="59_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0059.webp" id="60_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0060.webp" id="61_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0061.webp" id="62_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0062.webp" id="63_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0063.webp" id="64_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0064.webp" id="65_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0065.webp" id="66_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0066.webp" id="67_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0067.webp" id="68_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0068.webp" id="69_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0069.webp" id="70_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0070.webp" id="71_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0071.webp" id="72_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0072.webp" id="73_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0073.webp" id="74_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0074.webp" id="75_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0075.webp" id="76_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0076.webp" id="77_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0077.webp" id="78_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0078.webp" id="79_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0079.webp" id="80_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0080.webp" id="81_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0081.webp" id="82_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0082.webp" id="83_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0083.webp" id="84_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0084.webp" id="85_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0085.webp" id="86_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0086.webp" id="87_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0087.webp" id="88_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0088.webp" id="89_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0089.webp" id="90_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0090.webp" id="91_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0091.webp" id="92_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0092.webp" id="93_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0093.webp" id="94_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0094.webp" id="95_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/idle/si_idle_0095.webp" id="96_idle"]
+[ext_resource type="Texture2D" path="res://SiChar/art/hurt/si_hurt_0000.webp" id="97_hurt"]
+[ext_resource type="Texture2D" path="res://SiChar/art/hurt/si_hurt_0001.webp" id="98_hurt"]
+[ext_resource type="Texture2D" path="res://SiChar/art/hurt/si_hurt_0002.webp" id="99_hurt"]
+[ext_resource type="Texture2D" path="res://SiChar/art/hurt/si_hurt_0003.webp" id="100_hurt"]
+[ext_resource type="Texture2D" path="res://SiChar/art/hurt/si_hurt_0004.webp" id="101_hurt"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0000.webp" id="102_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0001.webp" id="103_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0002.webp" id="104_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0003.webp" id="105_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0004.webp" id="106_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/attack/si_attack_0005.webp" id="107_attack"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0000.webp" id="108_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0001.webp" id="109_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0002.webp" id="110_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0003.webp" id="111_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0004.webp" id="112_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/cast/si_cast_0005.webp" id="113_cast"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0000.webp" id="114_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0001.webp" id="115_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0002.webp" id="116_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0003.webp" id="117_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0004.webp" id="118_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0005.webp" id="119_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0006.webp" id="120_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0007.webp" id="121_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0008.webp" id="122_die"]
+[ext_resource type="Texture2D" path="res://SiChar/art/die/si_die_0009.webp" id="123_die"]
+
+[resource]
+animations = [{
+"frames": [ {
+"duration": 1.0,
+"texture": ExtResource("1_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_idle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_idle")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 24.0
+}, {
+"frames": [ {
+"duration": 1.0,
+"texture": ExtResource("97_hurt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_hurt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_hurt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_hurt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_hurt")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 24.0
+}, {
+"frames": [ {
+"duration": 1.0,
+"texture": ExtResource("102_attack")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_attack")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_attack")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_attack")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_attack")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_attack")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 24.0
+}, {
+"frames": [ {
+"duration": 1.0,
+"texture": ExtResource("108_cast")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_cast")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_cast")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_cast")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_cast")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_cast")
+}],
+"loop": false,
+"name": &"cast",
+"speed": 24.0
+}, {
+"frames": [ {
+"duration": 1.0,
+"texture": ExtResource("114_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_die")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_die")
+}],
+"loop": false,
+"name": &"die",
+"speed": 18.0
+}]

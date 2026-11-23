@@ -1,0 +1,30 @@
+打击|SiStrike|('1', 'Attack', 'Basic', 'AnyEnemy')|[('DamageVar', '6m, ValueProp.Move')]|[('Damage', '3m')]|造成{Damage:diff()}点伤害。|EXISTS
+防御|SiDefend|('1', 'Skill', 'Basic', 'Self')|[('BlockVar', '5m, ValueProp.Move')]|[('Block', '3m')]|获得{Block:diff()}点[gold]格挡[/gold]。|EXISTS
+封印|SiSeal|('0', 'Skill', 'Basic', 'AnyEnemy')|[('DamageVar', '3m, ValueProp.Move')]|[('Damage', '1m')]|造成{Damage:diff()}点伤害。 / 消耗1张[gold]息壤[/gold]。 / 给予{VulnerablePower:diff()}层[gold]易伤[/gold]。 / 给予{WeakPower:diff()}层[gold]虚弱[/gold]。|EXISTS
+天有洪炉|SiFurnace|('1', 'Skill', 'Basic', 'Self')|[('BlockVar', '3m, ValueProp.Move')]|[]|获得 3 点格挡。 / 将 1 张[gold]息壤[/gold]加入手牌。|EXISTS
+小憩|SiRest|('1', 'Skill', 'Common', 'Self')|[('BlockVar', '8m, ValueProp.Move'), ('CardsVar', '1')]|[('Block', '3m')]|获得{Block:diff()}点[gold]格挡[/gold]。 / 抽{Cards:diff()}张牌。|EXISTS
+当烫则烫|SiDust|('1', 'Attack', 'Common', 'AnyEnemy')|[('DamageVar', '8m, ValueProp.Move')]|[('Damage', '3m')]|造成{Damage:diff()}点伤害。 / 给予{VulnerablePower:diff()}层[gold]易伤[/gold]。|EXISTS
+向渊行|SiAbyssWalk|('1', 'Attack', 'Uncommon', 'AnyEnemy')|[('DamageVar', '7m, ValueProp.Move'), ('CalculationBaseVar', '1m'), ('CalculationExtraVar', '1m'), ('CalculatedVar', 'CalculatedHitsKey')]|[('Damage', '3m')]|造成{Damage:diff()}点伤害。 / 本回合内每消耗1张[gold]息壤[/gold]，就额外攻击1次。{InCombat: / （本回合共攻击{CalculatedHits:diff()}次）|}|EXISTS
+息壤爆发|SiBurst|('1', 'Attack', 'Common', 'AnyEnemy')|[('DamageVar', '18m, ValueProp.Move')]|[('Damage', '6m')]|消耗1张[gold]息壤[/gold]。 / 造成{Damage:diff()}点伤害。|EXISTS
+禁区|SiForbiddenZone|('1', 'Power', 'Uncommon', 'Self')|[]|[]|每当消耗1张[gold]息壤[/gold]，对随机一名敌人造成{Damage:diff()}点伤害。|EXISTS
+宏桥|SiGrandBridge|('1', 'Skill', 'Uncommon', 'Self')|[('BlockVar', '8m, ValueProp.Move')]|[('Block', '3m')]|获得{Block:diff()}点[gold]格挡[/gold]。 / 如果你在本回合[gold]消耗[/gold]过[gold]息壤[/gold]，则额外获得{Block:diff()}点[gold]格挡[/gold]。|EXISTS
+喷涌|SiXirangForge|('2', 'Power', 'Uncommon', 'Self')|[]|[]|每回合开始时，将{PerTurn:diff()}张[gold]息壤[/gold]加入手牌。|EXISTS
+丹青不渝|SiUnfading|('0', 'Power', 'Rare', 'Self')|[('DynamicVar', '"Xirang", 3m'), ('EnergyVar', '2'), ('CardsVar', '3')]|[('Cards', '1m')]|将{Xirang:diff()}张[gold]息壤[/gold]加入手牌。 / 获得{Energy:energyIcons()}。 / 抽{Cards:diff()}张牌。|EXISTS
+壤镜|SiMirror|('1', 'Skill', 'Rare', 'Self')|[]|[]|复制手牌中所有[gold]息壤[/gold]。 / 复制品具有[gold]消耗[/gold]{IfUpgraded:show:。|和[gold]虚无[/gold]。}|EXISTS
+伏龙|SiDragon|('1', 'Skill', 'Rare', 'AnyEnemy')|[('DamageVar', '20m, ValueProp.Move')]|[('Damage', '8m')]|将手牌中1张[gold]息壤[/gold]置于目标敌人身上。\n2回合后破体，对该敌人造成{Damage:diff()}点伤害，其它敌人受到其一半伤害。\n若该敌人先死，立即破体。|EXISTS
+镇渊|SiQuell|('2', 'Attack', 'Rare', 'AllEnemies')|[('DamageVar', '8m, ValueProp.Move')]|[('Damage', '3m')]|消耗手牌中所有的[gold]息壤[/gold]。\n每消耗1张，对所有敌人造成{Damage:diff()}点伤害。|EXISTS
+净水节点|SiCleanseNode|('1', 'Skill', 'Uncommon', 'Self')|[('CardsVar', '2')]|[]|将抽牌堆的{Cards:diff()}张牌变为[gold]息壤[/gold]。|EXISTS
+巨兽心脏|SiBeastHeart|('1', 'Power', 'Uncommon', 'Self')|[]|[]|回合结束时，手牌中每有1张[gold]息壤[/gold]，获得{BlockPerXirang:diff()}点[gold]格挡[/gold]。|EXISTS
+壤崩|SiCollapse|('1', 'Attack', 'Common', 'AllEnemies')|[('DamageVar', '6m, ValueProp.Move')]|[('Damage', '2m')]|对所有敌人造成{Damage:diff()}点伤害。 / 本场战斗每消耗过2张[gold]息壤[/gold]，就额外攻击1次（最多额外2次）。|EXISTS
+枢转|SiPivot|('0', 'Skill', 'Common', 'Self')|[('EnergyVar', '2')]|[('Energy', '1m')]|消耗1张[gold]息壤[/gold]。 / 获得{Energy:energyIcons()}。|EXISTS
+存禄|SiFortune|('1', 'Power', 'Common', 'Self')|[]|[]|回合开始时，获得 2 + 层数 点格挡。|EXISTS
+用奇|SiStratagem|('1', 'Power', 'Uncommon', 'Self')|[]|[]|每打出 1 张攻击牌，对随机敌人造成 1 + 层数 点伤害。|EXISTS
+解燥|SiQuench|('1', 'Power', 'Uncommon', 'Self')|[]|[]|回合开始时，可消耗手牌中 1 张[gold]状态[/gold]或[gold]诅咒[/gold]牌；每次消耗获得 3 点格挡。|EXISTS
+行度|SiCadence|('2', 'Power', 'Rare', 'Self')|[]|[]|回合结束时，对所有敌人造成 1 + 层数 点伤害。|EXISTS
+点睛之笔|SiBrushTip|('1', 'Skill', 'Uncommon', 'Self')|[('IntVar', '"Stacks", 1m')]|[]|使最新打出的[gold]化物[/gold]获得{Stacks}层化物层数。|EXISTS
+泼墨成雨|SiInkDownpour|('2', 'Skill', 'Rare', 'Self')|[('IntVar', '"Stacks", 3m')]|[]|使场上所有[gold]化物[/gold]各获得{Stacks}层化物层数。|EXISTS
+画中争锋|SiContest|('0', 'Skill', 'Uncommon', 'Self')|[('IntVar', '"Stacks", 3m')]|[]|消耗1张[gold]息壤[/gold]。 / 使随机1个[gold]化物[/gold]获得{Stacks}层化物层数。|EXISTS
+墨涌|SiInkSurge|('1', 'Attack', 'Common', 'AllEnemies')|[('DamageVar', '8m, ValueProp.Move')]|[('Damage', '2m')]|对所有敌人造成 8 点伤害；场上每有 1 个[gold]化物[/gold]，额外造成 4 点伤害。|EXISTS
+墨阵|SiInkArray|('1', 'Skill', 'Common', 'Self')|[('BlockVar', '6m, ValueProp.Move')]|[('Block', '3m')]|获得 6 点格挡；场上每有 1 个[gold]化物[/gold]，额外获得 3 点格挡。|EXISTS
+灌壤|SiSoilPour|('1', 'Attack', 'Common', 'AnyEnemy')|[('DamageVar', '11m, ValueProp.Move')]|[('Damage', '4m')]|造成{Damage:diff()}点伤害。 / 将 1 张[gold]息壤[/gold]加入手牌。|EXISTS
+息壤|SiXirang|('0', 'Skill', 'Token', 'Self')|[]|[]|抽2张牌，然后弃1张牌。|EXISTS

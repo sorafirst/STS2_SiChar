@@ -1,0 +1,17 @@
+{
+  "EVANESCIA-EVANESCIA_CHARACTER.title": "Evanescia",
+  "EVANESCIA-EVANESCIA_CHARACTER.titleObject": "Evanescia",
+  "EVANESCIA-EVANESCIA_CHARACTER.description": "A born 2D goddess, forever a high school girl.",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounSubject": "she",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounObject": "her",
+  "EVANESCIA-EVANESCIA_CHARACTER.pronounPossessive": "hers",
+  "EVANESCIA-EVANESCIA_CHARACTER.possessiveAdjective": "her",
+  "EVANESCIA-EVANESCIA_CHARACTER.aromaPrinciple": "(placeholder) A faint scent of smoldering embers lingers in the air.",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierTitle": "Evanescia's Cards",
+  "EVANESCIA-EVANESCIA_CHARACTER.cardsModifierDescription": "Evanescia's cards now appear in rewards and shops.",
+  "EVANESCIA-EVANESCIA_CHARACTER.eventDeathPrevention": "(placeholder) Evanescia refuses to fall here.",
+  "EVANESCIA-EVANESCIA_CHARACTER.goldMonologue": "(placeholder) These coins... might come in handy.",
+  "EVANESCIA-EVANESCIA_CHARACTER.unlockText": "(placeholder) Unlock Evanescia.",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.alive.endTurnPing": "(placeholder) Not yet over.",
+  "EVANESCIA-EVANESCIA_CHARACTER.banter.dead.endTurnPing": "..."
+}
