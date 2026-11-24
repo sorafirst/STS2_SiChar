@@ -15,14 +15,12 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 点睛之笔：2 费 / 技能 / 消耗（升级去掉消耗）。
+/// 点睛之笔：2 费 / 技能。
 /// 选择手牌中最多 1（升级 2）张化物牌，使其获得「重放 1」。可以一张都不选。
 /// </summary>
 public sealed class SiBrushTip : SiCardModel
 {
     public SiBrushTip() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
-
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar> { new IntVar("Stacks", 1m) };
 
@@ -45,9 +43,5 @@ public sealed class SiBrushTip : SiCardModel
         }
     }
 
-    protected override void OnUpgrade()
-    {
-        DynamicVars["Stacks"].UpgradeValueBy(1m);       // 1 → 2
-        RemoveKeyword(CardKeyword.Exhaust);
-    }
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);   // 1 → 2
 }
