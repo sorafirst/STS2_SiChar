@@ -139,7 +139,7 @@
   "SICHAR-SI_SOIL_POUR.title": "灌壤",
   "SICHAR-SI_SOIL_POUR.description": "造成{Damage:diff()}点伤害。\n将1张[gold]息壤[/gold]洗入[gold]抽牌堆[/gold]。",
   "SICHAR-EVOLUTION.minionTitle": "化物",
-  "SICHAR-EVOLUTION.minionBody": "受祀点化而成的存在，以能力牌的形式附着在你身上。\n化物带「成长」：每次打出它都会累积层数，层数越高效果越强；同一张化物重复打出会按更高一阶结算。",
+  "SICHAR-EVOLUTION.minionBody": "受祀点化而成的存在。现在的化物是手里的一张衍生牌（行度 / 存禄 / 解燥 / 用奇），打出即结算，并带「保留」。\n[gold]写意[/gold]：化物体系的层数。每场战斗第一次获得写意时，先从四种化物理选一张加入手牌。",
   "SICHAR-SI_INK_TRACE.title": "引墨",
   "SICHAR-SI_INK_TRACE.description": "造成{Damage:diff()}点伤害。\n抽{Cards:diff()}张牌。",
   "SICHAR-SI_INK_TRACE.selectionScreenPrompt": "造成{Damage:diff()}点伤害，抽{Cards:diff()}张牌。",
@@ -317,5 +317,8 @@
   "SICHAR-SI_BEHEMOTH_MIGHT.description": "使场上的[gold]化物[/gold]各获得{Stacks:diff()}层。\n未上场的化物立刻上场，按它自己的阶位层数登场。",
   "SICHAR-SI_BEHEMOTH_MIGHT.selectionScreenPrompt": "让沉睡的巨兽自己站起来。",
   "SICHAR-SI_INK_SURGE.selectionScreenPrompt": "对所有敌人造成{Damage:diff()}点伤害，写意{WriteIntent:diff()}。",
-  "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "获得{Block:diff()}点格挡，写意{WriteIntent:diff()}。"
+  "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "获得{Block:diff()}点格挡，写意{WriteIntent:diff()}。",
+  "SICHAR-SI_REDRAW.title": "重绘",
+  "SICHAR-SI_REDRAW.description": "选择抽牌堆中的1张[gold]化物[/gold]牌，将其变化为任意一种[gold]化物[/gold]牌。",
+  "SICHAR-SI_REDRAW.selectionScreenPrompt": "把抽牌堆里的一张化物牌变成任意一种化物牌。"
 }

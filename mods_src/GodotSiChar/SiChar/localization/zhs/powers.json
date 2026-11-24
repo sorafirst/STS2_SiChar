@@ -108,5 +108,8 @@
   "SICHAR-SI_BEHEMOTH_MIGHT_POWER.description": "打出时，已在场的化物各获得2层（升级3层）；未上场的化物立刻上场。",
   "SICHAR-SI_STONE_ELIXIR_POWER.title": "蓄石",
   "SICHAR-SI_STONE_ELIXIR_POWER.description": "每次回合开始时，给予这名角色8层[gold]活力[/gold]，共{Amount}次。",
-  "SICHAR-SI_STONE_ELIXIR_POWER.smartDescription": "每次回合开始时，给予这名角色[blue]8[/blue]层[gold]活力[/gold]，共[blue]{Amount}[/blue]次。"
+  "SICHAR-SI_STONE_ELIXIR_POWER.smartDescription": "每次回合开始时，给予这名角色[blue]8[/blue]层[gold]活力[/gold]，共[blue]{Amount}[/blue]次。",
+  "SICHAR-SI_WRITE_INTENT_POWER.title": "写意",
+  "SICHAR-SI_WRITE_INTENT_POWER.description": "化物层数。每场战斗第一次获得写意时，先从四种化物理选一张加入手牌。",
+  "SICHAR-SI_WRITE_INTENT_POWER.smartDescription": "化物层数。每场战斗第一次获得写意时，先从四种化物理选一张加入手牌。"
 }

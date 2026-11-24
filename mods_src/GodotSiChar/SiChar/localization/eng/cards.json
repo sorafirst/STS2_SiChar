@@ -139,8 +139,8 @@
   "SICHAR-SI_INK_ARRAY.description": "Gain {Block:diff()} [gold]Block[/gold].\nWrite Intent {WriteIntent:diff()}.",
   "SICHAR-SI_SOIL_POUR.title": "Soil Pour",
   "SICHAR-SI_SOIL_POUR.description": "Deal {Damage:diff()} damage.\nShuffle 1 [gold]Xirang[/gold] into your [gold]draw pile[/gold].",
-  "SICHAR-EVOLUTION.minionTitle": "Minion",
-  "SICHAR-EVOLUTION.minionBody": "A being awakened by Si. It attaches to you as a Power.\nMinions grow: each play adds stacks, and higher stacks unlock stronger effects. Replaying the same Minion resolves at a higher tier.",
+  "SICHAR-EVOLUTION.minionTitle": "Creation",
+  "SICHAR-EVOLUTION.minionBody": "A being given form by Si. Creations are now derived cards in your hand (Xingdu / Cunlu / Jiezao / Yongqi): they resolve immediately and have Retain.\n[gold]Write Intent[/gold]: the Creation layer counter. The first time you gain Write Intent each combat, choose one of the four Creations to add to your hand.",
   "SICHAR-SI_RAMMED_EARTH.title": "Rammed Earth",
   "SICHAR-SI_RAMMED_EARTH.description": "Gain {Block:diff()} [gold]Block[/gold].\nEach [gold]Xirang[/gold] exhausted this combat lowers this card's cost by 1.",
   "SICHAR-SI_RAMMED_EARTH.selectionScreenPrompt": "Gain {Block:diff()} [gold]Block[/gold]; 1 cheaper per Xirang exhausted this combat.",
@@ -318,5 +318,8 @@
   "SICHAR-SI_INK_TRACE.description": "Deal {Damage:diff()} damage.\nDraw {Cards:diff()} cards.",
   "SICHAR-SI_INK_TRACE.selectionScreenPrompt": "Deal {Damage:diff()} damage and draw {Cards:diff()} cards.",
   "SICHAR-SI_INK_SURGE.selectionScreenPrompt": "Deal {Damage:diff()} damage to ALL enemies, Write Intent {WriteIntent:diff()}.",
-  "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "Gain {Block:diff()} Block, Write Intent {WriteIntent:diff()}."
+  "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "Gain {Block:diff()} Block, Write Intent {WriteIntent:diff()}.",
+  "SICHAR-SI_REDRAW.title": "Repaint",
+  "SICHAR-SI_REDRAW.description": "Choose a [gold]Creation[/gold] card in your draw pile and transform it into any [gold]Creation[/gold] card.",
+  "SICHAR-SI_REDRAW.selectionScreenPrompt": "Transform a Creation card in your draw pile into any Creation card."
 }
