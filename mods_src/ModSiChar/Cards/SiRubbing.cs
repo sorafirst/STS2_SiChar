@@ -46,5 +46,5 @@ public sealed class SiRubbing : SiCardModel
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);
 }

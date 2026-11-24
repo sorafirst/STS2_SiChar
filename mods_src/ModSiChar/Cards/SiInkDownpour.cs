@@ -14,7 +14,7 @@ namespace SiChar.Cards;
 /// </summary>
 public sealed class SiInkDownpour : SiCardModel
 {
-    private const int WriteIntentAmount = 30;
+    private const int WriteIntentAmount = 18;
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
@@ -32,5 +32,5 @@ public sealed class SiInkDownpour : SiCardModel
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(10m);   // 30 → 40
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(6m);   // 18 → 24
 }
