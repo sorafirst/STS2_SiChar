@@ -1,32 +1,39 @@
+using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
+using SiChar.Powers;
 
 namespace SiChar.Cards;
 
-/// <summary>
-/// 存禄（化物）：1 费 / 衍生 / 技能 / 自身 / 保留。获得 10 点格挡。
-/// </summary>
+/// <summary>存禄（化物）：1 费 / 衍生 / 技能 / 保留。10 格挡，写意每 5 层额外 +1。</summary>
 public sealed class SiFortune : SiCardModel
 {
     public override int MaxUpgradeLevel => 0;
-
-    /// <summary>化物牌标记（黄色关键词，渲染在描述最上面）+ 保留。</summary>
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiChar.Keywords.SiKeywords.Huawu, CardKeyword.Retain };
-
-    public SiFortune() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new BlockVar(10m, ValueProp.Move),
+        new CalculationBaseVar(10m),
+        new CalculationExtraVar(1m),
+        new CalculatedBlockVar(ValueProp.Move).WithMultiplier((card, _) => Steps(card)),
     };
+
+    public SiFortune() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
+
+    private static decimal Steps(CardModel card)
+    {
+        try { return card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / 5m); }
+        catch { return 0m; }
+    }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);
+        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.CalculatedBlock.Calculate(null), DynamicVars.CalculatedBlock.Props, cardPlay);
     }
 }
