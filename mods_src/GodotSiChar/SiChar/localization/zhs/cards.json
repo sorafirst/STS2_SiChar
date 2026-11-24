@@ -96,7 +96,7 @@
   "SICHAR-SI_BRUSH_TIP.description": "选择手牌中最多{Stacks:diff()}张[gold]化物牌[/gold]，使其获得[gold]重放[/gold]1。",
   "SICHAR-SI_BRUSH_TIP.selectionScreenPrompt": "让最多{Stacks:diff()}张化物牌获得重放1。",
   "SICHAR-SI_INK_DOWNPOUR.title": "泼墨成雨",
-  "SICHAR-SI_INK_DOWNPOUR.description": "[gold]写意[/gold]30。",
+  "SICHAR-SI_INK_DOWNPOUR.description": "[gold]写意[/gold]{Stacks:diff()}。",
   "SICHAR-SI_INK_DOWNPOUR.selectionScreenPrompt": "写意{Stacks:diff()}。",
   "SICHAR-SI_CONTEST.title": "画中争锋",
   "SICHAR-SI_CONTEST.description": "消耗1张[gold]息壤[/gold]。\n[gold]写意[/gold]{Stacks:diff()}。",

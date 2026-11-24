@@ -96,7 +96,7 @@
   "SICHAR-SI_BRUSH_TIP.description": "Choose up to {Stacks:diff()} [gold]Creation[/gold] card(s) in your hand; they gain [gold]Replay[/gold] 1.",
   "SICHAR-SI_BRUSH_TIP.selectionScreenPrompt": "Give up to {Stacks:diff()} Creations Replay 1.",
   "SICHAR-SI_INK_DOWNPOUR.title": "Ink Downpour",
-  "SICHAR-SI_INK_DOWNPOUR.description": "[gold]Write Intent[/gold] 30.",
+  "SICHAR-SI_INK_DOWNPOUR.description": "[gold]Write Intent[/gold] {Stacks:diff()}.",
   "SICHAR-SI_INK_DOWNPOUR.selectionScreenPrompt": "Write Intent {Stacks:diff()}.",
   "SICHAR-SI_CONTEST.title": "Contest in the Frame",
   "SICHAR-SI_CONTEST.description": "Exhaust 1 [gold]Xirang[/gold].\n[gold]Write Intent[/gold] {Stacks:diff()}.",
