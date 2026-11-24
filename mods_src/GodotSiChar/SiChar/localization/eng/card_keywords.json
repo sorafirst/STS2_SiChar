@@ -1,8 +1,8 @@
 {
- "SICHAR-GROWTH.title": "Growth",
- "SICHAR-GROWTH.description": "Grows permanently this run. Each play adds 1 progress, kept across combats and saves.\n3 plays: enters play with [gold]1 stack[/gold].\n6 plays: enters play with [gold]2 stacks[/gold], and accelerators give it 1 extra.",
- "SICHAR-HUAWU.title": "Creation",
- "SICHAR-HUAWU.description": "A being awakened by Si, attached to its bearer as a Power card. Every Creation has [gold]Growth[/gold].",
- "SICHAR-INKMARK.title": "Ink Mark",
- "SICHAR-INKMARK.description": "A stackable debuff. When Si's attack card hits an enemy with Ink Mark, consume 1 stack to deal 4 additional damage.\\nTriggers at most once per attack card per enemy; it does not expire at the end of your turn.\\nEvery stack consumed or recovered builds 1 [gold]Ink[/gold] on that enemy; at 5 Ink it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you gain 1 [gold]Ink Soil[/gold]."
+  "SICHAR-GROWTH.title": "Growth",
+  "SICHAR-GROWTH.description": "Grows permanently this run. Each play adds 1 progress, kept across combats and saves.\n3 plays: enters play with [gold]1 stack[/gold].\n6 plays: enters play with [gold]2 stacks[/gold], and accelerators give it 1 extra.",
+  "SICHAR-HUAWU.title": "Creation",
+  "SICHAR-HUAWU.description": "A being given form by Si. Creations are derived cards in your hand (Xingdu / Cunlu / Jiezao / Yongqi): they resolve immediately and have [gold]Retain[/gold].\n[gold]Write Intent[/gold] is the Creation layer counter: the first time you gain it each combat, choose a Creation to add to your hand.",
+  "SICHAR-INKMARK.title": "Ink Mark",
+  "SICHAR-INKMARK.description": "A stackable debuff. When Si's attack card hits an enemy with Ink Mark, consume 1 stack to deal 4 additional damage.\\nTriggers at most once per attack card per enemy; it does not expire at the end of your turn.\\nEvery stack consumed or recovered builds 1 [gold]Ink[/gold] on that enemy; at 5 Ink it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you gain 1 [gold]Ink Soil[/gold]."
 }

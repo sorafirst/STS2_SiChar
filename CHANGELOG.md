@@ -33,6 +33,7 @@
 - **修复：第一次写意没有弹「选择化物」**。根因：`CardSelectCmd.FromChooseACardScreen` 的源码里有硬限制 —— `if (cards.Count > 3) throw new ArgumentException(...)`，而我们传了 4 种化物，异常被 `try/catch` 吞掉，于是「什么都没发生」。改用 `CardSelectCmd.FromSimpleGrid`（支持任意张数，弹网格选择界面），并用自定义提示 `SICHAR-SI_CREA_PICK_PROMPT` = 「选择一张化物牌加入你的手牌。」；`重绘` 的目标选择同样从 `FromChooseACardScreen` 换成 `FromSimpleGrid`（提示 `SICHAR-SI_CREA_TRANSFORM_PROMPT`）。
 - **文案**：卡片描述里的「写意」全部加 `[gold]`（墨涌 / 墨阵 / 画中争锋 / 泼墨成雨 / 修补 / 机灵的伙计 / 5 张占位牌），写意 Power 的描述改成铸造同款句式：「每场战斗第一次[gold]写意[/gold]时，任选一张[gold]化物牌[/gold]加入你的[gold]手牌[/gold]。增加[gold]化物牌[/gold]的[gold]写意[/gold]层数。」
 - 版本 **v1.5.0**（第四提交）：dll `A04D0C9CF8F2EDA6C6A0A424EB9490CF`、pck `5FA0566D90368F67F74604E376A5CBFB`。
+- **化物牌关键词上卡面**：4 张化物牌（行度/存禄/解燥/用奇）的 `CanonicalKeywords` 加上 `SiKeywords.Huawu`，关键词标题改为 **化物牌**，会像「保留」一样以黄色关键词显示在描述最上方；关键词说明同步成新体系（衍生牌 + 保留 + 写意层数）。
 - 版本 **v1.5.0**（第二提交）：dll `F87BD556650DE5EDEFA17E4A1DE424AD`、pck `7A18AFE45306843B4DD0931C2DDDD534`。
 ## 2026-11-25
 

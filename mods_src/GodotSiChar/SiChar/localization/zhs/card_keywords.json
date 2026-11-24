@@ -1,8 +1,8 @@
 {
- "SICHAR-GROWTH.title": "成长",
- "SICHAR-GROWTH.description": "本局永久成长。每打出 1 次，进度 +1，跨战斗与读档保留。\n3 次：打出时自带[gold]1 层[/gold]。\n6 次：打出时自带[gold]2 层[/gold]，加速牌对它额外 +1 层。",
- "SICHAR-HUAWU.title": "化物",
- "SICHAR-HUAWU.description": "受祀点化而成的存在，以能力牌的形式附着在持有者身上。化物都带有[gold]成长[/gold]。",
- "SICHAR-INKMARK.title": "墨痕",
- "SICHAR-INKMARK.description": "可叠加的负面状态。祀对拥有墨痕的敌人打出攻击牌时，消耗1层墨痕，使该次攻击额外造成4点伤害。\\n每张攻击牌对每个敌人最多触发一次；墨痕不会随回合结束而消失。\\n每消耗或收回1层墨痕，该敌人积攒1点[gold]墨水[/gold]；墨水满5点时，该敌人获得1层[gold]易伤[/gold]和1层[gold]虚弱[/gold]，你的手牌中生成1张[gold]墨壤[/gold]。"
+  "SICHAR-GROWTH.title": "成长",
+  "SICHAR-GROWTH.description": "本局永久成长。每打出 1 次，进度 +1，跨战斗与读档保留。\n3 次：打出时自带[gold]1 层[/gold]。\n6 次：打出时自带[gold]2 层[/gold]，加速牌对它额外 +1 层。",
+  "SICHAR-HUAWU.title": "化物牌",
+  "SICHAR-HUAWU.description": "受祀点化而成的存在，现在是手里的一张衍生牌（行度 / 存禄 / 解燥 / 用奇），打出即结算，并带[gold]保留[/gold]。\n[gold]写意[/gold]是化物体系的层数：每场战斗第一次写意时，任选一张化物牌加入手牌。",
+  "SICHAR-INKMARK.title": "墨痕",
+  "SICHAR-INKMARK.description": "可叠加的负面状态。祀对拥有墨痕的敌人打出攻击牌时，消耗1层墨痕，使该次攻击额外造成4点伤害。\\n每张攻击牌对每个敌人最多触发一次；墨痕不会随回合结束而消失。\\n每消耗或收回1层墨痕，该敌人积攒1点[gold]墨水[/gold]；墨水满5点时，该敌人获得1层[gold]易伤[/gold]和1层[gold]虚弱[/gold]，你的手牌中生成1张[gold]墨壤[/gold]。"
 }

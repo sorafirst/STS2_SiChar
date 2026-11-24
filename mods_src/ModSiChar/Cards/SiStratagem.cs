@@ -16,7 +16,8 @@ public sealed class SiStratagem : SiCardModel
 {
     public override int MaxUpgradeLevel => 0;
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
+    /// <summary>化物牌标记（黄色关键词，渲染在描述最上面）+ 保留。</summary>
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiChar.Keywords.SiKeywords.Huawu, CardKeyword.Retain };
 
     public SiStratagem() : base(1, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy) { }
 
