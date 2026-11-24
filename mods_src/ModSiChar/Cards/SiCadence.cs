@@ -17,7 +17,11 @@ public sealed class SiCadence : SiCardModel
     public override int MaxUpgradeLevel => 0;
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar> { new CardsVar(2) };
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
+    {
+        new CardsVar(2),
+        new WriteIntentScaledVar("CardsNow", 2m, 1m, 10m),
+    };
 
     public SiCadence() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
 
@@ -25,6 +29,6 @@ public sealed class SiCadence : SiCardModel
     {
         int extra = 0;
         try { extra = (int)Math.Floor(SiWriteIntent.Of(Owner) / 10m); } catch { }
-        await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue + extra, Owner);
+        await CardPileCmd.Draw(choiceContext, 2 + extra, Owner);
     }
 }

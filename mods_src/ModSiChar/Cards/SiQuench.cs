@@ -19,7 +19,11 @@ public sealed class SiQuench : SiCardModel
     public override int MaxUpgradeLevel => 0;
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar> { new EnergyVar(2) };
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
+    {
+        new EnergyVar(2),
+        new WriteIntentScaledVar("EnergyNow", 2m, 1m, 20m),
+    };
 
     public SiQuench() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
 
