@@ -7,17 +7,13 @@ using SiChar.Powers;
 
 namespace SiChar.Cards;
 
-/// <summary>写意缩放用的变量：预览时把 BaseValue 刷成「基础 + 每档 × floor(写意/阈值)」。</summary>
-internal sealed class WriteIntentScaledVar : DynamicVar
+/// <summary>抽牌数按写意缩放（保留 CardsVar 的渲染，只是预览时刷新数值）。</summary>
+internal sealed class WriteIntentCardsVar : CardsVar
 {
-    private readonly decimal _base;
-    private readonly decimal _perStep;
     private readonly decimal _threshold;
 
-    public WriteIntentScaledVar(string name, decimal baseValue, decimal perStep, decimal threshold) : base(name, baseValue)
+    public WriteIntentCardsVar(int baseValue, decimal threshold) : base(baseValue)
     {
-        _base = baseValue;
-        _perStep = perStep;
         _threshold = threshold;
     }
 
@@ -26,11 +22,35 @@ internal sealed class WriteIntentScaledVar : DynamicVar
         try
         {
             decimal steps = card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / _threshold);
-            BaseValue = _base + steps * _perStep;
+            BaseValue = 2m + steps;
         }
         catch
         {
-            BaseValue = _base;
+            BaseValue = 2m;
+        }
+    }
+}
+
+/// <summary>能量按写意缩放（保留 EnergyVar 的能量图标渲染）。</summary>
+internal sealed class WriteIntentEnergyVar : EnergyVar
+{
+    private readonly decimal _threshold;
+
+    public WriteIntentEnergyVar(int baseValue, decimal threshold) : base(baseValue)
+    {
+        _threshold = threshold;
+    }
+
+    public override void UpdateCardPreview(CardModel card, CardPreviewMode previewMode, Creature? target, bool runGlobalHooks)
+    {
+        try
+        {
+            decimal steps = card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / _threshold);
+            BaseValue = 2m + steps;
+        }
+        catch
+        {
+            BaseValue = 2m;
         }
     }
 }

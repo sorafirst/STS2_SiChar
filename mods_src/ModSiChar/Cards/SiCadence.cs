@@ -19,8 +19,7 @@ public sealed class SiCadence : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new CardsVar(2),
-        new WriteIntentScaledVar("CardsNow", 2m, 1m, 10m),
+        new WriteIntentCardsVar(2, 10m),
     };
 
     public SiCadence() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }

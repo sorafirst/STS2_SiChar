@@ -21,8 +21,7 @@ public sealed class SiQuench : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new EnergyVar(2),
-        new WriteIntentScaledVar("EnergyNow", 2m, 1m, 20m),
+        new WriteIntentEnergyVar(2, 20m),
     };
 
     public SiQuench() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
