@@ -14,7 +14,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 一笔勾销：2 费 / 稀有 / 攻击 / 消耗 / 单体。
+/// 一笔勾销：3 费 / 稀有 / 攻击 / 消耗 / 单体。
 /// 基础 12 伤，之后每场战斗按「本场损失的生命值 × 1（升级 2）」永久加伤，
 /// 结构照搬本家 TheScythe：两个 [SavedProperty] 存进存档，DeckVersion 同步加，
 /// 所以牌组里的同一张牌也会跟着长，退出重进不清零。
@@ -31,7 +31,7 @@ public sealed class SiStrokeOut : SiCardModel
 
     private int _increasedDamage;
 
-    public SiStrokeOut() : base(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
+    public SiStrokeOut() : base(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
     {
     }
 
