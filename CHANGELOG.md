@@ -21,7 +21,9 @@
 - **重绘**（0 费 / 普通 / 技能）：选择抽牌堆中的 1 张化物牌，将其变化为任意一种化物牌（`CardSelectCmd.FromCombatPile` + `FromChooseACardScreen` + `CardCmd.TransformTo<T>`）；抽牌堆没有化物牌时不可打出。卡面用作者给的第二张图裁成 250×190（`sichar-si_redraw.png`），已进卡池 Common。
 - **写意首次召唤**：每场战斗第一次获得写意（Power 不存在 → 施加）时，先弹 4 选 1 选一张化物牌加入手牌，再叠层数（`SiWriteIntentPower.SummonFirstCrea`）。
 - 文案：化物关键词说明改成新体系（「化物是手里的衍生牌 + 写意层数 + 首次选一张入手」），新增写意 Power 的中英说明。
-- **待办**：罕见/稀有牌的转化名单（5 张不能转的按作者要求暂不动）。
+- **5 张不能转的牌统一改成「写意 10」**（作者要求，属占位）：巨兽之力（稀有·能力）、点睛之笔（罕见·技能）、献祭（罕见·攻击·全体）、移花接木（罕见·技能）、同气连枝（罕见·能力）。费用/稀有度/类型/卡面都不动，效果只剩 `写意 10`（`SiWriteIntent.Add(..., 10, this)`），中英描述同步为「写意{WriteIntent:diff()}。」。
+- 顺带清掉了这几张牌对旧体系的依赖（`SiMinionRegistry`、`SiMinionCard.KeywordTip()`、`SiSymbiosisPower` 等不再被卡牌引用；对应的 Power 类留在代码里但已无人使用）。
+- **待办**：化物的第二层设计（兑现牌如何读写意层数：机灵的伙计 / 画中争锋 / 泼墨成雨 / 修补）。
 - 版本 **v1.5.0**（第二提交）：dll `F87BD556650DE5EDEFA17E4A1DE424AD`、pck `7A18AFE45306843B4DD0931C2DDDD534`。
 ## 2026-11-25
 

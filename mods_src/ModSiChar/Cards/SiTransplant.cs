@@ -10,74 +10,23 @@ namespace SiChar.Cards;
 
 /// <summary>
 /// 移花接木：1 费 / 罕见 / 技能 / 自身。
-/// 把层数最多的化物的 N 层转给层数最少的化物（N = 1，升级 2）。
-/// 本家没有「从能力列表里选目标」的 UI 通道（CardSelectCmd 只认卡牌），
-/// 所以做成确定性自动结算：最多 → 最少；可打条件同此判定。
+/// 化物改版占位：这张牌依赖旧的「单个化物」体系（层数/存在），新版统一改成「写意 10」。
 /// </summary>
 public sealed class SiTransplant : SiCardModel
 {
-    public SiTransplant()
-        : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
-    {
-    }
+    private const int WriteIntentAmount = 10;
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("Stacks", 1m),
+        new IntVar("WriteIntent", WriteIntentAmount),
     };
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { SiMinionCard.KeywordTip() };
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
-    protected override bool IsPlayable => Owner == null || PickPair() != null;
+    public SiTransplant() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
 
-    protected override bool ShouldGlowGoldInternal => IsPlayable;
-
-    private (SiMinionPower From, SiMinionPower To)? PickPair()
+    protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (Owner == null)
-        {
-            return null;
-        }
-
-        List<SiMinionPower> all = SiMinionRegistry.All(Owner);
-        if (all.Count < 2)
-        {
-            return null;
-        }
-
-        SiMinionPower from = all[0];
-        SiMinionPower to = all[0];
-        foreach (SiMinionPower power in all)
-        {
-            if (power.Stacks > from.Stacks) from = power;
-            if (power.Stacks < to.Stacks) to = power;
-        }
-
-        if (ReferenceEquals(from, to) || from.Stacks <= 0)
-        {
-            return null;
-        }
-
-        return (from, to);
+        await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["WriteIntent"].IntValue, this);
     }
-
-    protected override Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
-    {
-        if (PickPair() is not { } pair)
-        {
-            return Task.CompletedTask;
-        }
-
-        int amount = System.Math.Min(DynamicVars["Stacks"].IntValue, pair.From.Stacks);
-        if (amount <= 0)
-        {
-            return Task.CompletedTask;
-        }
-
-        pair.From.RemoveStacks(amount);
-        pair.To.AddStacks(amount);
-        return Task.CompletedTask;
-    }
-
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);
 }
