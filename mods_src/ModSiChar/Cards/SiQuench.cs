@@ -1,53 +1,40 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Logging;
-using MegaCrit.Sts2.Core.HoverTips;
-using SiChar.Powers;
+using MegaCrit.Sts2.Core.Models;
 
 namespace SiChar.Cards;
 
 /// <summary>
-/// 解燥：1 费 / 罕见 / 能力 / 自身。运转端。
-/// 回合开始可消耗手牌 1 张：默认只吃状态 / 诅咒；3 层【兴云】放宽到任意一张；
-/// 6 层【降雨】每次消耗抽 1；10 层【消热恼】每回合首次消耗 +1 能量。
-/// 升级：只减 1 费。
-/// 全部可放弃，没有合法牌时完全不弹窗（见 SiQuenchPower）。
+/// 解燥（化物）：1 费 / 衍生 / 技能 / 自身 / 保留。消耗手牌中最多 3 张牌（自选）。
+/// 定位是「清理牌库」的工具牌：把诅咒、状态、多余的打击烧掉换牌库纯度。
 /// </summary>
-public sealed class SiQuench : SiMinionCard
+public sealed class SiQuench : SiCardModel
 {
-    public SiQuench()
-        : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
-    {
-    }
+    private const int ExhaustCount = 3;
 
-    protected override SiMinionPower FindLivePower() => Owner?.Creature?.GetPower<SiQuenchPower>();
+    public override int MaxUpgradeLevel => 0;
 
-    protected override IEnumerable<IHoverTip> MechanicTips => new[]
-    {
-        HoverTipFactory.FromKeyword(CardKeyword.Exhaust),
-    };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
 
-    /// <summary>卡面第一行只有本体效果；格挡已移除，不再拼升级行。</summary>
-    protected override string BaseLine(string entry, int stacks) => Line(entry + ".live.base");
+    public SiQuench() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        // 阶位取本次打出之前的值：这一次推进不该让重打收益连跳两级。
-        int tierAtPlay = Tier;
-        AddRunProgress(1);
-        (SiQuenchPower power, bool created) = await EnsurePower<SiQuenchPower>(choiceContext);
-        int gain = created ? SiMinionCard.InitialStacksForTier(tierAtPlay) : SiMinionCard.InitialStacksForTier(System.Math.Min(3, tierAtPlay + 1));
-        int bonus = created ? SiMinionCard.AcceleratorBonusForTier(tierAtPlay) : SiMinionCard.AcceleratorBonusForTier(System.Math.Min(3, tierAtPlay + 1));
-        Log.Info($"[SiChar] play SiQuench progress={RunProgress} tierAtPlay={tierAtPlay} created={created} gain={gain} bonus={bonus}");
-        power?.SeedStacks(gain, 0, bonus);
-    }
+        IEnumerable<CardModel> picked = await CardSelectCmd.FromHand(
+            choiceContext,
+            Owner,
+            new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, ExhaustCount),
+            null,
+            this);
 
-    protected override void OnUpgrade()
-    {
-        // 升级只减费：数值不随升级变化，避免卡面写成「2(3)」这种双值。
-        EnergyCost.UpgradeBy(-1);
+        foreach (CardModel card in picked.ToList())
+        {
+            await CardCmd.Exhaust(choiceContext, card);
+        }
     }
 }

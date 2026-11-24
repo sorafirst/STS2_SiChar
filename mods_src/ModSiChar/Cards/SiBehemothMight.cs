@@ -37,17 +37,18 @@ public sealed class SiBehemothMight : SiCardModel
     {
         int baseStacks = DynamicVars["Stacks"].IntValue;
 
-        await Settle<SiCadence, SiCadencePower>(choiceContext, baseStacks);
-        await Settle<SiStratagem, SiStratagemPower>(choiceContext, baseStacks);
-        await Settle<SiQuench, SiQuenchPower>(choiceContext, baseStacks);
-        await Settle<SiFortune, SiFortunePower>(choiceContext, baseStacks);
+        // TODO(化物改版占位)：四张化物已经从「能力牌」改成「衍生牌」，
+        // 这张稀有牌暂时只按旧的 4 个能力结算，等作者定完新版效果再重做。
+        await Settle<SiCadencePower>(choiceContext, baseStacks);
+        await Settle<SiStratagemPower>(choiceContext, baseStacks);
+        await Settle<SiQuenchPower>(choiceContext, baseStacks);
+        await Settle<SiFortunePower>(choiceContext, baseStacks);
 
         await PowerCmd.Apply<SiBehemothMightPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 
     /// <summary>单个化物的结算：在场就加层，不在场就以自己的阶位层数登场。</summary>
-    private async Task Settle<TCard, TPower>(PlayerChoiceContext choiceContext, int baseStacks)
-        where TCard : SiMinionCard
+    private async Task Settle<TPower>(PlayerChoiceContext choiceContext, int baseStacks)
         where TPower : SiMinionPower
     {
         if (Owner?.Creature == null)
@@ -62,8 +63,8 @@ public sealed class SiBehemothMight : SiCardModel
             return;
         }
 
-        // 阶位取牌组里那张同名化物的进度；没有这张牌（被移除 / 衍生）时按 1 阶处理。
-        int tier = Owner.Deck.Cards.OfType<TCard>().FirstOrDefault()?.Tier ?? 1;
+        // 阶位占位：旧版读牌组里同名化物的进度，新版暂时统一按 1 阶处理。
+        const int tier = 1;
 
         // Amount 不能传 0：引擎在 amount == 0 时直接 return，能力不会进状态栏。
         TPower created = await PowerCmd.Apply<TPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
