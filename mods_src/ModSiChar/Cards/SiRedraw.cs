@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 
 namespace SiChar.Cards;
@@ -54,11 +55,13 @@ public sealed class SiRedraw : SiCardModel
             return;
         }
 
-        CardModel? target = await CardSelectCmd.FromChooseACardScreen(
+        // FromChooseACardScreen 只支持 <= 3 张，这里有 4 种化物，用网格选择。
+        CardModel? target = (await CardSelectCmd.FromSimpleGrid(
             choiceContext,
             CreaCandidates(Owner),
             Owner,
-            canSkip: true);
+            new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1)))
+            .FirstOrDefault();
 
         if (target == null)
         {

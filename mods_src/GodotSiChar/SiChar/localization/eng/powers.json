@@ -103,6 +103,6 @@
   "SICHAR-SI_STONE_ELIXIR_POWER.description": "At the start of this creature's turn, it gains 8 [gold]Vigor[/gold]. {Amount} time(s) left.",
   "SICHAR-SI_STONE_ELIXIR_POWER.smartDescription": "At the start of this creature's turn, it gains [blue]8[/blue] [gold]Vigor[/gold]. [blue]{Amount}[/blue] time(s) left.",
   "SICHAR-SI_WRITE_INTENT_POWER.title": "Write Intent",
-  "SICHAR-SI_WRITE_INTENT_POWER.description": "Creation layers. The first time you gain Write Intent each combat, choose one of the four Creations to add to your hand.",
-  "SICHAR-SI_WRITE_INTENT_POWER.smartDescription": "Creation layers. The first time you gain Write Intent each combat, choose one of the four Creations to add to your hand."
+  "SICHAR-SI_WRITE_INTENT_POWER.description": "The first time you gain [gold]Write Intent[/gold] each combat, choose a [gold]Creation[/gold] to add to your [gold]hand[/gold]. Increases the [gold]Write Intent[/gold] layers of your [gold]Creations[/gold].",
+  "SICHAR-SI_WRITE_INTENT_POWER.smartDescription": "The first time you gain [gold]Write Intent[/gold] each combat, choose a [gold]Creation[/gold] to add to your [gold]hand[/gold]. Increases the [gold]Write Intent[/gold] layers of your [gold]Creations[/gold]."
 }

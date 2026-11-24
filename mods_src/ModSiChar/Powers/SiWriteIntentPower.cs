@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
 using BaseLib.Abstracts;
 using MegaCrit.Sts2.Core.CardSelection;
@@ -8,6 +9,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using SiChar.Cards;
@@ -53,11 +55,14 @@ public sealed class SiWriteIntentPower : CustomPowerModel
     {
         try
         {
-            CardModel? chosen = await CardSelectCmd.FromChooseACardScreen(
+            // 注意：FromChooseACardScreen 只接受 <= 3 张（>3 直接抛 ArgumentException），
+            // 我们有 4 种化物，必须用 FromSimpleGrid。
+            CardModel? chosen = (await CardSelectCmd.FromSimpleGrid(
                 choiceContext,
                 SiRedraw.CreaCandidates(owner),
                 owner,
-                canSkip: false);
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_PICK_PROMPT"), 1)))
+                .FirstOrDefault();
 
             if (chosen != null)
             {
