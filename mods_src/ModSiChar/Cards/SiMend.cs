@@ -1,59 +1,53 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.ValueProps;
 using SiChar.Powers;
 
 namespace SiChar.Cards;
 
 /// <summary>
-/// 修补：1 费 / 稀有 / 技能 / 自身。
-/// 消耗三个牌堆里的全部墨壤，每张给 3 层写意（升级 4）。
-/// 化物改版：原来「每层化物 +3」，现在把墨壤直接换算成写意。
+/// 修补：1 费 / 稀有 / 技能。
+/// 移除所有敌人身上的墨痕，每移除 1 层，写意 2（升级 3）。
 /// </summary>
 public sealed class SiMend : SiCardModel
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
-    {
-        new IntVar("Stacks", 3m),
-    };
+    public SiMend() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
+
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar> { new IntVar("Stacks", 2m) };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
-    public SiMend() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self)
-    {
-    }
-
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        IEnumerable<CardModel> inkSoils = new[]
-            {
-                PileType.Hand.GetPile(Owner),
-                PileType.Discard.GetPile(Owner),
-                PileType.Draw.GetPile(Owner),
-            }
-            .SelectMany(pile => pile.Cards)
-            .Where(card => card is SiInkSoil)
-            .ToList();
+        int removed = 0;
 
-        int count = 0;
-        foreach (CardModel card in inkSoils)
+        foreach (MegaCrit.Sts2.Core.Entities.Creatures.Creature enemy in CombatState.HittableEnemies)
         {
-            await CardCmd.Exhaust(choiceContext, card);
-            count++;
+            SiInkMarkPower? mark = enemy.GetPower<SiInkMarkPower>();
+            if (mark == null || mark.Amount <= 0m)
+            {
+                continue;
+            }
+
+            removed += (int)mark.Amount;
+            await PowerCmd.Remove(mark);
         }
 
-        if (count <= 0)
+        if (removed <= 0)
         {
             return;
         }
 
-        await SiWriteIntent.Add(choiceContext, Owner, count * DynamicVars["Stacks"].IntValue, this);
+        await SiWriteIntent.Add(choiceContext, Owner, removed * DynamicVars["Stacks"].IntValue, this);
     }
 
     protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);

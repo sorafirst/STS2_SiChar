@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -9,16 +10,14 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 同气连枝：1 费 / 罕见 / 能力 / 自身。
-/// 化物改版占位：这张牌依赖旧的「单个化物」体系（层数/存在），新版统一改成「写意 10」。
+/// 画意（原同气连枝）：1 费 / 能力 / 自身。
+/// 每个我方回合开始时，写意 4（升级 5）层。
 /// </summary>
 public sealed class SiSymbiosis : SiCardModel
 {
-    private const int WriteIntentAmount = 10;
-
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("WriteIntent", WriteIntentAmount),
+        new IntVar("Stacks", 4m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
@@ -27,6 +26,8 @@ public sealed class SiSymbiosis : SiCardModel
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["WriteIntent"].IntValue, this);
+        await PowerCmd.Apply<SiHuayiPower>(choiceContext, Owner.Creature, DynamicVars["Stacks"].IntValue, Owner.Creature, this);
     }
+
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);
 }

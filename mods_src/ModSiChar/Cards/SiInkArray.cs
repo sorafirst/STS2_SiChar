@@ -37,4 +37,10 @@ public sealed class SiInkArray : SiCardModel
         await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["WriteIntent"].IntValue, this);
     }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars.Block.UpgradeValueBy(3m);             // 8 → 11
+        DynamicVars["WriteIntent"].UpgradeValueBy(1m);    // 4 → 5
+    }
 }

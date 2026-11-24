@@ -19,13 +19,13 @@ public sealed class SiContest : SiCardModel
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("Stacks", 3m),
+        new IntVar("Stacks", 7m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
     public SiContest()
-        : base(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
+        : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
     }
 
@@ -41,5 +41,5 @@ public sealed class SiContest : SiCardModel
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 7 → 9
 }

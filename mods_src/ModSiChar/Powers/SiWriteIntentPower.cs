@@ -59,7 +59,7 @@ public sealed class SiWriteIntentPower : CustomPowerModel
             // 我们有 4 种化物，必须用 FromSimpleGrid。
             CardModel? chosen = (await CardSelectCmd.FromSimpleGrid(
                 choiceContext,
-                SiRedraw.CreaCandidates(owner),
+                SiCreaUtil.Candidates(owner),
                 owner,
                 new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_PICK_PROMPT"), 1)))
                 .FirstOrDefault();

@@ -40,4 +40,10 @@ public sealed class SiInkSurge : SiCardModel
 
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["WriteIntent"].IntValue, this);
     }
+
+    protected override void OnUpgrade()
+    {
+        DynamicVars.Damage.UpgradeValueBy(2m);            // 8 → 10
+        DynamicVars["WriteIntent"].UpgradeValueBy(1m);    // 5 → 6
+    }
 }
