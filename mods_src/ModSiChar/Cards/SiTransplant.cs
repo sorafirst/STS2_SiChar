@@ -47,14 +47,14 @@ public sealed class SiTransplant : SiCardModel
     {
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
 
-        // 先数「本次之前」的命中次数，结算完再算就会把自己这一下算进去。
-        int hits = HitsOnTarget(cardPlay.Target);
-
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
             .Targeting(cardPlay.Target)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
+
+        // 结算之后再数：本次这一下也算「对目标造成过 1 次伤害」，所以至少写意 2。
+        int hits = HitsOnTarget(cardPlay.Target);
 
         await PowerCmd.Apply<SiYihuaPower>(choiceContext, Owner.Creature, DynamicVars["WriteIntent"].IntValue, Owner.Creature, this);
 
