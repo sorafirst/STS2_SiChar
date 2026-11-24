@@ -28,11 +28,11 @@ public sealed class SiRubbing : SiCardModel
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        // 只从抽牌堆 / 弃牌堆取（不含消耗堆，作者要求）。
         List<CardModel> creas = new[]
             {
                 PileType.Draw.GetPile(Owner),
                 PileType.Discard.GetPile(Owner),
-                PileType.Exhaust.GetPile(Owner),
             }
             .SelectMany(pile => pile.Cards)
             .Where(SiCreaUtil.IsCrea)
