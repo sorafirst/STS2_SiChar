@@ -35,16 +35,9 @@ public sealed class SiXirang : SiCardModel
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        // 平衡改动：取消「然后弃 1 张牌」—— 0 费抽 2 弃 1 配合枢转的过牌，
+        // 让燃料流的每张牌都在净赚手牌。现在只保留固定抽 2。
         await CardPileCmd.Draw(choiceContext, 2, Owner);
-        // 抽 2 之后可能一张都没抽到（牌堆空），FromHandForDiscard 会返回空集合，Discard 安全。
-        await CardCmd.Discard(
-            choiceContext,
-            await CardSelectCmd.FromHandForDiscard(
-                choiceContext,
-                Owner,
-                new CardSelectorPrefs(CardSelectorPrefs.DiscardSelectionPrompt, 1),
-                null,
-                this));
     }
 
     /// <summary>

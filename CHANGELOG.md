@@ -5,6 +5,22 @@
 
 ---
 
+## 2026-11-24
+
+### 数值
+- **引墨**：取消「若本回合消耗过息壤，再抽 1 张牌」；其余不变（1 费 8(9) 伤害、抽 1(2)）。`SiInkTrace` 里删掉了 `WasXirangExhaustedThisTurn` 与条件抽牌，卡面也不再有「条件成立时描金」。
+- **向渊行**：伤害 **7(10) → 6(8)**（`DamageVar(7m) → 6m`，升级 +3 → +2）。段数机制不变。
+- **展卷**：新增打出限制 —— **本回合未消耗过息壤才能打出**（`IsPlayable => !FuelConsumedThisTurn`，判定读战斗历史 `CardExhaustedEntry` + `SiFuel.IsFuel`）；抽 2(3) 不变。
+- **丹青不渝**：去掉「抽 2 张牌」；保留 0 费 → 2(3) 能量 + 2 张息壤。
+- **息壤**：去掉「然后弃 1 张牌」；现在是 0 费**抽 2**、保留、消耗。
+- **回响**：费用 **2 → 3**，新增 **[虚无]**；升级从「减 1 费」改为「**移除虚无**」（`RemoveKeyword(CardKeyword.Ethereal)`）。
+
+### 文案
+- 上述 6 张卡的中英描述同步：引墨去掉条件句、展卷加限制句、丹青不渝去抽牌行、息壤改为「抽2张牌」、回响补「虚无：回合结束时若仍在手牌中，此牌被消耗。」；顺带补上了 **引墨缺的英文条目**（`SICHAR-SI_INK_TRACE.*` 之前 eng 表里没有，是本地化缺口的漏网）。
+
+### 工程
+- 版本 **v1.4.3**：dll `1E1594753FA1A7E0A9DB3DC6F0A1C445`、pck `57BF5CFD9E3BC25C1340FB3D4DC91640`，已装机（本地 > 工坊，游戏会加载本地这份）。**未上传工坊**（工坊条目当前处于人工审核队列，审核期间不再提交）。
+- 这批改动已在 git 里留痕：基线 `v1.4.2`（`eb99456`），本次提交消息 `balance: 引墨/向渊行/展卷/丹青不渝/息壤/回响`，随时可 `git diff v1.4.2` 回看或 `git checkout v1.4.2 -- mods_src/ModSiChar/Cards/` 回滚。
 ## 2026-11-23
 
 ### 新增
@@ -23,6 +39,8 @@
 - **v1.4.2 已静默更新到创意工坊**（无更新说明、简介未动）。content：`SiChar.dll` `4989962A548D108C26AE39E60C42CA98`（335,360 B）、`SiChar.pck` 未变（`3492879D…`）、`SiChar.json` `v1.4.2`、`config.json`、`assets3d/`。上传日志 `bytes processed: 336490/336490`（只补 dll + json + config.json）、`Successfully uploaded … id 3833583546`、`No modifications were made to dependencies.`、`Failed to set` 0。备份 `workshop.json.bak-silent-v142-*`。
   内容：修复「敌人 / 化物受击时也会播放祀的受击语音」（`AnimationTrigger` 里新增 `IsTargetCharacter` 判定）。简介里的版本块仍是 `v1.4.1`（静默没动），下次带说明更新时一起改。
 - 本地与工坊现在都是 `v1.4.2`，**下次改本地代码前先抬到 v1.4.3**。
+- **工坊主展示图又变黑 → 重传 v5 预览 + 判定为 Steam 图片 CDN 侧问题**。本地 12 张预览复核全部正常（基线 JPEG、1200 宽、81–276 KB，远低于 Steam 1 MB 上限），条目右栏缩略图（PNG）能正常显示、只有画廊大图黑 → 典型的 `images.steamusercontent.com` / `steamuserimages` 拉不到图（国内网络/加速器问题，非资源损坏）。处置：全部预览重编码为 **1200 宽 / q85**（比 1280 更小更快）并改名 `_v5` 强制 Steam 重新生成图片 ID，上传日志 `Adding new preview file` ×12 + `Removing preview file` ×12、`Successfully uploaded`；changeNote 静默（None）。备份 `workshop.json.bak-prev-v5-*`。
+  参考：[贴吧](https://tieba.baidu.com/p/5443286593)、[知乎](https://zhuanlan.zhihu.com/p/112357936)、[SteamWorkshopImageRepair](https://blog.gitcode.com/b32f83cf6cd561974bb6f41ca13c8012.html)。
 
 ### 工程
 - **修复：工坊版 3D 立绘不生效（一直是 2D）**。玩家侧日志：`[SiChar] build v1.4.0 loaded from …workshop\content\2868840\3833583546\SiChar.dll`、`SiChar: voice loaded …`、`SiChar: 3D avatar initialized, target=Fool, res=2048` —— 初始化成功但 `target=Fool`。根因：`SkinConfig.TargetCharacter` 的**代码默认值写的是本体的 "Fool"**（当初逆向 TyphlosFoolSkin 时留下的），而角色匹配只从 `config.json` 或这个默认值来（`Skin3DBridge.ApplyToRuntime` 不覆盖 TargetCharacter）。本地 `mods/SiChar/config.json` 里写着 `SiCharacter` 所以本地一直正常；工坊包**没有带 config.json** → 走默认值 → 只对 Fool 挂 overlay，祀始终是 2D。

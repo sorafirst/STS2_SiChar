@@ -1,5 +1,8 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Combat.History.Entries;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -9,9 +12,9 @@ namespace SiChar.Cards;
 
 /// <summary>
 /// 展卷：0 费 / 罕见 / 技能 / 自身。抽 2 张牌（升级 3 张），不带消耗。
-/// 全池唯一的干净抽牌：不换燃料、不挂墨痕、不要条件，只负责把手牌接上。
-/// 0 费无代价的抽牌在本家属于上沿（本家的 0 费抽 2 多带消耗或弃牌），
-/// 所以它的位置很明确 —— 引擎件，不进任何体系的结算链。
+/// 平衡改动：加「本回合未消耗过息壤才能打出」的限制。
+/// 它原本是 0 费无条件的 2 抽，燃料流烧完燃料后还能靠它继续接牌；
+/// 加上限制之后，它只能当「开局接牌」，不能再给燃料流的爆发回合补牌。
 /// </summary>
 public sealed class SiUnroll : SiCardModel
 {
@@ -21,6 +24,24 @@ public sealed class SiUnroll : SiCardModel
     {
         new CardsVar(2)
     };
+
+    /// <summary>本回合只要消耗过息壤，这张牌就不能打（卡面变灰）。</summary>
+    protected override bool IsPlayable => Owner == null || !FuelConsumedThisTurn;
+
+    private bool FuelConsumedThisTurn
+    {
+        get
+        {
+            if (Owner == null || CombatState == null)
+            {
+                return false;
+            }
+
+            return CombatManager.Instance.History.Entries
+                .OfType<CardExhaustedEntry>()
+                .Any(en => en.HappenedThisTurn(CombatState) && en.Actor == Owner.Creature && SiFuel.IsFuel(en.Card));
+        }
+    }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

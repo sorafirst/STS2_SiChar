@@ -26,7 +26,7 @@ public sealed class SiAbyssWalk : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new DamageVar(7m, ValueProp.Move),
+        new DamageVar(6m, ValueProp.Move),
         // 段数公式：CalculationBase + CalculationExtra × 乘数 = 1 + 1 × 本回合消耗的息壤数。
         new CalculationBaseVar(1m),
         new CalculationExtraVar(1m),
@@ -57,6 +57,6 @@ public sealed class SiAbyssWalk : SiCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(2m);
     }
 }

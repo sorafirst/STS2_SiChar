@@ -12,14 +12,18 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 回响：2（升级 1）费 / 稀有 / 能力 / 自身。
+/// 回响：3 费 / 稀有 / 能力 / 自身 / 虚无。
 /// 每回合第一张牌结算后复制一张入手，复制品本回合 0 费且带消耗。
 /// 定位是「把回合第一张的节奏变成两份」：先打节流再打它的复制、先打落墨再补一刀，
 /// 它自己不算第一张（能力结算完，第一张额度留给下一张牌）。
+/// 平衡改动：费用 2 → 3，并加「虚无」；升级从「减 1 费」改为「移除虚无」。
 /// </summary>
 public sealed class SiEcho : SiCardModel
 {
-    public SiEcho() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+    public SiEcho() : base(3, CardType.Power, CardRarity.Rare, TargetType.Self) { }
+
+    /// <summary>虚无：回合结束时若还在手里就被消耗（升级移除）。</summary>
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Ethereal };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
@@ -48,5 +52,5 @@ public sealed class SiEcho : SiCardModel
         await PowerCmd.Apply<SiEchoPower>(choiceContext, Owner.Creature, DynamicVars["Echo"].BaseValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
+    protected override void OnUpgrade() => RemoveKeyword(CardKeyword.Ethereal);
 }
