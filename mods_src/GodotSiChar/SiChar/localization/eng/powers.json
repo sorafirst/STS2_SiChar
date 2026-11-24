@@ -109,6 +109,6 @@
   "SICHAR-SI_HUAYI_POWER.description": "At the start of your turn, gain Write Intent.",
   "SICHAR-SI_HUAYI_POWER.smartDescription": "At the start of your turn, Write Intent [blue]{Amount}[/blue].",
   "SICHAR-SI_YIHUA_POWER.title": "Move and Graft",
-  "SICHAR-SI_YIHUA_POWER.description": "Whenever you deal damage this turn, gain Write Intent.",
-  "SICHAR-SI_YIHUA_POWER.smartDescription": "Whenever you deal damage this turn, Write Intent [blue]{Amount}[/blue]."
+  "SICHAR-SI_YIHUA_POWER.description": "Whenever you deal damage to the target this turn, gain Write Intent.",
+  "SICHAR-SI_YIHUA_POWER.smartDescription": "Whenever you deal damage to the target this turn, Write Intent [blue]{Amount}[/blue]."
 }

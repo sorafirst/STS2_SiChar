@@ -13,11 +13,13 @@ using SiChar.Cards;
 namespace SiChar.Powers;
 
 /// <summary>
-/// 移花接木的提示位：本回合你每造成 1 次伤害，写意 Amount 层。回合结束自动移除。
-/// 触发点挂 AfterDamageGiven（dealer 是自己），配合卡面「本回合每对目标造成1次伤害，写意2」。
+/// 移花接木的提示位：本回合你对**目标**每造成 1 次伤害，写意 Amount 层。回合结束自动移除。
+/// 目标由卡牌打出时写进 Target。
 /// </summary>
 public sealed class SiYihuaPower : CustomPowerModel
 {
+    public Creature? Target { get; set; }
+
     public override PowerType Type => PowerType.Buff;
 
     public override PowerStackType StackType => PowerStackType.Counter;
@@ -29,6 +31,11 @@ public sealed class SiYihuaPower : CustomPowerModel
     public override async Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer, DamageResult result, ValueProp props, Creature target, CardModel? cardSource)
     {
         if (Owner?.Player == null || dealer == null || dealer != Owner || Amount <= 0m)
+        {
+            return;
+        }
+
+        if (Target == null || target != Target)
         {
             return;
         }

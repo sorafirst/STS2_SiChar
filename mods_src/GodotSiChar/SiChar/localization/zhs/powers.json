@@ -116,6 +116,6 @@
   "SICHAR-SI_HUAYI_POWER.description": "你的回合开始时，增加写意层数。",
   "SICHAR-SI_HUAYI_POWER.smartDescription": "你的回合开始时，写意[blue]{Amount}[/blue]层。",
   "SICHAR-SI_YIHUA_POWER.title": "移花接木",
-  "SICHAR-SI_YIHUA_POWER.description": "本回合你每造成1次伤害，写意层数。",
-  "SICHAR-SI_YIHUA_POWER.smartDescription": "本回合你每造成1次伤害，写意[blue]{Amount}[/blue]层。"
+  "SICHAR-SI_YIHUA_POWER.description": "本回合你对目标每造成1次伤害，写意层数。",
+  "SICHAR-SI_YIHUA_POWER.smartDescription": "本回合你对目标每造成1次伤害，写意[blue]{Amount}[/blue]层。"
 }

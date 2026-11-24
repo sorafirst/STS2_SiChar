@@ -32,7 +32,12 @@ public sealed class SiTransplant : SiCardModel
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
 
         // 先挂「每次伤害 → 写意」的能力，再打伤害：自己这一下也算 1 次。
-        await PowerCmd.Apply<SiYihuaPower>(choiceContext, Owner.Creature, DynamicVars["WriteIntent"].IntValue, Owner.Creature, this);
+        SiYihuaPower? mark = await PowerCmd.Apply<SiYihuaPower>(
+            choiceContext, Owner.Creature, DynamicVars["WriteIntent"].IntValue, Owner.Creature, this);
+        if (mark != null)
+        {
+            mark.Target = cardPlay.Target;
+        }
 
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this, cardPlay)
