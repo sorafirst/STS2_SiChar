@@ -47,6 +47,9 @@
   - **修补** → 1 费/稀有/技能：移除所有敌人的墨痕，每层写意 2(3)；
   - **巨兽之力** → 稀有/技能/2(1) 费/消耗：将手牌中所有牌变化为随机化物牌（新增 `SiCreaUtil.TransformToRandomCrea`，随机数走 `Rng.CombatCardGeneration` 保证联机一致）。
 - 版本 **v1.5.0**（第五提交）：dll `C10FB37D25322E9E3B3812F6D10E9072`、pck `79661DE615A2B3BE8370A093BAFDCC1F`。
+- **画意 Power**：图标改成卡面缩略图（`si_huayi_icon.png` / `_big.png`，从 `sichar-si_symbiosis.png` 裁方形），补上缺失的本地化 —— `SICHAR-SI_HUAYI_POWER` 标题「画意」、描述「你的回合开始时，增加写意层数。」（此前显示的是原始 key）。
+- **移花接木**：打出后会在能力栏挂一个提示位 `SiYihuaPower`（图标取卡面 `sichar-si_transplant.png`），description/smartDescription「本回合你每对目标造成过1次伤害，写意[blue]{Amount}[/blue]层。」，`AfterSideTurnEnd` 自动移除。
+- 版本 dll `7BC3F3D8…`、pck `288CD5E1…`。
 - **文案精简（作者要求，别再自己加解释）**：
   - 移花接木：删掉「（不含本次）」括号；
   - 运筹：删掉「（最低为0）」；

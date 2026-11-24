@@ -104,5 +104,11 @@
   "SICHAR-SI_STONE_ELIXIR_POWER.smartDescription": "At the start of this creature's turn, it gains [blue]8[/blue] [gold]Vigor[/gold]. [blue]{Amount}[/blue] time(s) left.",
   "SICHAR-SI_WRITE_INTENT_POWER.title": "Write Intent",
   "SICHAR-SI_WRITE_INTENT_POWER.description": "The first time you gain [gold]Write Intent[/gold] each combat, choose a [gold]Creation[/gold] to add to your [gold]hand[/gold]. Increases the [gold]Write Intent[/gold] layers of your [gold]Creations[/gold].",
-  "SICHAR-SI_WRITE_INTENT_POWER.smartDescription": "The first time you gain [gold]Write Intent[/gold] each combat, choose a [gold]Creation[/gold] to add to your [gold]hand[/gold]. Increases the [gold]Write Intent[/gold] layers of your [gold]Creations[/gold]."
+  "SICHAR-SI_WRITE_INTENT_POWER.smartDescription": "The first time you gain [gold]Write Intent[/gold] each combat, choose a [gold]Creation[/gold] to add to your [gold]hand[/gold]. Increases the [gold]Write Intent[/gold] layers of your [gold]Creations[/gold].",
+  "SICHAR-SI_HUAYI_POWER.title": "Painted Intent",
+  "SICHAR-SI_HUAYI_POWER.description": "At the start of your turn, gain Write Intent.",
+  "SICHAR-SI_HUAYI_POWER.smartDescription": "At the start of your turn, Write Intent [blue]{Amount}[/blue].",
+  "SICHAR-SI_YIHUA_POWER.title": "Move and Graft",
+  "SICHAR-SI_YIHUA_POWER.description": "For each time you damaged the target this turn, gain Write Intent.",
+  "SICHAR-SI_YIHUA_POWER.smartDescription": "For each time you damaged the target this turn, Write Intent [blue]{Amount}[/blue]."
 }

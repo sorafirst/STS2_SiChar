@@ -16,9 +16,9 @@ public sealed class SiHuayiPower : CustomPowerModel
 
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override string CustomPackedIconPath => "res://SiChar/art/si_write_intent_icon.png";
+    public override string CustomPackedIconPath => "res://SiChar/art/si_huayi_icon.png";
 
-    public override string CustomBigIconPath => "res://SiChar/art/si_write_intent_big.png";
+    public override string CustomBigIconPath => "res://SiChar/art/si_huayi_big.png";
 
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {

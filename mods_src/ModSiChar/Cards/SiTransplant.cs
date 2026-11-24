@@ -56,6 +56,8 @@ public sealed class SiTransplant : SiCardModel
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 
+        await PowerCmd.Apply<SiYihuaPower>(choiceContext, Owner.Creature, DynamicVars["WriteIntent"].IntValue, Owner.Creature, this);
+
         if (hits <= 0)
         {
             return;
