@@ -47,7 +47,7 @@ public sealed class SiCoop : SiCardModel
             // 全是同名：直接选要融的卡，不分主次。
             picked = (await CardSelectCmd.FromHand(
                 choiceContext, Owner,
-                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_COOP_PICK_PROMPT"), 2, creas.Count),
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_COOP_PICK_PROMPT"), 2, Math.Min(3, creas.Count)),
                 SiCreaUtil.IsCrea, this)).ToList();
             if (picked.Count < 2)
             {
@@ -67,7 +67,7 @@ public sealed class SiCoop : SiCardModel
             picked = new List<CardModel> { main };
             picked.AddRange(await CardSelectCmd.FromHand(
                 choiceContext, Owner,
-                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_COOP_ADD_PROMPT"), 1, others.Count),
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_COOP_ADD_PROMPT"), 1, Math.Min(2, others.Count)),   // 主卡 + 至多 2 张叠加 = 3 张
                 card => card != main && SiCreaUtil.IsCrea(card), this));
         }
 

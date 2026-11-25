@@ -328,7 +328,7 @@
   "SICHAR-SI_FLOW.selectionScreenPrompt": "接下来{Stacks:diff()}张化物牌免费。",
   "SICHAR-SI_CREA_PICK_ANY_PROMPT": "选择任意张手牌。",
   "SICHAR-SI_COOP.title": "合作",
-  "SICHAR-SI_COOP.description": "选择[gold]手牌[/gold]中的任意[gold]化物牌[/gold]，将其[gold]融合[/gold]。",
+  "SICHAR-SI_COOP.description": "选择[gold]手牌[/gold]中至多3张[gold]化物牌[/gold]，将其[gold]融合[/gold]。",
   "SICHAR-SI_COOP.selectionScreenPrompt": "选择手牌中的化物牌融合。",
   "SICHAR-SI_COOP_PICK_PROMPT": "选择要融合的化物牌。",
   "SICHAR-SI_COOP_MAIN_PROMPT": "选择主卡牌（决定写意成长）。",

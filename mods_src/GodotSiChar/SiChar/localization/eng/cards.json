@@ -329,7 +329,7 @@
   "SICHAR-SI_FLOW.selectionScreenPrompt": "Next {Stacks:diff()} Creations are free.",
   "SICHAR-SI_CREA_PICK_ANY_PROMPT": "Choose any number of cards.",
   "SICHAR-SI_COOP.title": "Cooperation",
-  "SICHAR-SI_COOP.description": "Choose any [gold]Creation[/gold] cards in your [gold]hand[/gold] and [gold]Fuse[/gold] them.",
+  "SICHAR-SI_COOP.description": "Choose up to 3 [gold]Creation[/gold] cards in your [gold]hand[/gold] and [gold]Fuse[/gold] them.",
   "SICHAR-SI_COOP.selectionScreenPrompt": "Fuse Creation cards in your hand.",
   "SICHAR-SI_COOP_PICK_PROMPT": "Choose Creations to fuse.",
   "SICHAR-SI_COOP_MAIN_PROMPT": "Choose the main card (it keeps Write Intent scaling).",
