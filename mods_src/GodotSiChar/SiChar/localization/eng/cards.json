@@ -320,7 +320,7 @@
   "SICHAR-SI_INK_SURGE.selectionScreenPrompt": "Transform 1 card in your discard pile into a Creation.",
   "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "Gain {Block:diff()} Block, [gold]Write Intent[/gold] {WriteIntent:diff()}.",
   "SICHAR-SI_REDRAW.title": "Repaint",
-  "SICHAR-SI_REDRAW.description": "Transform 1 [gold]Creation[/gold] card in your hand into any [gold]Creation[/gold], [gold]Write Intent[/gold] {Stacks:diff()}.\nIf you have no Creation in hand, only gain [gold]Write Intent[/gold].",
+  "SICHAR-SI_REDRAW.description": "Transform 1 [gold]Creation[/gold] card in your hand into any [gold]Creation[/gold], [gold]Write Intent[/gold] {Stacks:diff()}.",
   "SICHAR-SI_REDRAW.selectionScreenPrompt": "Transform a Creation and gain Write Intent {Stacks:diff()}; Write Intent only if you have none.",
   "SICHAR-SI_CREA_PICK_PROMPT": "Choose a Creation to add to your hand.",
   "SICHAR-SI_CREA_TRANSFORM_PROMPT": "Choose a Creation.",
