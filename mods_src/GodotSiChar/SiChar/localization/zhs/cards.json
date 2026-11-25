@@ -241,7 +241,7 @@
   "SICHAR-SI_TRANSPLANT.description": "造成{Damage:diff()}点伤害。\n本回合你每对目标造成过1次伤害，[gold]写意[/gold]{WriteIntent:diff()}。",
   "SICHAR-SI_TRANSPLANT.selectionScreenPrompt": "造成{Damage:diff()}点伤害；本回合每次命中该目标写意{WriteIntent:diff()}。",
   "SICHAR-SI_CLEVER_FELLOW.title": "机灵的伙计",
-  "SICHAR-SI_CLEVER_FELLOW.description": "将抽牌堆的1张牌变化为随机[gold]化物牌[/gold]。",
+  "SICHAR-SI_CLEVER_FELLOW.description": "将抽牌堆的1张牌变化为任意[gold]化物牌[/gold]。",
   "SICHAR-SI_CLEVER_FELLOW.selectionScreenPrompt": "把弃牌堆的{Cards:diff()}张牌变成随机化物牌。",
   "SICHAR-SI_STOKE.title": "焚灶",
   "SICHAR-SI_STOKE.description": "{FuelFree:无需消耗[gold]息壤[/gold]。\n|消耗1张[gold]息壤[/gold]。\n}造成{Damage:diff()}点伤害。\n若目标拥有[gold]易伤[/gold]，改为对所有敌人造成伤害。",
