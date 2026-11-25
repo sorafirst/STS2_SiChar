@@ -52,4 +52,6 @@ public sealed class SiBehemothMight : SiCardModel
             created?.EnergyCost.SetThisTurnOrUntilPlayed(0);
         }
     }
+
+    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);   // 2 → 1 费
 }
