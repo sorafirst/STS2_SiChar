@@ -6,5 +6,5 @@
   "SICHAR-INKMARK.title": "Ink Mark",
   "SICHAR-INKMARK.description": "A stackable debuff. When Si's attack card hits an enemy with Ink Mark, consume 1 stack to deal 4 additional damage.\\nTriggers at most once per attack card per enemy; it does not expire at the end of your turn.\\nEvery stack consumed or recovered builds 1 [gold]Ink[/gold] on that enemy; at 5 Ink it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you gain 1 [gold]Ink Soil[/gold].",
   "SICHAR-COOPFUSE.title": "Fuse",
-  "SICHAR-COOPFUSE.description": "Merge several Creation cards into one: the main card keeps its Write Intent scaling and keywords, the others add their base effect. Only the draw is affected by Write Intent.\nExample: main Xingdu + 2 Cunlu -> draw 3 cards and gain 20 Block."
+  "SICHAR-COOPFUSE.description": "Merge several Creation cards into one: the main card keeps its Write Intent scaling and keywords, the others add their base effect.\nExample: main Xingdu + 2 Cunlu -> draw 3 cards (scales with Write Intent) and gain 20 Block (fixed)."
 }
