@@ -57,24 +57,20 @@ public sealed class SiBehemothMight : SiCardModel
             return;
         }
 
-        // 升级：先选一种化物，再把这批牌全部变成它。
-        CardModel? chosen = (await CardSelectCmd.FromSimpleGrid(
-            choiceContext,
-            SiCreaUtil.Candidates(Owner),
-            Owner,
-            new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
-
-        if (chosen == null)
-        {
-            return;
-        }
-
+        // 升级：逐张选择要变成哪一种化物。
         foreach (CardModel original in picked)
         {
+            CardModel? chosen = (await CardSelectCmd.FromSimpleGrid(
+                choiceContext,
+                SiCreaUtil.Candidates(Owner),
+                Owner,
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+
             if (chosen is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
             else if (chosen is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
             else if (chosen is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
             else if (chosen is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
+            else await SiCreaUtil.TransformToRandomCrea(Owner, original);
         }
     }
 }
