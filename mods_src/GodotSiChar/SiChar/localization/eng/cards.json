@@ -312,8 +312,8 @@
   "SICHAR-SI_MEND.description": "Whenever a [gold]Ink Mark[/gold] layer is triggered, [gold]Write Intent[/gold] {Stacks:diff()}.",
   "SICHAR-SI_MEND.selectionScreenPrompt": "Each Ink Mark layer triggered: Write Intent {Stacks:diff()}.",
   "SICHAR-SI_BEHEMOTH_MIGHT.title": "Behemoth Might",
-  "SICHAR-SI_BEHEMOTH_MIGHT.description": "Transform ALL cards in your [gold]hand[/gold] into random [gold]Creations[/gold].",
-  "SICHAR-SI_BEHEMOTH_MIGHT.selectionScreenPrompt": "Turn your whole hand into random Creations.",
+  "SICHAR-SI_BEHEMOTH_MIGHT.description": "Choose any number of cards in your [gold]hand[/gold]; transform them into random [gold]Creations[/gold]. They cost 0 this turn.",
+  "SICHAR-SI_BEHEMOTH_MIGHT.selectionScreenPrompt": "Turn any hand cards into random Creations; they cost 0 this turn.",
   "SICHAR-SI_INK_TRACE.title": "Ink Trace",
   "SICHAR-SI_INK_TRACE.description": "Deal {Damage:diff()} damage.\nDraw {Cards:diff()} cards.",
   "SICHAR-SI_INK_TRACE.selectionScreenPrompt": "Deal {Damage:diff()} damage and draw {Cards:diff()} cards.",
@@ -326,5 +326,6 @@
   "SICHAR-SI_CREA_TRANSFORM_PROMPT": "Choose a Creation.",
   "SICHAR-SI_FLOW.title": "In One Stroke",
   "SICHAR-SI_FLOW.description": "The next {Stacks:diff()} [gold]Creation[/gold] cards you play cost 0.",
-  "SICHAR-SI_FLOW.selectionScreenPrompt": "Next {Stacks:diff()} Creations are free."
+  "SICHAR-SI_FLOW.selectionScreenPrompt": "Next {Stacks:diff()} Creations are free.",
+  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "Choose any number of cards."
 }

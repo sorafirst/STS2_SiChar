@@ -314,8 +314,8 @@
   "SICHAR-SI_MEND.description": "每触发1层[gold]墨痕[/gold]，[gold]写意[/gold]{Stacks:diff()}。",
   "SICHAR-SI_MEND.selectionScreenPrompt": "每触发1层墨痕，写意{Stacks:diff()}。",
   "SICHAR-SI_BEHEMOTH_MIGHT.title": "巨兽之力",
-  "SICHAR-SI_BEHEMOTH_MIGHT.description": "将[gold]手牌[/gold]中的所有牌变化为随机[gold]化物牌[/gold]。",
-  "SICHAR-SI_BEHEMOTH_MIGHT.selectionScreenPrompt": "把整只手牌变成随机化物牌。",
+  "SICHAR-SI_BEHEMOTH_MIGHT.description": "选择[gold]手牌[/gold]中的任意张牌，将其变化为随机[gold]化物牌[/gold]，这些牌本回合可以免费打出。",
+  "SICHAR-SI_BEHEMOTH_MIGHT.selectionScreenPrompt": "任意张手牌变随机化物牌，本回合免费。",
   "SICHAR-SI_INK_SURGE.selectionScreenPrompt": "将弃牌堆的1张牌变化为化物牌。",
   "SICHAR-SI_INK_ARRAY.selectionScreenPrompt": "获得{Block:diff()}点格挡，[gold]写意[/gold]{WriteIntent:diff()}。",
   "SICHAR-SI_REDRAW.title": "重绘",
@@ -325,5 +325,6 @@
   "SICHAR-SI_CREA_TRANSFORM_PROMPT": "选择1种化物。",
   "SICHAR-SI_FLOW.title": "一气呵成",
   "SICHAR-SI_FLOW.description": "接下来{Stacks:diff()}次打出的[gold]化物牌[/gold]费用变为0。",
-  "SICHAR-SI_FLOW.selectionScreenPrompt": "接下来{Stacks:diff()}张化物牌免费。"
+  "SICHAR-SI_FLOW.selectionScreenPrompt": "接下来{Stacks:diff()}张化物牌免费。",
+  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "选择任意张手牌。"
 }
