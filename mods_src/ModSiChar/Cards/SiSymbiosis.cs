@@ -17,7 +17,7 @@ public sealed class SiSymbiosis : SiCardModel
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("Stacks", 4m),
+        new IntVar("Stacks", 6m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
@@ -29,5 +29,5 @@ public sealed class SiSymbiosis : SiCardModel
         await PowerCmd.Apply<SiHuayiPower>(choiceContext, Owner.Creature, DynamicVars["Stacks"].IntValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(1m);
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);
 }

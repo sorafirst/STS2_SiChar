@@ -117,5 +117,8 @@
   "SICHAR-SI_HUAYI_POWER.smartDescription": "你的回合开始时，写意[blue]{Amount}[/blue]层。",
   "SICHAR-SI_YIHUA_POWER.title": "移花接木",
   "SICHAR-SI_YIHUA_POWER.description": "祀对本回合每造成1次伤害，写意层数。",
-  "SICHAR-SI_YIHUA_POWER.smartDescription": "祀对本回合每造成1次伤害，写意[blue]{Amount}[/blue]层。"
+  "SICHAR-SI_YIHUA_POWER.smartDescription": "祀对本回合每造成1次伤害，写意[blue]{Amount}[/blue]层。",
+  "SICHAR-SI_MEND_POWER.title": "修补",
+  "SICHAR-SI_MEND_POWER.description": "每触发1层墨痕，写意层数。",
+  "SICHAR-SI_MEND_POWER.smartDescription": "每触发1层墨痕，写意[blue]{Amount}[/blue]层。"
 }

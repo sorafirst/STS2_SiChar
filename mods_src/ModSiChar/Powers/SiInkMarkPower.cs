@@ -157,6 +157,7 @@ public sealed class SiInkMarkPower : CustomPowerModel, IAddDumbVariablesToPowerD
 
         Creature? attacker = cardSource?.Owner?.Creature;
         await SiInkWardPower.Resolve(choiceContext, attacker);
+        await SiMendPower.Award(choiceContext, attacker, cardSource);
     }
 
     /// <summary>

@@ -27,7 +27,7 @@ public sealed class SiInkArray : SiCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new BlockVar(8m, ValueProp.Move),
-        new IntVar("WriteIntent", 4m),
+        new IntVar("WriteIntent", 6m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
