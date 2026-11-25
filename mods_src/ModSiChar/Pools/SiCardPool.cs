@@ -75,11 +75,8 @@ public sealed class SiCardPool : CustomCardPoolModel
         ModelDb.Card<SiInkArray>(),
         ModelDb.Card<SiRedraw>(),
         ModelDb.Card<SiFlow>(),
-        ModelDb.Card<SiInscribe>(),
-        ModelDb.Card<SiCadenceInscribed>(),
-        ModelDb.Card<SiFortuneInscribed>(),
-        ModelDb.Card<SiQuenchInscribed>(),
-        ModelDb.Card<SiStratagemInscribed>(),
+        ModelDb.Card<SiCoop>(),
+        ModelDb.Card<SiCoopFused>(),
         ModelDb.Card<SiSoilPour>(),
         ModelDb.Card<SiInkTrace>(),
 

@@ -4,5 +4,7 @@
   "SICHAR-HUAWU.title": "化物牌",
   "SICHAR-HUAWU.description": "受祀点化而成的存在，现在是手里的一张衍生牌（行度 / 存禄 / 解燥 / 用奇），打出即结算，并带[gold]保留[/gold]。\n[gold]写意[/gold]是化物体系的层数：每场战斗第一次写意时，任选一张化物牌加入手牌。",
   "SICHAR-INKMARK.title": "墨痕",
-  "SICHAR-INKMARK.description": "可叠加的负面状态。祀对拥有墨痕的敌人打出攻击牌时，消耗1层墨痕，使该次攻击额外造成4点伤害。\\n每张攻击牌对每个敌人最多触发一次；墨痕不会随回合结束而消失。\\n每消耗或收回1层墨痕，该敌人积攒1点[gold]墨水[/gold]；墨水满5点时，该敌人获得1层[gold]易伤[/gold]和1层[gold]虚弱[/gold]，你的手牌中生成1张[gold]墨壤[/gold]。"
+  "SICHAR-INKMARK.description": "可叠加的负面状态。祀对拥有墨痕的敌人打出攻击牌时，消耗1层墨痕，使该次攻击额外造成4点伤害。\\n每张攻击牌对每个敌人最多触发一次；墨痕不会随回合结束而消失。\\n每消耗或收回1层墨痕，该敌人积攒1点[gold]墨水[/gold]；墨水满5点时，该敌人获得1层[gold]易伤[/gold]和1层[gold]虚弱[/gold]，你的手牌中生成1张[gold]墨壤[/gold]。",
+  "SICHAR-COOPFUSE.title": "融合",
+  "SICHAR-COOPFUSE.description": "把多张化物牌合成一张：主卡牌的写意成长保留，其余牌只叠加初始效果。"
 }
