@@ -14,7 +14,7 @@ namespace SiChar.Cards;
 
 /// <summary>
 /// 巨兽之力：2 费 / 稀有 / 技能 / 消耗。
-/// 选择手牌中任意张牌（可以不选），把它们变化为随机化物牌；这些牌本回合可以免费打出。
+/// 选择手牌中任意张牌（可以不选），把它们变化为随机化物牌；**变化出来的牌**本回合可以免费打出。
 /// </summary>
 public sealed class SiBehemothMight : SiCardModel
 {
@@ -22,10 +22,10 @@ public sealed class SiBehemothMight : SiCardModel
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiFlowPower>() };
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
     protected override bool IsPlayable =>
-        Owner == null || PileType.Hand.GetPile(Owner).Cards.Count(card => card != this) > 0;
+        Owner == null || PileType.Hand.GetPile(Owner).Cards.Any(card => card != this);
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
@@ -42,15 +42,14 @@ public sealed class SiBehemothMight : SiCardModel
             card => card != this,
             this)).ToList();
 
-        foreach (CardModel card in picked)
+        foreach (CardModel original in picked)
         {
-            await SiCreaUtil.TransformToRandomCrea(Owner, card);
-        }
+            HashSet<CardModel> before = new(PileType.Hand.GetPile(Owner).Cards);
+            await SiCreaUtil.TransformToRandomCrea(Owner, original);
 
-        int count = picked.Count;
-        if (count > 0)
-        {
-            await PowerCmd.Apply<SiFlowPower>(choiceContext, Owner.Creature, count, Owner.Creature, this);
+            // 变化后手牌里新出现的那张就是新牌：只给它本回合 0 费。
+            CardModel? created = PileType.Hand.GetPile(Owner).Cards.FirstOrDefault(c => !before.Contains(c));
+            created?.EnergyCost.SetThisTurnOrUntilPlayed(0);
         }
     }
 }
