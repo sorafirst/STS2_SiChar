@@ -101,12 +101,19 @@ public sealed class SiCoop : SiCardModel
             return;
         }
 
-        SiFusedBase fused = primary switch
+        // 融合里只要有用奇（不管主卡还是叠加），结果就是攻击牌。
+        bool hasYongqi = picked.Any(card => card is SiStratagem);
+
+        SiFusedBase fused = (primary, hasYongqi) switch
         {
-            "cadence" => combat.CreateCard<SiCadenceFused>(Owner),
-            "fortune" => combat.CreateCard<SiFortuneFused>(Owner),
-            "quench" => combat.CreateCard<SiQuenchFused>(Owner),
-            _ => combat.CreateCard<SiStratagemFused>(Owner),
+            ("cadence", false) => combat.CreateCard<SiCadenceFused>(Owner),
+            ("fortune", false) => combat.CreateCard<SiFortuneFused>(Owner),
+            ("quench", false) => combat.CreateCard<SiQuenchFused>(Owner),
+            (_, false) => combat.CreateCard<SiStratagemFused>(Owner),
+            ("cadence", true) => combat.CreateCard<SiCadenceFusedAttack>(Owner),
+            ("fortune", true) => combat.CreateCard<SiFortuneFusedAttack>(Owner),
+            ("quench", true) => combat.CreateCard<SiQuenchFusedAttack>(Owner),
+            _ => combat.CreateCard<SiStratagemFusedAttack>(Owner),
         };
         fused.PrimaryKind = primary;
         fused.BaseReplayCount = main.BaseReplayCount;   // 重放这类附加词条跟着主卡牌走

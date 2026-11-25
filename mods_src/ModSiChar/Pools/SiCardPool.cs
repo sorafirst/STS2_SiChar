@@ -80,6 +80,10 @@ public sealed class SiCardPool : CustomCardPoolModel
         ModelDb.Card<SiFortuneFused>(),
         ModelDb.Card<SiQuenchFused>(),
         ModelDb.Card<SiStratagemFused>(),
+        ModelDb.Card<SiCadenceFusedAttack>(),
+        ModelDb.Card<SiFortuneFusedAttack>(),
+        ModelDb.Card<SiQuenchFusedAttack>(),
+        ModelDb.Card<SiStratagemFusedAttack>(),
         ModelDb.Card<SiSoilPour>(),
         ModelDb.Card<SiInkTrace>(),
 

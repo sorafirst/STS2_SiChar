@@ -343,5 +343,13 @@
   "SICHAR-SI_STRATAGEM_FUSED.title": "Yongqi · Fused",
   "SICHAR-SI_STRATAGEM_FUSED.description": "{Body}",
   "SICHAR-COOPFUSE.title": "Fuse",
-  "SICHAR-COOPFUSE.description": "Merge several Creation cards into one: the main card keeps its Write Intent scaling and keywords, the others add their base effect."
+  "SICHAR-COOPFUSE.description": "Merge several Creation cards into one: the main card keeps its Write Intent scaling and keywords, the others add their base effect.",
+  "SICHAR-SI_CADENCE_FUSED_ATTACK.title": "Xingdu · Fused",
+  "SICHAR-SI_CADENCE_FUSED_ATTACK.description": "{Body}",
+  "SICHAR-SI_FORTUNE_FUSED_ATTACK.title": "Cunlu · Fused",
+  "SICHAR-SI_FORTUNE_FUSED_ATTACK.description": "{Body}",
+  "SICHAR-SI_QUENCH_FUSED_ATTACK.title": "Jiezao · Fused",
+  "SICHAR-SI_QUENCH_FUSED_ATTACK.description": "{Body}",
+  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.title": "Yongqi · Fused",
+  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}"
 }
