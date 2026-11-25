@@ -332,5 +332,7 @@
   "SICHAR-SI_COOP.selectionScreenPrompt": "选择手牌中的化物牌融合。",
   "SICHAR-SI_COOP_PICK_PROMPT": "选择要融合的化物牌。",
   "SICHAR-SI_COOP_MAIN_PROMPT": "选择主卡牌（决定写意成长）。",
-  "SICHAR-SI_COOP_ADD_PROMPT": "选择叠加的化物牌。"
+  "SICHAR-SI_COOP_ADD_PROMPT": "选择叠加的化物牌。",
+  "SICHAR-SI_COOP_FUSED.title": "融合体",
+  "SICHAR-SI_COOP_FUSED.description": "{Body}"
 }

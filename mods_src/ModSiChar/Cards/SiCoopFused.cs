@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Saves.Runs;
@@ -55,6 +56,19 @@ public sealed class SiCoopFused : SiCardModel
         new IntVar("Damage", _damage),
         new IntVar("Energy", _energy),
     };
+
+    /// <summary>卡面描述按当前数值动态拼（只显示非 0 的那几段）。</summary>
+    protected override void AddExtraArgsToDescription(LocString description)
+    {
+        base.AddExtraArgsToDescription(description);
+
+        System.Text.StringBuilder sb = new();
+        if (Energy > 0) sb.Append("获得").Append(Energy).Append("点[gold]能量[/gold]。\n");
+        if (Draw > 0) sb.Append("抽").Append(Draw).Append("张牌。\n");
+        if (Block > 0) sb.Append("获得").Append(Block).Append("点[gold]格挡[/gold]。\n");
+        if (Damage > 0) sb.Append("造成").Append(Damage).Append("点伤害。\n");
+        description.Add("Body", sb.ToString().TrimEnd('\n'));
+    }
 
     private void Sync(string name, int value)
     {
