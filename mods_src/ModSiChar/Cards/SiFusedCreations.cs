@@ -60,13 +60,11 @@ public abstract class SiFusedBase : SiCardModel
     /// <summary>当前写意下的最终数值（主卡牌那一路吃缩放）。</summary>
     internal (int damage, int block, int draw, int energy) Totals()
     {
+        // 融合体里只有「抽牌」受写意层数影响，其余数值固定为叠加的初始值。
         int damage = Damage, block = Block, draw = Draw, energy = Energy;
-        switch (PrimaryKind)
+        if (draw > 0)
         {
-            case "cadence": draw += Steps(this, 15m); break;
-            case "fortune": block += Steps(this, 5m); break;
-            case "stratagem": damage += Steps(this, 3m); break;
-            case "quench": energy += Steps(this, 20m); break;
+            draw += Steps(this, 15m);
         }
 
         return (damage, block, draw, energy);
