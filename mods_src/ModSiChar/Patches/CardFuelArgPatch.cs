@@ -21,5 +21,7 @@ public static class CardFuelArgPatch
         }
 
         description.Add("FuelFree", SiFuel.IsFuelFree(__instance));
+        // 墨涌：未升级随机、升级后任选，卡面用同一个变量切换措辞。
+        description.Add("CreaChoose", __instance.IsUpgraded);
     }
 }
