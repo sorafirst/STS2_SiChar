@@ -11,7 +11,7 @@ using SiChar.Powers;
 
 namespace SiChar.Cards;
 
-/// <summary>行度（化物）：1 费 / 衍生 / 技能 / 保留。抽 2 张，写意每 10 层额外抽 1。</summary>
+/// <summary>行度（化物）：1 费 / 衍生 / 技能 / 保留。抽 3 张，写意每 15 层额外抽 1。</summary>
 public sealed class SiCadence : SiCardModel
 {
     public override int MaxUpgradeLevel => 0;
@@ -27,7 +27,7 @@ public sealed class SiCadence : SiCardModel
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         int extra = 0;
-        try { extra = (int)Math.Floor(SiWriteIntent.Of(Owner) / 10m); } catch { }
-        await CardPileCmd.Draw(choiceContext, 2 + extra, Owner);
+        try { extra = (int)Math.Floor(SiWriteIntent.Of(Owner) / 15m); } catch { }
+        await CardPileCmd.Draw(choiceContext, 3 + extra, Owner);
     }
 }
