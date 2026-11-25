@@ -13,12 +13,12 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 巨兽之力：2 费 / 稀有 / 技能 / 消耗。
-/// 选择手牌中任意张牌（可以不选），把它们变化为随机化物牌；**变化出来的牌**本回合可以免费打出。
+/// 巨兽之力：1 费 / 稀有 / 技能 / 消耗。
+/// 选择手牌中任意张牌（可以不选），将其变化为随机化物牌；升级后改为任选一种化物牌。
 /// </summary>
 public sealed class SiBehemothMight : SiCardModel
 {
-    public SiBehemothMight() : base(2, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
+    public SiBehemothMight() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
 
@@ -42,16 +42,39 @@ public sealed class SiBehemothMight : SiCardModel
             card => card != this,
             this)).ToList();
 
+        if (picked.Count == 0)
+        {
+            return;
+        }
+
+        if (!IsUpgraded)
+        {
+            foreach (CardModel original in picked)
+            {
+                await SiCreaUtil.TransformToRandomCrea(Owner, original);
+            }
+
+            return;
+        }
+
+        // 升级：先选一种化物，再把这批牌全部变成它。
+        CardModel? chosen = (await CardSelectCmd.FromSimpleGrid(
+            choiceContext,
+            SiCreaUtil.Candidates(Owner),
+            Owner,
+            new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+
+        if (chosen == null)
+        {
+            return;
+        }
+
         foreach (CardModel original in picked)
         {
-            HashSet<CardModel> before = new(PileType.Hand.GetPile(Owner).Cards);
-            await SiCreaUtil.TransformToRandomCrea(Owner, original);
-
-            // 变化后手牌里新出现的那张就是新牌：只给它本回合 0 费。
-            CardModel? created = PileType.Hand.GetPile(Owner).Cards.FirstOrDefault(c => !before.Contains(c));
-            created?.EnergyCost.SetThisTurnOrUntilPlayed(0);
+            if (chosen is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
+            else if (chosen is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
+            else if (chosen is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
+            else if (chosen is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
         }
     }
-
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);   // 2 → 1 费
 }
