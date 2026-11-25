@@ -113,5 +113,8 @@
   "SICHAR-SI_YIHUA_POWER.smartDescription": "Whenever Si deals damage to this enemy this turn, Write Intent [blue]{Amount}[/blue].",
   "SICHAR-SI_MEND_POWER.title": "Repair",
   "SICHAR-SI_MEND_POWER.description": "Whenever an Ink Mark layer is triggered, gain Write Intent.",
-  "SICHAR-SI_MEND_POWER.smartDescription": "Whenever an Ink Mark layer is triggered, Write Intent [blue]{Amount}[/blue]."
+  "SICHAR-SI_MEND_POWER.smartDescription": "Whenever an Ink Mark layer is triggered, Write Intent [blue]{Amount}[/blue].",
+  "SICHAR-SI_FLOW_POWER.title": "In One Stroke",
+  "SICHAR-SI_FLOW_POWER.description": "Your next Creation cards cost 0.",
+  "SICHAR-SI_FLOW_POWER.smartDescription": "Your next [blue]{Amount}[/blue] Creation cards cost 0."
 }

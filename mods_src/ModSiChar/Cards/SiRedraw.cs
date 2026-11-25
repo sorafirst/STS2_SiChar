@@ -6,6 +6,8 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using SiChar.Powers;
 using MegaCrit.Sts2.Core.Models;
 
 namespace SiChar.Cards;
@@ -16,7 +18,12 @@ namespace SiChar.Cards;
 /// </summary>
 public sealed class SiRedraw : SiCardModel
 {
-    public SiRedraw() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }
+    public SiRedraw() : base(0, CardType.Skill, CardRarity.Common, TargetType.Self) { }
+
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
+    {
+        new IntVar("Stacks", 3m),
+    };
 
     protected override bool IsPlayable => Owner == null || HandCrea(Owner) != null;
 
@@ -63,7 +70,9 @@ public sealed class SiRedraw : SiCardModel
         else if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
         else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
         else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
+
+        await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 3 → 5
 }

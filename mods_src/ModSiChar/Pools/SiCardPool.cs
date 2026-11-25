@@ -74,6 +74,7 @@ public sealed class SiCardPool : CustomCardPoolModel
         ModelDb.Card<SiInkSurge>(),
         ModelDb.Card<SiInkArray>(),
         ModelDb.Card<SiRedraw>(),
+        ModelDb.Card<SiFlow>(),
         ModelDb.Card<SiSoilPour>(),
         ModelDb.Card<SiInkTrace>(),
 

@@ -1,49 +1,63 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading.Tasks;
+using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using MegaCrit.Sts2.Core.ValueProps;
+using MegaCrit.Sts2.Core.Models;
 using SiChar.Powers;
 
 namespace SiChar.Cards;
 
 /// <summary>
-/// 墨涌：1 费 / 普通 / 攻击 / 全体。对所有敌人造成 8 点伤害，然后获得 5 层写意。
-/// 化物改版：原本按「化物个数」加伤，现在固定 8 伤 + 写意 5，变成体系的启动件。
+/// 墨涌：1 费 / 普通 / 技能 / 消耗。
+/// 将弃牌堆的 1 张牌变化为随机化物牌；升级后改为「任选」化物牌。
 /// </summary>
 public sealed class SiInkSurge : SiCardModel
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
-    {
-        new DamageVar(8m, ValueProp.Move),
-        new IntVar("WriteIntent", 7m),
-    };
+    public SiInkSurge() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }
+
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
-    public SiInkSurge()
-        : base(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
-    {
-    }
+    private int _chooseUpgraded;
+
+    protected override bool IsPlayable => Owner == null || PileType.Discard.GetPile(Owner).Cards.Count > 0;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .FromCard(this, cardPlay)
-            .TargetingAllOpponents(CombatState)
-            .WithHitFx("vfx/vfx_attack_slash")
-            .Execute(choiceContext);
+        CardModel? original = (await CardSelectCmd.FromCombatPile(
+            choiceContext,
+            PileType.Discard.GetPile(Owner),
+            Owner,
+            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1))).FirstOrDefault();
 
-        await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["WriteIntent"].IntValue, this);
-    }
+        if (original == null)
+        {
+            return;
+        }
 
-    protected override void OnUpgrade()
-    {
-        DynamicVars.Damage.UpgradeValueBy(2m);            // 8 → 10
-        DynamicVars["WriteIntent"].UpgradeValueBy(1m);    // 5 → 6
+        if (IsUpgraded)
+        {
+            CardModel? target = (await CardSelectCmd.FromSimpleGrid(
+                choiceContext,
+                SiCreaUtil.Candidates(Owner),
+                Owner,
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+
+            if (target is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
+            else if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
+            else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
+            else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
+            return;
+        }
+
+        await SiCreaUtil.TransformToRandomCrea(Owner, original);
     }
 }

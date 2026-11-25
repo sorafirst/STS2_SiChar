@@ -9,14 +9,13 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
-using MegaCrit.Sts2.Core.ValueProps;
 using SiChar.Powers;
 
 namespace SiChar.Cards;
 
 /// <summary>
-/// 机灵的伙计：1 费 / 罕见 / 技能 / 消耗。
-/// 将弃牌堆的 1（升级 2）张牌变化为随机化物牌。
+/// 机灵的伙计：1 费 / 罕见 / 技能 / 消耗（升级去掉消耗）。
+/// 将抽牌堆的 1 张牌变化为随机化物牌。
 /// </summary>
 public sealed class SiCleverFellow : SiCardModel
 {
@@ -24,25 +23,25 @@ public sealed class SiCleverFellow : SiCardModel
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
 
-    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar> { new CardsVar(1) };
-
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
-    protected override bool IsPlayable => Owner == null || PileType.Discard.GetPile(Owner).Cards.Count > 0;
+    protected override bool IsPlayable => Owner == null || PileType.Draw.GetPile(Owner).Cards.Count > 0;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        List<CardModel> picked = (await CardSelectCmd.FromCombatPile(
+        CardModel? original = (await CardSelectCmd.FromCombatPile(
             choiceContext,
-            PileType.Discard.GetPile(Owner),
+            PileType.Draw.GetPile(Owner),
             Owner,
-            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, DynamicVars.Cards.IntValue))).ToList();
+            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1))).FirstOrDefault();
 
-        foreach (CardModel card in picked)
+        if (original == null)
         {
-            await SiCreaUtil.TransformToRandomCrea(Owner, card);
+            return;
         }
+
+        await SiCreaUtil.TransformToRandomCrea(Owner, original);
     }
 
-    protected override void OnUpgrade() => DynamicVars.Cards.UpgradeValueBy(1m);
+    protected override void OnUpgrade() => RemoveKeyword(CardKeyword.Exhaust);
 }
