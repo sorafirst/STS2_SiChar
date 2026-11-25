@@ -23,7 +23,7 @@ public sealed class SiCoop : SiCardModel
 {
     public SiCoop() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiChar.Keywords.SiKeywords.CoopFuse, CardKeyword.Exhaust };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
@@ -101,8 +101,15 @@ public sealed class SiCoop : SiCardModel
             return;
         }
 
-        SiCoopFused fused = combat.CreateCard<SiCoopFused>(Owner);
+        SiFusedBase fused = primary switch
+        {
+            "cadence" => combat.CreateCard<SiCadenceFused>(Owner),
+            "fortune" => combat.CreateCard<SiFortuneFused>(Owner),
+            "quench" => combat.CreateCard<SiQuenchFused>(Owner),
+            _ => combat.CreateCard<SiStratagemFused>(Owner),
+        };
         fused.PrimaryKind = primary;
+        fused.BaseReplayCount = main.BaseReplayCount;   // 重放这类附加词条跟着主卡牌走
         fused.Draw = draw;
         fused.Block = block;
         fused.Damage = damage;

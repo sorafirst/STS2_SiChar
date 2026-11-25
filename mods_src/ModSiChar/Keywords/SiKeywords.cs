@@ -26,6 +26,11 @@ public static class SiKeywords
     public static CardKeyword Huawu;
 
     /// <summary>墨痕：可叠加的负面状态。祀的攻击牌命中带墨痕的敌人时，消耗 1 层、额外造成 4 点伤害。</summary>
+    /// <summary>融合：把多张化物牌合成一张。</summary>
+    [CustomEnum("COOPFUSE")]
+    [KeywordProperties(AutoKeywordPosition.Before, richKeyword: true)]
+    public static CardKeyword CoopFuse;
+
     [CustomEnum("INKMARK")]
     [KeywordProperties(AutoKeywordPosition.Before, richKeyword: true)]
     public static CardKeyword InkMark;

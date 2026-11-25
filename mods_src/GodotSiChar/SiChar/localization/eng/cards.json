@@ -334,6 +334,14 @@
   "SICHAR-SI_COOP_PICK_PROMPT": "Choose Creations to fuse.",
   "SICHAR-SI_COOP_MAIN_PROMPT": "Choose the main card (it keeps Write Intent scaling).",
   "SICHAR-SI_COOP_ADD_PROMPT": "Choose cards to add on top.",
-  "SICHAR-SI_COOP_FUSED.title": "Fused Creation",
-  "SICHAR-SI_COOP_FUSED.description": "{Body}"
+  "SICHAR-SI_CADENCE_FUSED.title": "Xingdu · Fused",
+  "SICHAR-SI_CADENCE_FUSED.description": "{Body}",
+  "SICHAR-SI_FORTUNE_FUSED.title": "Cunlu · Fused",
+  "SICHAR-SI_FORTUNE_FUSED.description": "{Body}",
+  "SICHAR-SI_QUENCH_FUSED.title": "Jiezao · Fused",
+  "SICHAR-SI_QUENCH_FUSED.description": "{Body}",
+  "SICHAR-SI_STRATAGEM_FUSED.title": "Yongqi · Fused",
+  "SICHAR-SI_STRATAGEM_FUSED.description": "{Body}",
+  "SICHAR-COOPFUSE.title": "Fuse",
+  "SICHAR-COOPFUSE.description": "Merge several Creation cards into one: the main card keeps its Write Intent scaling and keywords, the others add their base effect."
 }

@@ -11,10 +11,12 @@ namespace SiChar.Cards;
 internal sealed class WriteIntentCardsVar : CardsVar
 {
     private readonly decimal _threshold;
+    private readonly int _base;
 
     public WriteIntentCardsVar(int baseValue, decimal threshold) : base(baseValue)
     {
         _threshold = threshold;
+        _base = baseValue;
     }
 
     public override void UpdateCardPreview(CardModel card, CardPreviewMode previewMode, Creature? target, bool runGlobalHooks)
@@ -22,11 +24,11 @@ internal sealed class WriteIntentCardsVar : CardsVar
         try
         {
             decimal steps = card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / _threshold);
-            BaseValue = 2m + steps;
+            BaseValue = _base + steps;
         }
         catch
         {
-            BaseValue = 2m;
+            BaseValue = _base;
         }
     }
 }
@@ -35,10 +37,12 @@ internal sealed class WriteIntentCardsVar : CardsVar
 internal sealed class WriteIntentEnergyVar : EnergyVar
 {
     private readonly decimal _threshold;
+    private readonly int _base;
 
     public WriteIntentEnergyVar(int baseValue, decimal threshold) : base(baseValue)
     {
         _threshold = threshold;
+        _base = baseValue;
     }
 
     public override void UpdateCardPreview(CardModel card, CardPreviewMode previewMode, Creature? target, bool runGlobalHooks)
@@ -46,11 +50,11 @@ internal sealed class WriteIntentEnergyVar : EnergyVar
         try
         {
             decimal steps = card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / _threshold);
-            BaseValue = 2m + steps;
+            BaseValue = _base + steps;
         }
         catch
         {
-            BaseValue = 2m;
+            BaseValue = _base;
         }
     }
 }

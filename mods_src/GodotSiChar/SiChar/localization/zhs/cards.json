@@ -333,6 +333,14 @@
   "SICHAR-SI_COOP_PICK_PROMPT": "选择要融合的化物牌。",
   "SICHAR-SI_COOP_MAIN_PROMPT": "选择主卡牌（决定写意成长）。",
   "SICHAR-SI_COOP_ADD_PROMPT": "选择叠加的化物牌。",
-  "SICHAR-SI_COOP_FUSED.title": "融合体",
-  "SICHAR-SI_COOP_FUSED.description": "{Body}"
+  "SICHAR-SI_CADENCE_FUSED.title": "行度·融合",
+  "SICHAR-SI_CADENCE_FUSED.description": "{Body}",
+  "SICHAR-SI_FORTUNE_FUSED.title": "存禄·融合",
+  "SICHAR-SI_FORTUNE_FUSED.description": "{Body}",
+  "SICHAR-SI_QUENCH_FUSED.title": "解燥·融合",
+  "SICHAR-SI_QUENCH_FUSED.description": "{Body}",
+  "SICHAR-SI_STRATAGEM_FUSED.title": "用奇·融合",
+  "SICHAR-SI_STRATAGEM_FUSED.description": "{Body}",
+  "SICHAR-COOPFUSE.title": "融合",
+  "SICHAR-COOPFUSE.description": "把多张化物牌合成一张：主卡牌的写意成长与附加词条保留，其余牌只叠加初始效果。"
 }

@@ -6,7 +6,6 @@ using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
-using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -18,21 +17,22 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 融合体：合作把多张化物牌融成这一张。
-/// 主卡牌决定写意缩放方向，其余卡牌只贡献「初始效果」，全部叠加到这张牌上。
+/// 融合体基类：1 费 / 衍生 / 技能 / 保留 / 化物牌 / 融合。
+/// 主卡牌决定写意缩放方向，其余卡牌只贡献初始效果，全部叠加到这张牌上。
 /// </summary>
-public sealed class SiCoopFused : SiCardModel
+public abstract class SiFusedBase : SiCardModel
 {
     private int _draw;
     private int _block;
     private int _damage;
     private int _energy;
 
-    public SiCoopFused() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
+    protected SiFusedBase() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
 
     public override int MaxUpgradeLevel => 0;
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiChar.Keywords.SiKeywords.Huawu, CardKeyword.Retain };
+    public override IEnumerable<CardKeyword> CanonicalKeywords =>
+        new[] { SiChar.Keywords.SiKeywords.Huawu, SiChar.Keywords.SiKeywords.CoopFuse, CardKeyword.Retain };
 
     [SavedProperty]
     public string PrimaryKind { get; set; } = "";
@@ -57,11 +57,9 @@ public sealed class SiCoopFused : SiCardModel
         new IntVar("Energy", _energy),
     };
 
-    /// <summary>卡面描述按当前数值动态拼（只显示非 0 的那几段）。</summary>
     protected override void AddExtraArgsToDescription(LocString description)
     {
         base.AddExtraArgsToDescription(description);
-
         System.Text.StringBuilder sb = new();
         if (Energy > 0) sb.Append("获得").Append(Energy).Append("点[gold]能量[/gold]。\n");
         if (Draw > 0) sb.Append("抽").Append(Draw).Append("张牌。\n");
@@ -92,10 +90,7 @@ public sealed class SiCoopFused : SiCardModel
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        int draw = Draw;
-        int block = Block;
-        int damage = Damage;
-        int energy = Energy;
+        int draw = Draw, block = Block, damage = Damage, energy = Energy;
 
         switch (PrimaryKind)
         {
@@ -121,3 +116,8 @@ public sealed class SiCoopFused : SiCardModel
         }
     }
 }
+
+public sealed class SiCadenceFused : SiFusedBase { }
+public sealed class SiFortuneFused : SiFusedBase { }
+public sealed class SiQuenchFused : SiFusedBase { }
+public sealed class SiStratagemFused : SiFusedBase { }
