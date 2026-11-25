@@ -20,7 +20,7 @@ public sealed class SiInkSurge : SiCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new DamageVar(8m, ValueProp.Move),
-        new IntVar("WriteIntent", 3m),
+        new IntVar("WriteIntent", 5m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
