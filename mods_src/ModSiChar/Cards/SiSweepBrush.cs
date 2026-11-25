@@ -1,4 +1,4 @@
-﻿#nullable enable
+#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -29,8 +29,8 @@ public sealed class SiSweepBrush : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new PowerVar<SiInkMarkPower>("InkMark", 2m),
-        new DamageVar(4m, ValueProp.Move),
+        new PowerVar<SiInkMarkPower>("InkMark", 3m),
+        new DamageVar(6m, ValueProp.Move),
     };
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -64,7 +64,7 @@ public sealed class SiSweepBrush : SiCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars["InkMark"].UpgradeValueBy(1m);
-        DynamicVars.Damage.UpgradeValueBy(2m);
+        DynamicVars["InkMark"].UpgradeValueBy(1m);   // 3 → 4
+        
     }
 }

@@ -22,11 +22,11 @@ public sealed class SiQuell : SiCardModel
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new DamageVar(8m, ValueProp.Move),
+        new DamageVar(12m, ValueProp.Move),
     };
 
     public SiQuell()
-        : base(2, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
+        : base(1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
     {
     }
 
@@ -79,6 +79,6 @@ public sealed class SiQuell : SiCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(2m);   // 12 → 14
     }
 }

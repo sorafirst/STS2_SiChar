@@ -57,7 +57,7 @@ public sealed class SiSpoilsport : SiCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars.CalculationBase.UpgradeValueBy(3m);
-        DynamicVars.ExtraDamage.UpgradeValueBy(2m);
+        DynamicVars.CalculationBase.UpgradeValueBy(2m);   // 8 → 10
+        DynamicVars.ExtraDamage.UpgradeValueBy(1m);   // 4 → 5
     }
 }
