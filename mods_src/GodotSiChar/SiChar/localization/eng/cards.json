@@ -327,5 +327,16 @@
   "SICHAR-SI_FLOW.title": "In One Stroke",
   "SICHAR-SI_FLOW.description": "The next {Stacks:diff()} [gold]Creation[/gold] cards you play cost 0.",
   "SICHAR-SI_FLOW.selectionScreenPrompt": "Next {Stacks:diff()} Creations are free.",
-  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "Choose any number of cards."
+  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "Choose any number of cards.",
+  "SICHAR-SI_CADENCE_INSCRIBED.title": "Xingdu · Inscribed",
+  "SICHAR-SI_CADENCE_INSCRIBED.description": "Draw {Cards:diff()} cards. Draw 1 more card for every 15 Write Intent.",
+  "SICHAR-SI_FORTUNE_INSCRIBED.title": "Cunlu · Inscribed",
+  "SICHAR-SI_FORTUNE_INSCRIBED.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. Gain 1 more [gold]Block[/gold] for every 5 Write Intent.",
+  "SICHAR-SI_STRATAGEM_INSCRIBED.title": "Yongqi · Inscribed",
+  "SICHAR-SI_STRATAGEM_INSCRIBED.description": "Deal {CalculatedDamage:diff()} damage. Deal 1 more damage for every 3 Write Intent.",
+  "SICHAR-SI_QUENCH_INSCRIBED.title": "Jiezao · Inscribed",
+  "SICHAR-SI_QUENCH_INSCRIBED.description": "Gain {Energy:energyIcons()}. Gain 1 more energy for every 20 Write Intent.",
+  "SICHAR-SI_INSCRIBE.title": "Inscribe",
+  "SICHAR-SI_INSCRIBE.description": "Choose 2 [gold]Creation[/gold] cards with the same name in your hand: one becomes its Inscribed version, the other is [gold]exhausted[/gold].",
+  "SICHAR-SI_INSCRIBE.selectionScreenPrompt": "Merge 2 identical Creations into one stronger version."
 }

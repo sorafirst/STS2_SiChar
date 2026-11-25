@@ -326,5 +326,16 @@
   "SICHAR-SI_FLOW.title": "一气呵成",
   "SICHAR-SI_FLOW.description": "接下来{Stacks:diff()}次打出的[gold]化物牌[/gold]费用变为0。",
   "SICHAR-SI_FLOW.selectionScreenPrompt": "接下来{Stacks:diff()}张化物牌免费。",
-  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "选择任意张手牌。"
+  "SICHAR-SI_CREA_PICK_ANY_PROMPT": "选择任意张手牌。",
+  "SICHAR-SI_CADENCE_INSCRIBED.title": "行度·铭",
+  "SICHAR-SI_CADENCE_INSCRIBED.description": "抽{Cards:diff()}张牌。写意每累计15层额外抽1张牌。",
+  "SICHAR-SI_FORTUNE_INSCRIBED.title": "存禄·铭",
+  "SICHAR-SI_FORTUNE_INSCRIBED.description": "获得{CalculatedBlock:diff()}点[gold]格挡[/gold]。写意每累计5层额外获得1点[gold]格挡[/gold]。",
+  "SICHAR-SI_STRATAGEM_INSCRIBED.title": "用奇·铭",
+  "SICHAR-SI_STRATAGEM_INSCRIBED.description": "造成{CalculatedDamage:diff()}点伤害。写意每累计3层额外造成1点伤害。",
+  "SICHAR-SI_QUENCH_INSCRIBED.title": "解燥·铭",
+  "SICHAR-SI_QUENCH_INSCRIBED.description": "获得{Energy:energyIcons()}。写意每累计20层额外获得1点能量。",
+  "SICHAR-SI_INSCRIBE.title": "铭刻",
+  "SICHAR-SI_INSCRIBE.description": "选择手牌中的2张同名[gold]化物牌[/gold]：其中1张强化为铭刻版，另1张被[gold]消耗[/gold]。",
+  "SICHAR-SI_INSCRIBE.selectionScreenPrompt": "2张同名化物合成1张强化版。"
 }
