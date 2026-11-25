@@ -17,7 +17,7 @@ namespace SiChar.Cards;
 public sealed class SiQuench : SiCardModel
 {
     public override int MaxUpgradeLevel => 0;
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Retain };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiChar.Keywords.SiKeywords.Huawu, CardKeyword.Retain };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
