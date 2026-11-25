@@ -7,14 +7,15 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using SiChar.Powers;
 using MegaCrit.Sts2.Core.Models;
+using SiChar.Powers;
 
 namespace SiChar.Cards;
 
 /// <summary>
-/// 重绘：1 费（升级 0 费）/ 普通 / 技能 / 自身。
-/// 把**手牌中**的一张化物牌变化为任意一种化物牌。
+/// 重绘：0 费 / 普通 / 技能 / 自身。
+/// 手牌中有化物牌 → 选 1 张变化为任意化物牌，然后写意 3（升级 5）；
+/// 手牌中没有化物牌 → 只获得写意。
 /// </summary>
 public sealed class SiRedraw : SiCardModel
 {
@@ -25,51 +26,33 @@ public sealed class SiRedraw : SiCardModel
         new IntVar("Stacks", 3m),
     };
 
-    protected override bool IsPlayable => Owner == null || HandCrea(Owner) != null;
-
-    private static CardModel? HandCrea(MegaCrit.Sts2.Core.Entities.Players.Player owner)
-    {
-        try
-        {
-            return PileType.Hand.GetPile(owner).Cards.FirstOrDefault(SiCreaUtil.IsCrea);
-        }
-        catch
-        {
-            return null;
-        }
-    }
-
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        List<CardModel> picked = (await CardSelectCmd.FromHand(
-            choiceContext,
-            Owner,
-            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1),
-            SiCreaUtil.IsCrea,
-            this)).ToList();
+        bool hasCrea = PileType.Hand.GetPile(Owner).Cards.Any(SiCreaUtil.IsCrea);
 
-        CardModel? original = picked.FirstOrDefault();
-        if (original == null)
+        if (hasCrea)
         {
-            return;
+            CardModel? original = (await CardSelectCmd.FromHand(
+                choiceContext,
+                Owner,
+                new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1),
+                SiCreaUtil.IsCrea,
+                this)).FirstOrDefault();
+
+            if (original != null)
+            {
+                CardModel? target = (await CardSelectCmd.FromSimpleGrid(
+                    choiceContext,
+                    SiCreaUtil.Candidates(Owner),
+                    Owner,
+                    new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+
+                if (target is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
+                else if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
+                else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
+                else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
+            }
         }
-
-        CardModel? target = (await CardSelectCmd.FromSimpleGrid(
-            choiceContext,
-            SiCreaUtil.Candidates(Owner),
-            Owner,
-            new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1)))
-            .FirstOrDefault();
-
-        if (target == null)
-        {
-            return;
-        }
-
-        if (target is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
-        else if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
-        else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
-        else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
 
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
