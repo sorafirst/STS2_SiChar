@@ -19,7 +19,7 @@ public sealed class SiContest : SiCardModel
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("Stacks", 7m),
+        new IntVar("Stacks", 10m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
@@ -41,5 +41,5 @@ public sealed class SiContest : SiCardModel
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 7 → 9
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 10 → 12
 }
