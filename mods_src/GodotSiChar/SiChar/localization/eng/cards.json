@@ -281,7 +281,7 @@
   "SICHAR-SI_WHIRLWIND_SHIFT.description": "Deal {Damage:diff()} damage X times.\nX is increased by 1 for each stack of [gold]Ink Mark[/gold] on the target.",
   "SICHAR-SI_WHIRLWIND_SHIFT.selectionScreenPrompt": "Energy and ink, same coin.",
   "SICHAR-SI_MOUNTAINS_IN_INK.title": "Mountains Painted In Ink",
-  "SICHAR-SI_MOUNTAINS_IN_INK.description": "Gain {CalculatedBlock:diff()} Block.\nBlock is increased by {CalculationExtra:diff()} for each stack of [gold]Ink Mark[/gold] on all enemies.",
+  "SICHAR-SI_MOUNTAINS_IN_INK.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold].\nGain 1 more Block for each [gold]Ink[/gold] on ALL enemies.",
   "SICHAR-SI_MOUNTAINS_IN_INK.selectionScreenPrompt": "Thicker ink, higher wall.",
   "SICHAR-SI_SWEEP_BRUSH.title": "Sweeping Brushstroke",
   "SICHAR-SI_SWEEP_BRUSH.description": "Apply {InkMark:diff()} [gold]Ink Mark[/gold] to ALL enemies. For each layer on each enemy, deal {Damage:diff()} damage.",
@@ -351,5 +351,7 @@
   "SICHAR-SI_QUENCH_FUSED_ATTACK.title": "Jiezao · Fused",
   "SICHAR-SI_QUENCH_FUSED_ATTACK.description": "{Body}",
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.title": "Yongqi · Fused",
-  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}"
+  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
+  "SICHAR-INKPOOL.title": "Ink",
+  "SICHAR-INKPOOL.description": "Exhausting an Ink Mark adds 1 Ink. When an enemy reaches 5 Ink, it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you add 1 [gold]Ink Soil[/gold] to your hand."
 }

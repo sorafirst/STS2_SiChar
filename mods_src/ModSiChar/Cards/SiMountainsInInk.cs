@@ -11,6 +11,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 using SiChar.Keywords;
+using SiChar.Powers;
 
 namespace SiChar.Cards;
 
@@ -26,7 +27,7 @@ public sealed class SiMountainsInInk : SiCardModel
 {
     public SiMountainsInInk() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkMark };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkPool };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
@@ -35,12 +36,13 @@ public sealed class SiMountainsInInk : SiCardModel
         new CalculatedBlockVar(ValueProp.Move).WithMultiplier((card, _) => InkOnEnemies(card)),
     };
 
+    /// <summary>全场敌人身上的「墨水」总层数（SiInkPoolPower 的存量，不含墨痕）。</summary>
     private static decimal InkOnEnemies(CardModel card)
     {
         try
         {
             IReadOnlyList<Creature> enemies = card.CombatState?.HittableEnemies ?? Array.Empty<Creature>();
-            return enemies.Sum(SiInk.Stacks);
+            return enemies.Sum(enemy => enemy.GetPower<SiInkPoolPower>()?.Amount ?? 0m);
         }
         catch
         {

@@ -6,5 +6,7 @@
   "SICHAR-INKMARK.title": "墨痕",
   "SICHAR-INKMARK.description": "可叠加的负面状态。祀对拥有墨痕的敌人打出攻击牌时，消耗1层墨痕，使该次攻击额外造成4点伤害。\\n每张攻击牌对每个敌人最多触发一次；墨痕不会随回合结束而消失。\\n每消耗或收回1层墨痕，该敌人积攒1点[gold]墨水[/gold]；墨水满5点时，该敌人获得1层[gold]易伤[/gold]和1层[gold]虚弱[/gold]，你的手牌中生成1张[gold]墨壤[/gold]。",
   "SICHAR-COOPFUSE.title": "融合",
-  "SICHAR-COOPFUSE.description": "把多张化物牌合成一张：主卡牌的写意成长与附加词条保留，其余牌只叠加初始效果。\n例：以行度为主卡，再叠2张存禄 → 融合体获得抽3张牌（随写意成长）、20点格挡（固定）。"
+  "SICHAR-COOPFUSE.description": "把多张化物牌合成一张：主卡牌的写意成长与附加词条保留，其余牌只叠加初始效果。\n例：以行度为主卡，再叠2张存禄 → 融合体获得抽3张牌（随写意成长）、20点格挡（固定）。",
+  "SICHAR-INKPOOL.title": "墨水",
+  "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。"
 }

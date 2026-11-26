@@ -283,7 +283,7 @@
   "SICHAR-SI_WHIRLWIND_SHIFT.description": "造成{Damage:diff()}点伤害X次。\n目标每有1层[gold]墨痕[/gold]，X额外+1。",
   "SICHAR-SI_WHIRLWIND_SHIFT.selectionScreenPrompt": "能量与墨痕同价。",
   "SICHAR-SI_MOUNTAINS_IN_INK.title": "山河为墨",
-  "SICHAR-SI_MOUNTAINS_IN_INK.description": "获得{CalculatedBlock:diff()}点格挡。\n全场敌人每有1层[gold]墨痕[/gold]，格挡增加{CalculationExtra:diff()}。",
+  "SICHAR-SI_MOUNTAINS_IN_INK.description": "获得{CalculatedBlock:diff()}点[gold]格挡[/gold]。\n全场敌人每有1层[gold]墨水[/gold]，格挡增加1。",
   "SICHAR-SI_MOUNTAINS_IN_INK.selectionScreenPrompt": "墨越厚，城越坚。",
   "SICHAR-SI_SWEEP_BRUSH.title": "横剑走笔",
   "SICHAR-SI_SWEEP_BRUSH.description": "对所有敌人施加{InkMark:diff()}层[gold]墨痕[/gold]。每名敌人身上每有1层墨痕，造成{Damage:diff()}点伤害。",
@@ -350,5 +350,7 @@
   "SICHAR-SI_QUENCH_FUSED_ATTACK.title": "解燥·融合",
   "SICHAR-SI_QUENCH_FUSED_ATTACK.description": "{Body}",
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.title": "用奇·融合",
-  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}"
+  "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
+  "SICHAR-INKPOOL.title": "墨水",
+  "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。"
 }
