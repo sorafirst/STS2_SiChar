@@ -37,6 +37,6 @@ public static class SiKeywords
     public static CardKeyword CoopFuse;
 
     [CustomEnum("INKMARK")]
-    [KeywordProperties(AutoKeywordPosition.Before, richKeyword: true)]
+    [KeywordProperties(AutoKeywordPosition.None, richKeyword: true)]   // 不在描述开头渲染词条，悬停说明仍在
     public static CardKeyword InkMark;
 }
