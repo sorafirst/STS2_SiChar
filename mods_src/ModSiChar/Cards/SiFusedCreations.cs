@@ -28,7 +28,8 @@ public abstract class SiFusedBase : SiCardModel
     private int _energy;
 
     protected SiFusedBase(CardType type) : base(1, type, CardRarity.Token,
-        type == CardType.Attack ? TargetType.AnyEnemy : TargetType.Self)
+        type == CardType.Attack ? TargetType.AnyEnemy : TargetType.Self,
+        shouldShowInCardLibrary: false)   // 融合体只在对局内生成，百科里不展示
     {
     }
 
