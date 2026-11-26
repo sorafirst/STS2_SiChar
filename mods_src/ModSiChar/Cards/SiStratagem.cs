@@ -19,7 +19,7 @@ public sealed class SiStratagem : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new CalculationBaseVar(12m),
+        new CalculationBaseVar(15m),
         new ExtraDamageVar(1m),
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier((card, _) => Steps(card)),
     };
