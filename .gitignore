@@ -37,3 +37,6 @@ mods_src/ModSiChar/obj/
 
 # ---- 临时脚本 ----
 tools_tmp/
+
+docs/research/
+*.png
