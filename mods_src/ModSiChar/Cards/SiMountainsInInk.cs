@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 using SiChar.Keywords;
@@ -28,6 +29,9 @@ public sealed class SiMountainsInInk : SiCardModel
     public SiMountainsInInk() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => Array.Empty<CardKeyword>();
+
+    /// <summary>卡面不挂「墨水」词条，但悬停仍然给出说明。</summary>
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromKeyword(SiKeywords.InkPool) };
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {

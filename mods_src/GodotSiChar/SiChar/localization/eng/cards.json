@@ -57,7 +57,7 @@
   "SICHAR-SI_MIRROR.description": "Copy every [gold]Xirang[/gold] in your [gold]hand[/gold].\nThe copies have [gold]Exhaust[/gold]{IfUpgraded:show:.| and [gold]Ethereal[/gold].}",
   "SICHAR-SI_MIRROR.selectionScreenPrompt": "Double your fuel, temporarily.",
   "SICHAR-SI_DRAGON.title": "Buried Dragon",
-  "SICHAR-SI_DRAGON.description": "Exhaust 1 [gold]Xirang[/gold] and plant it on the target. After 2 turns it bursts: {Damage:diff()} damage to the target, half to the others. If it kills the target, add 3 [gold]Xirang[/gold] to your [gold]hand[/gold].",
+  "SICHAR-SI_DRAGON.description": "Deal {Damage:diff()} damage. If this kills the enemy, gain 3 [gold]Xirang[/gold].",
   "SICHAR-SI_DRAGON.selectionScreenPrompt": "Plant 1 [gold]Xirang[/gold] from hand on the enemy; it bursts for {Damage:diff()} after 2 turns.",
   "SICHAR-SI_QUELL.title": "Quell the Abyss",
   "SICHAR-SI_QUELL.description": "Exhaust all [gold]Xirang[/gold] in your hand; for each, deal {Damage:diff()} damage to ALL enemies.",

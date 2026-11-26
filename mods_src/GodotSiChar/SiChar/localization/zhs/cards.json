@@ -57,7 +57,7 @@
   "SICHAR-SI_MIRROR.description": "复制[gold]手牌[/gold]中所有[gold]息壤[/gold]。",
   "SICHAR-SI_MIRROR.selectionScreenPrompt": "把燃料翻一倍。",
   "SICHAR-SI_DRAGON.title": "伏龙",
-  "SICHAR-SI_DRAGON.description": "消耗1张[gold]息壤[/gold]，将其置于目标敌人身上。2回合后破体：对目标造成{Damage:diff()}点伤害，其余敌人受到一半。若击杀目标，将3张[gold]息壤[/gold]加入[gold]手牌[/gold]。",
+  "SICHAR-SI_DRAGON.description": "造成{Damage:diff()}点伤害。若击杀敌人，获得3张[gold]息壤[/gold]。",
   "SICHAR-SI_DRAGON.selectionScreenPrompt": "将[gold]手牌[/gold]中1张[gold]息壤[/gold]移到敌人身上，2回合后对其造成{Damage:diff()}点伤害。",
   "SICHAR-SI_QUELL.title": "镇渊",
   "SICHAR-SI_QUELL.description": "消耗手中所有[gold]息壤[/gold]，每张对全体敌人造成{Damage:diff()}点伤害。",

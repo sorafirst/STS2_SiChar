@@ -27,6 +27,9 @@ public sealed class SiSweepBrush : SiCardModel
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => Array.Empty<CardKeyword>();
 
+    /// <summary>卡面不再挂「墨痕」词条（去掉顶部那行），但悬停仍然给出说明。</summary>
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromKeyword(SiKeywords.InkMark) };
+
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new PowerVar<SiInkMarkPower>("InkMark", 3m),
