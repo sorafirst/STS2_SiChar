@@ -31,7 +31,7 @@ public sealed class SiMountainsInInk : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new CalculationBaseVar(6m),
+        new CalculationBaseVar(8m),
         new CalculationExtraVar(1m),
         new CalculatedBlockVar(ValueProp.Move).WithMultiplier((card, _) => InkOnEnemies(card)),
     };
