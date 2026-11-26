@@ -46,7 +46,7 @@ public sealed class SiTokenPool : CustomCardPoolModel
         // 和 combat.CreateCard<T>() 都会静默失败。
         ModelDb.Card<SiHandUnstill>(),
         ModelDb.Card<SiLoudVoice>(),
-        ModelDb.Card<SiFastRunner>()
+        ModelDb.Card<SiFastRunner>(),
         ModelDb.Card<SiCadence>(),
         ModelDb.Card<SiFortune>(),
         ModelDb.Card<SiQuench>(),
