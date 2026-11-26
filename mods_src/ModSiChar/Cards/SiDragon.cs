@@ -23,11 +23,11 @@ public sealed class SiDragon : SiCardModel
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new DamageVar(20m, ValueProp.Move),
+        new DamageVar(40m, ValueProp.Move),
     };
 
     public SiDragon()
-        : base(1, CardType.Skill, CardRarity.Rare, TargetType.AnyEnemy)
+        : base(3, CardType.Skill, CardRarity.Rare, TargetType.AnyEnemy)
     {
     }
 
@@ -54,6 +54,6 @@ public sealed class SiDragon : SiCardModel
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(8m);
+        DynamicVars.Damage.UpgradeValueBy(8m);   // 40 → 48
     }
 }

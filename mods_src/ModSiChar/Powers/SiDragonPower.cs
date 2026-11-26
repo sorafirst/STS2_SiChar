@@ -12,6 +12,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
+using SiChar.Cards;
 
 namespace SiChar.Powers;
 
@@ -103,6 +104,15 @@ public sealed class SiDragonPower : CustomPowerModel
             {
                 Flash();
                 await CreatureCmd.Damage(choiceContext, Owner, Amount, ValueProp.Unpowered, dealer);
+
+                // 破体击杀：向手牌加入 3 张息壤。
+                if (Owner.IsDead && state?.Players.FirstOrDefault() is { } killer)
+                {
+                    for (int i = 0; i < 3; i++)
+                    {
+                        await SiXirang.CreateInHand(killer);
+                    }
+                }
             }
 
             decimal splash = Amount / 2m;

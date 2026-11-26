@@ -57,7 +57,7 @@
   "SICHAR-SI_MIRROR.description": "Copy every [gold]Xirang[/gold] in your [gold]hand[/gold].\nThe copies have [gold]Exhaust[/gold]{IfUpgraded:show:.| and [gold]Ethereal[/gold].}",
   "SICHAR-SI_MIRROR.selectionScreenPrompt": "Double your fuel, temporarily.",
   "SICHAR-SI_DRAGON.title": "Buried Dragon",
-  "SICHAR-SI_DRAGON.description": "Exhaust 1 [gold]Xirang[/gold] and plant it on the target. After 2 turns it bursts: deal {Damage:diff()} damage to the target and half to the others. If the target dies first, it bursts immediately.",
+  "SICHAR-SI_DRAGON.description": "Exhaust 1 [gold]Xirang[/gold] and plant it on the target. After 2 turns it bursts: {Damage:diff()} damage to the target, half to the others. If it kills the target, add 3 [gold]Xirang[/gold] to your [gold]hand[/gold].",
   "SICHAR-SI_DRAGON.selectionScreenPrompt": "Plant 1 [gold]Xirang[/gold] from hand on the enemy; it bursts for {Damage:diff()} after 2 turns.",
   "SICHAR-SI_QUELL.title": "Quell the Abyss",
   "SICHAR-SI_QUELL.description": "Exhaust all [gold]Xirang[/gold] in your hand; for each, deal {Damage:diff()} damage to ALL enemies.",
@@ -70,7 +70,7 @@
   "SICHAR-SI_STRATAGEM.selectionScreenPrompt": "Deal {CalculatedDamage:diff()} damage. +1 damage per 3 Write Intent.",
   "SICHAR-EVOLUTION.allStages": "Stack thresholds:",
   "SICHAR-SI_QUENCH.title": "Quench",
-  "SICHAR-SI_QUENCH.description": "Gain {Energy:energyIcons()}. Gain 1 more energy for every 20 Write Intent.",
+  "SICHAR-SI_QUENCH.description": "Gain {Energy:energyIcons()}. Gain 1 more energy for every 25 Write Intent.",
   "SICHAR-SI_QUENCH.selectionScreenPrompt": "Gain {Energy:energyIcons()}. +1 energy per 20 Write Intent.",
   "SICHAR-SI_CADENCE.title": "Cadence",
   "SICHAR-SI_CADENCE.description": "Draw {Cards:diff()} cards. Draw 1 more card for every 15 Write Intent.",
@@ -138,7 +138,7 @@
   "SICHAR-SI_INK_ARRAY.title": "Ink Array",
   "SICHAR-SI_INK_ARRAY.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Write Intent[/gold] {WriteIntent:diff()}.",
   "SICHAR-SI_SOIL_POUR.title": "Soil Pour",
-  "SICHAR-SI_SOIL_POUR.description": "Deal {Damage:diff()} damage.\nShuffle 1 [gold]Xirang[/gold] into your [gold]draw pile[/gold].",
+  "SICHAR-SI_SOIL_POUR.description": "Deal {Damage:diff()} damage. Add 1 [gold]Xirang[/gold] to your [gold]draw pile[/gold].",
   "SICHAR-EVOLUTION.minionTitle": "Creation",
   "SICHAR-EVOLUTION.minionBody": "A being given form by Si. Creations are now derived cards in your hand (Xingdu / Cunlu / Jiezao / Yongqi): they resolve immediately and have Retain.\n[gold]Write Intent[/gold]: the Creation layer counter. The first time you gain Write Intent each combat, choose one of the four Creations to add to your hand.",
   "SICHAR-SI_RAMMED_EARTH.title": "Rammed Earth",
@@ -284,7 +284,7 @@
   "SICHAR-SI_MOUNTAINS_IN_INK.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold].\nGain 1 more Block for each [gold]Ink[/gold] on ALL enemies.",
   "SICHAR-SI_MOUNTAINS_IN_INK.selectionScreenPrompt": "Thicker ink, higher wall.",
   "SICHAR-SI_SWEEP_BRUSH.title": "Sweeping Brushstroke",
-  "SICHAR-SI_SWEEP_BRUSH.description": "Apply {InkMark:diff()} [gold]Ink Mark[/gold] to ALL enemies. For each layer on each enemy, deal {Damage:diff()} damage.",
+  "SICHAR-SI_SWEEP_BRUSH.description": "Apply {InkMark:diff()} [gold]Ink Mark[/gold] to ALL enemies.\nFor each layer of [gold]Ink Mark[/gold] on each enemy, deal {Damage:diff()} damage.",
   "SICHAR-SI_SWEEP_BRUSH.selectionScreenPrompt": "Sweep them level, one stroke.",
   "SICHAR-SI_HAND_UNSTILL.title": "Hand Unstill",
   "SICHAR-SI_HAND_UNSTILL.description": "Gain 1 [gold]extra turn[/gold].",
@@ -353,5 +353,6 @@
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.title": "Yongqi · Fused",
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
   "SICHAR-INKPOOL.title": "Ink",
-  "SICHAR-INKPOOL.description": "Exhausting an Ink Mark adds 1 Ink. When an enemy reaches 5 Ink, it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you add 1 [gold]Ink Soil[/gold] to your hand."
+  "SICHAR-INKPOOL.description": "Exhausting an Ink Mark adds 1 Ink. When an enemy reaches 5 Ink, it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you add 1 [gold]Ink Soil[/gold] to your hand.",
+  "SICHAR-SI_SUBSTITUTE.description": "The next time you would take damage, a random enemy takes it instead."
 }

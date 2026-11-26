@@ -25,7 +25,7 @@ public sealed class SiSweepBrush : SiCardModel
 {
     public SiSweepBrush() : base(2, CardType.Skill, CardRarity.Rare, TargetType.AllEnemies) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkMark };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => Array.Empty<CardKeyword>();
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {

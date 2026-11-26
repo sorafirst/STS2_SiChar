@@ -57,7 +57,7 @@
   "SICHAR-SI_MIRROR.description": "复制[gold]手牌[/gold]中所有[gold]息壤[/gold]。",
   "SICHAR-SI_MIRROR.selectionScreenPrompt": "把燃料翻一倍。",
   "SICHAR-SI_DRAGON.title": "伏龙",
-  "SICHAR-SI_DRAGON.description": "消耗1张[gold]息壤[/gold]，将其置于目标敌人身上。2回合后破体：对目标造成{Damage:diff()}点伤害，其余敌人受到一半。若目标先死，立即破体。",
+  "SICHAR-SI_DRAGON.description": "消耗1张[gold]息壤[/gold]，将其置于目标敌人身上。2回合后破体：对目标造成{Damage:diff()}点伤害，其余敌人受到一半。若击杀目标，将3张[gold]息壤[/gold]加入[gold]手牌[/gold]。",
   "SICHAR-SI_DRAGON.selectionScreenPrompt": "将[gold]手牌[/gold]中1张[gold]息壤[/gold]移到敌人身上，2回合后对其造成{Damage:diff()}点伤害。",
   "SICHAR-SI_QUELL.title": "镇渊",
   "SICHAR-SI_QUELL.description": "消耗手中所有[gold]息壤[/gold]，每张对全体敌人造成{Damage:diff()}点伤害。",
@@ -75,7 +75,7 @@
   "SICHAR-SI_STRATAGEM.stackTier.2": "【见血封喉】每回合第一次触发时，额外造成6点伤害。",
   "SICHAR-SI_STRATAGEM.stackTier.3": "【千刀万剐】伤害改为（1+层数）×2。",
   "SICHAR-SI_QUENCH.title": "解燥",
-  "SICHAR-SI_QUENCH.description": "获得{Energy:energyIcons()}。写意每累计20层额外获得1点能量。",
+  "SICHAR-SI_QUENCH.description": "获得{Energy:energyIcons()}。写意每累计25层额外获得1点能量。",
   "SICHAR-SI_QUENCH.selectionScreenPrompt": "获得{Energy:energyIcons()}。写意每累计20层额外获得1点能量。",
   "SICHAR-SI_QUENCH.stackTier.1": "【兴云】可消耗的范围放宽为任意一张[gold]手牌[/gold]。",
   "SICHAR-SI_QUENCH.stackTier.2": "【降雨】消耗时抽1张牌。",
@@ -137,7 +137,7 @@
   "SICHAR-SI_INK_ARRAY.title": "墨阵",
   "SICHAR-SI_INK_ARRAY.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]写意[/gold]{WriteIntent:diff()}。",
   "SICHAR-SI_SOIL_POUR.title": "灌壤",
-  "SICHAR-SI_SOIL_POUR.description": "造成{Damage:diff()}点伤害。\n将1张[gold]息壤[/gold]洗入[gold]抽牌堆[/gold]。",
+  "SICHAR-SI_SOIL_POUR.description": "造成{Damage:diff()}点伤害。将1张[gold]息壤[/gold]加入[gold]抽牌堆[/gold]。",
   "SICHAR-EVOLUTION.minionTitle": "化物",
   "SICHAR-EVOLUTION.minionBody": "受祀点化而成的存在。现在的化物是手里的一张衍生牌（行度 / 存禄 / 解燥 / 用奇），打出即结算，并带「保留」。\n[gold]写意[/gold]：化物体系的层数。每场战斗第一次获得写意时，先从四种化物理选一张加入手牌。",
   "SICHAR-SI_INK_TRACE.title": "引墨",
@@ -286,7 +286,7 @@
   "SICHAR-SI_MOUNTAINS_IN_INK.description": "获得{CalculatedBlock:diff()}点[gold]格挡[/gold]。\n全场敌人每有1层[gold]墨水[/gold]，格挡增加1。",
   "SICHAR-SI_MOUNTAINS_IN_INK.selectionScreenPrompt": "墨越厚，城越坚。",
   "SICHAR-SI_SWEEP_BRUSH.title": "横剑走笔",
-  "SICHAR-SI_SWEEP_BRUSH.description": "对所有敌人施加{InkMark:diff()}层[gold]墨痕[/gold]。每名敌人身上每有1层墨痕，造成{Damage:diff()}点伤害。",
+  "SICHAR-SI_SWEEP_BRUSH.description": "对所有敌人施加{InkMark:diff()}层[gold]墨痕[/gold]。\n每名敌人身上每有1层[gold]墨痕[/gold]，造成{Damage:diff()}点伤害。",
   "SICHAR-SI_SWEEP_BRUSH.selectionScreenPrompt": "一层一层扫过去。",
   "SICHAR-SI_HAND_UNSTILL.title": "手不停",
   "SICHAR-SI_HAND_UNSTILL.description": "获得1个[gold]额外回合[/gold]。",
@@ -352,5 +352,6 @@
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.title": "用奇·融合",
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
   "SICHAR-INKPOOL.title": "墨水",
-  "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。"
+  "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。",
+  "SICHAR-SI_SUBSTITUTE.description": "下一次你受到的伤害改由随机一名敌人承受。"
 }

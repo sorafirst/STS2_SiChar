@@ -27,7 +27,7 @@ public sealed class SiMountainsInInk : SiCardModel
 {
     public SiMountainsInInk() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkPool };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => Array.Empty<CardKeyword>();
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {

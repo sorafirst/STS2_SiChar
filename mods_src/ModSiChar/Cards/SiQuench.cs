@@ -21,7 +21,7 @@ public sealed class SiQuench : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new WriteIntentEnergyVar(2, 20m),
+        new WriteIntentEnergyVar(2, 25m),
     };
 
     public SiQuench() : base(1, CardType.Skill, CardRarity.Token, TargetType.Self) { }
@@ -29,7 +29,7 @@ public sealed class SiQuench : SiCardModel
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         int extra = 0;
-        try { extra = (int)Math.Floor(SiWriteIntent.Of(Owner) / 20m); } catch { }
+        try { extra = (int)Math.Floor(SiWriteIntent.Of(Owner) / 25m); } catch { }
         await PlayerCmd.GainEnergy(DynamicVars.Energy.IntValue + extra, Owner);
     }
 }
