@@ -47,5 +47,17 @@ public sealed class SiTokenPool : CustomCardPoolModel
         ModelDb.Card<SiHandUnstill>(),
         ModelDb.Card<SiLoudVoice>(),
         ModelDb.Card<SiFastRunner>()
+        ModelDb.Card<SiCadence>(),
+        ModelDb.Card<SiFortune>(),
+        ModelDb.Card<SiQuench>(),
+        ModelDb.Card<SiStratagem>(),
+        ModelDb.Card<SiCadenceFused>(),
+        ModelDb.Card<SiFortuneFused>(),
+        ModelDb.Card<SiQuenchFused>(),
+        ModelDb.Card<SiStratagemFused>(),
+        ModelDb.Card<SiCadenceFusedAttack>(),
+        ModelDb.Card<SiFortuneFusedAttack>(),
+        ModelDb.Card<SiQuenchFusedAttack>(),
+        ModelDb.Card<SiStratagemFusedAttack>(),
     };
 }
