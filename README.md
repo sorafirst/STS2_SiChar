@@ -1,47 +1,43 @@
 # 祀 · SiChar（杀戮尖塔 2 角色 Mod）
 
-《明日方舟：终末地》联动角色 mod：1 个角色、84 张卡牌、6 件遗物、5 瓶药水、独立能量表盘、BGM / 3D 战斗立绘 / 四语种战斗语音。
+《明日方舟：终末地》联动角色 mod：**1 个角色、84 张卡牌、6 件遗物、5 瓶药水**、独立能量表盘，另含专属 BGM、3D 战斗立绘、中/日/英/韩战斗语音。
 
 创意工坊条目：[3833583546](https://steamcommunity.com/sharedfiles/filedetails/?id=3833583546)
 
-## 依赖
+---
 
-- 游戏 **Slay the Spire 2 v0.113.1+**
-- [BaseLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127) **v3.4.8+**（必需）
+## 安装（手动下载版）
 
-## 目录
+1. 下载本仓库（Code → Download ZIP），或在 Releases 里下载最新压缩包；
+2. 把 `mod/` 里的**全部内容**复制到游戏目录下的 `mods/SiChar/`：
 
-| 路径 | 说明 |
-|---|---|
-| `mods_src/ModSiChar/` | C# 工程（`dotnet build` → `SiChar.dll`） |
-| `mods_src/GodotSiChar/` | Godot 资源工程（`--export-pack` → `SiChar.pck`） |
-| `docs/` | 设计文档、平衡分析、协作约定 |
-| `CHANGELOG.md` | 按日期归档的所有改动（含数值、md5） |
+   ```
+   你的游戏目录/mods/SiChar/
+   ├─ SiChar.dll
+   ├─ SiChar.pck
+   ├─ SiChar.json
+   ├─ config.json
+   └─ assets3d/          ← 3D 模型与语音，约 53 MB，必须一起复制
+   ```
 
-> 仓库**不包含**大体积二进制：`dist/*.pck`、`assets3d/`（3D 模型与语音，约 53 MB）、美术源文件。发布包请从创意工坊获取，或在本地用下面步骤自行构建。
+3. 确认已安装 **BaseLib**（必需依赖）：
+   https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127
+4. 启动游戏，在「模组」里勾选 **祀**。
 
-## 构建
+> ⚠️ 游戏版本需 **v0.113.1 及以上**，BaseLib **v3.4.8 及以上**。
+> ⚠️ 不要同时装「创意工坊版」和「手动版」——同 id 双份会被游戏判定为重复并禁用一个。
 
-```bash
-# 1) C# 程序集
-cd mods_src/ModSiChar
-dotnet build SiChar.csproj -c Release
+## 内容
 
-# 2) 资源包（需要 Godot 4.5.1 mono）
-cd ../GodotSiChar
-Godot_v4.5.1-stable_mono_win64_console.exe --headless --path . --export-pack pck ../../dist/SiChar.pck
-```
+- **息壤**：燃料体系，0 费抽牌、把燃料换成能量；
+- **墨痕 / 墨水**：标记与爆发，攻击消耗墨痕加伤，墨水满 5 层结算易伤/虚弱并生成墨壤；
+- **化物 / 写意**：层数体系，写意攒层、化物牌按层数成长，金卡「合作」可把多张化物融合成一张。
 
-把 `SiChar.dll`、`SiChar.pck`、`SiChar.json`（可选 `assets3d/`、`config.json`）放进游戏目录：
+## 设置
 
-`<游戏目录>/mods/SiChar/`
-
-## 开发说明
-
-- 角色模型与卡池走 BaseLib 的 `CustomCharacterModel` / `CustomCardPoolModel`；
-- Harmony 补丁按类逐个安装（`ModInitializer` 里反射遍历），单条失配不会连坐其它补丁；
-- 三套体系：**息壤**（燃料→能量）、**墨痕/墨水**（标记→爆发）、**化物/写意**（层数→融合）。
+游戏内：**设置 → 模组配置（BaseLib）→ 祀**，可调 BGM 开关与音量、3D 立绘（开关 / 大小 / 渲染分辨率）、语音（语种 / 音量 / 触发概率）。
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。游戏本体与《终末地》相关素材版权归其各自权利人所有。
+MIT，见 [LICENSE](LICENSE)。
+游戏本体与《终末地》相关素材版权归其各自权利人所有，本 mod 为非官方同人作品。
