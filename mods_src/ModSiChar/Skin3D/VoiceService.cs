@@ -150,6 +150,17 @@ internal static class VoiceService
         PlayFrom(keys, $"AttackCard tier={tier} card={cardName}", "attack");
     }
 
+    /// <summary>选人界面点击祀：播一句「选人语音」（assets3d/voice/cn/select_*.wav）。</summary>
+    internal static void OnCharacterSelected()
+    {
+        if (!_config.EnableVoice)
+        {
+            return;
+        }
+
+        PlayFrom(new[] { "select" }, "Select", "select");
+    }
+
     internal static void OnHurt()
     {
         if (!_config.EnableVoice || !Roll(_config.HurtVoiceChance))
