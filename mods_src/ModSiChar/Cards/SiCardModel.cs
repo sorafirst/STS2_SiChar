@@ -26,6 +26,12 @@ public abstract class SiCardModel : CustomCardModel
     {
     }
 
+    /// <summary>不出现在卡牌百科里的卡（只在对局内生成的衍生牌，例如融合体）。</summary>
+    protected SiCardModel(int baseCost, CardType type, CardRarity rarity, TargetType target, bool showInCardLibrary)
+        : base(baseCost, type, rarity, target, showInCardLibrary: showInCardLibrary, autoAdd: false)
+    {
+    }
+
     /// Built from the class name rather than Id: the portrait can be requested while the model
     /// is still under construction, before Id has been assigned.
     public override string CustomPortraitPath => PortraitDir + ModIdPrefix + SnakeCase(GetType().Name) + ".png";
