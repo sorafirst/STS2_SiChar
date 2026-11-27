@@ -18,7 +18,7 @@ namespace SiChar.Cards;
 /// </summary>
 public sealed class SiDenseInk : SiCardModel
 {
-    public SiDenseInk() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
+    public SiDenseInk() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { SiKeywords.InkMark };
 
@@ -32,5 +32,5 @@ public sealed class SiDenseInk : SiCardModel
         await PowerCmd.Apply<SiDenseInkPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => AddKeyword(CardKeyword.Innate);
+    protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);   // 2 → 1 费
 }

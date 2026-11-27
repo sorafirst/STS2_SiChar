@@ -34,7 +34,8 @@ public sealed class SiDenseInkPower : CustomPowerModel
     /// <summary>这张牌该不该多施加 1 层。同一张牌对多个目标重复调用都返回 true。</summary>
     public bool TryGrant(CardModel? card)
     {
-        if (UsedThisTurn || card == null)
+        // 改版：每一次赋予墨痕都额外 +1 层，不再限制「每回合第一张」。
+        if (card == null)
         {
             return false;
         }

@@ -37,7 +37,7 @@ public sealed class SiLooseSoil : SiCardModel
     };
 
     /// <summary>本回合是否已弃过牌。手牌高亮与结算共用同一个判定。</summary>
-    private bool DiscardedThisTurn
+    private bool DrewThisTurn
     {
         get
         {
@@ -48,13 +48,13 @@ public sealed class SiLooseSoil : SiCardModel
                 return false;
             }
             return manager.History.Entries
-                .OfType<CardDiscardedEntry>()
+                .OfType<CardDrawnEntry>()
                 .Any(e => e.Actor == Owner.Creature && e.HappenedThisTurn(state));
         }
     }
 
     // 条件已满足（额外 4 点会生效）时，手牌发光提示，和奇巧牌丢弃时同一套金光通道。
-    protected override bool ShouldGlowGoldInternal => DiscardedThisTurn;
+    protected override bool ShouldGlowGoldInternal => DrewThisTurn;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
@@ -66,7 +66,7 @@ public sealed class SiLooseSoil : SiCardModel
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(choiceContext);
 
-        if (DiscardedThisTurn)
+        if (DrewThisTurn)
         {
             await CreatureCmd.Damage(
                 choiceContext, cardPlay.Target, DynamicVars["DiscardBonus"].BaseValue,
