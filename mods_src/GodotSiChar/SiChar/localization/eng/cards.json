@@ -354,5 +354,8 @@
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
   "SICHAR-INKPOOL.title": "Ink",
   "SICHAR-INKPOOL.description": "Exhausting an Ink Mark adds 1 Ink. When an enemy reaches 5 Ink, it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you add 1 [gold]Ink Soil[/gold] to your hand.",
-  "SICHAR-SI_SUBSTITUTE.description": "The next time you would take damage, a random enemy takes it instead."
+  "SICHAR-SI_SUBSTITUTE.description": "The next time you would take damage, a random enemy takes it instead.",
+  "SICHAR-SI_WASTE_MY_INK.title": "Waste My Ink?!",
+  "SICHAR-SI_WASTE_MY_INK.description": "Deal {Damage:diff()} damage to ALL enemies.\nDeal it 1 additional time for each card generated this combat.",
+  "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "Deal {Damage:diff()} to all enemies, +1 hit per card generated this combat."
 }

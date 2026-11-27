@@ -353,5 +353,8 @@
   "SICHAR-SI_STRATAGEM_FUSED_ATTACK.description": "{Body}",
   "SICHAR-INKPOOL.title": "墨水",
   "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。",
-  "SICHAR-SI_SUBSTITUTE.description": "下一次你受到的伤害改由随机一名敌人承受。"
+  "SICHAR-SI_SUBSTITUTE.description": "下一次你受到的伤害改由随机一名敌人承受。",
+  "SICHAR-SI_WASTE_MY_INK.title": "还想浪费我的笔墨！",
+  "SICHAR-SI_WASTE_MY_INK.description": "对所有敌人造成{Damage:diff()}点伤害。\n本场战斗中每生成过1张牌，额外造成1次伤害。",
+  "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "对全体造成{Damage:diff()}点伤害，本场每生成过1张牌多打1次。"
 }
