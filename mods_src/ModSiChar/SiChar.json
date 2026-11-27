@@ -1,0 +1,17 @@
+{
+  "id": "SiChar",
+  "name": "祀 - 自定义角色",
+  "author": "Nono",
+  "description": "明日方舟：终末地 祀。角色 + 84 张卡池（息壤 / 墨痕 / 化物三套体系）+ 遗物池 + 独立能量表盘。v1.4 新增：3D 战斗立绘（5 段连击 / 受击 / 死亡，可调取景与朝向）、中/日/英/韩四语种战斗语音、游戏内可配置的 3D 外观与语音选项。",
+  "version": "v1.5.0",
+  "min_game_version": "v0.113.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "v3.4.8"
+    }
+  ]
+}
