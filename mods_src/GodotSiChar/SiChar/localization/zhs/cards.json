@@ -244,7 +244,7 @@
   "SICHAR-SI_CLEVER_FELLOW.description": "将抽牌堆的1张牌变化为任意[gold]化物牌[/gold]。",
   "SICHAR-SI_CLEVER_FELLOW.selectionScreenPrompt": "把弃牌堆的{Cards:diff()}张牌变成随机化物牌。",
   "SICHAR-SI_STOKE.title": "焚灶",
-  "SICHAR-SI_STOKE.description": "消耗1张[gold]息壤[/gold]。\n造成{Damage:diff()}点伤害。\n若目标拥有[gold]易伤[/gold]，改为对所有敌人造成伤害。",
+  "SICHAR-SI_STOKE.description": "造成{Damage:diff()}点伤害。\n若目标拥有[gold]易伤[/gold]，改为对所有敌人造成伤害。",
   "SICHAR-SI_STOKE.selectionScreenPrompt": "烧1张息壤打出一击；目标有[gold]易伤[/gold]时改为群伤。",
   "SICHAR-SI_KINDLING.title": "薪尽",
   "SICHAR-SI_KINDLING.description": "将{Cards:diff()}张[gold]息壤[/gold]加入你的[gold]手牌[/gold]。\n本回合不能再抽牌。",

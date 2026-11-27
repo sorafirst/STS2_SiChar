@@ -242,7 +242,7 @@
   "SICHAR-SI_CLEVER_FELLOW.description": "Transform 1 card in your draw pile into any [gold]Creation[/gold].",
   "SICHAR-SI_CLEVER_FELLOW.selectionScreenPrompt": "Transform {Cards:diff()} card(s) in your discard pile into random Creations.",
   "SICHAR-SI_STOKE.title": "Stoke the Stove",
-  "SICHAR-SI_STOKE.description": "Exhaust 1 [gold]Xirang[/gold].\nDeal {Damage:diff()} damage.\nIf the target has [gold]Vulnerable[/gold], deal it to ALL enemies instead.",
+  "SICHAR-SI_STOKE.description": "Deal {Damage:diff()} damage.\nIf the target has [gold]Vulnerable[/gold], deal it to ALL enemies instead.",
   "SICHAR-SI_STOKE.selectionScreenPrompt": "Exhaust 1 Xirang to strike; hits ALL enemies if the target is Vulnerable.",
   "SICHAR-SI_KINDLING.title": "Kindling",
   "SICHAR-SI_KINDLING.description": "Add {Cards:diff()} [gold]Xirang[/gold] to your [gold]hand[/gold].\nYou cannot draw cards this turn.",
