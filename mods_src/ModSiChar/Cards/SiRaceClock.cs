@@ -33,7 +33,7 @@ public sealed class SiRaceClock : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new DamageVar(22m, ValueProp.Move)
+        new DamageVar(18m, ValueProp.Move)
     };
 
     private int CurrentTurn => Owner?.PlayerCombatState?.TurnNumber ?? -1;

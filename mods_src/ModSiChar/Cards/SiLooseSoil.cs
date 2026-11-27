@@ -32,7 +32,7 @@ public sealed class SiLooseSoil : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new DamageVar(11m, ValueProp.Move),
+        new DamageVar(10m, ValueProp.Move),
         new IntVar("DiscardBonus", DiscardBonus)
     };
 
@@ -49,7 +49,7 @@ public sealed class SiLooseSoil : SiCardModel
             }
             return manager.History.Entries
                 .OfType<CardDrawnEntry>()
-                .Any(e => e.Actor == Owner.Creature && e.HappenedThisTurn(state));
+                .Any(e => e.Actor == Owner.Creature && e.HappenedThisTurn(state) && !e.FromHandDraw);   // 只算额外抽牌，不含回合开始的自动抽牌
         }
     }
 
@@ -77,6 +77,6 @@ public sealed class SiLooseSoil : SiCardModel
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(2m);
-        DynamicVars["DiscardBonus"].UpgradeValueBy(3m);
+        DynamicVars["DiscardBonus"].UpgradeValueBy(2m);   // 4 → 6
     }
 }
