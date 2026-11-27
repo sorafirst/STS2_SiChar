@@ -119,5 +119,5 @@
   "SICHAR-SI_FLOW_POWER.smartDescription": "Your next [blue]{Amount}[/blue] Creation cards cost 0.",
   "SICHAR-SI_UNROLL_POWER.title": "Unroll",
   "SICHAR-SI_UNROLL_POWER.description": "Every few Creations you play, gain 1 Energy.",
-  "SICHAR-SI_UNROLL_POWER.smartDescription": "Every [blue]{Amount}[/blue] Creation cards you play, gain 1 Energy."
+  "SICHAR-SI_UNROLL_POWER.smartDescription": "After [blue]{Amount}[/blue] more Creations, gain 1 Energy."
 }

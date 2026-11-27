@@ -254,7 +254,7 @@
   "SICHAR-SI_TOPPLE.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {InkMark:diff()} [gold]Ink Mark[/gold] to each of them.",
   "SICHAR-SI_TOPPLE.selectionScreenPrompt": "Deal {Damage:diff()} damage to ALL enemies and apply {InkMark:diff()} [gold]Ink Mark[/gold] to each of them.",
   "SICHAR-SI_UNROLL.title": "Unroll",
-  "SICHAR-SI_UNROLL.description": "Every {Stacks:diff()} [gold]Creation[/gold] cards you play, gain 1 [gold]Energy[/gold].",
+  "SICHAR-SI_UNROLL.description": "Every {Stacks:diff()} [gold]Creation[/gold] cards you play, gain {Energy:energyIcons()}.",
   "SICHAR-SI_UNROLL.selectionScreenPrompt": "Exhaust 1 [gold]Xirang[/gold] and draw {Cards:diff()} cards.",
   "SICHAR-SI_OFFERING.title": "Offering",
   "SICHAR-SI_OFFERING.description": "Exhaust 1 [gold]Creation[/gold] from your hand. Deal {Damage:diff()} damage to ALL enemies and apply {VulnerablePower:diff()} [gold]Vulnerable[/gold].",
@@ -356,6 +356,6 @@
   "SICHAR-INKPOOL.description": "Exhausting an Ink Mark adds 1 Ink. When an enemy reaches 5 Ink, it gains 1 [gold]Vulnerable[/gold] and 1 [gold]Weak[/gold], and you add 1 [gold]Ink Soil[/gold] to your hand.",
   "SICHAR-SI_SUBSTITUTE.description": "The next time you would take damage, a random enemy takes it instead.",
   "SICHAR-SI_WASTE_MY_INK.title": "Waste My Ink?!",
-  "SICHAR-SI_WASTE_MY_INK.description": "Deal {Damage:diff()} damage to ALL enemies.\nDeal it 1 additional time for each card generated this combat.",
+  "SICHAR-SI_WASTE_MY_INK.description": "Deal {Damage:diff()} damage to ALL enemies.\nDeal it 1 additional time for each card generated this combat.{InCombat:\nThis play: {Hits:diff()} hits|}",
   "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "Deal {Damage:diff()} to all enemies, +1 hit per card generated this combat."
 }

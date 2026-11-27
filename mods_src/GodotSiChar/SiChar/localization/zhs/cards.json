@@ -256,7 +256,7 @@
   "SICHAR-SI_TOPPLE.description": "对所有敌人造成{Damage:diff()}点伤害。\n对每个敌人施加{InkMark:diff()}层[gold]墨痕[/gold]。",
   "SICHAR-SI_TOPPLE.selectionScreenPrompt": "对所有敌人造成{Damage:diff()}点伤害，并对每个敌人施加{InkMark:diff()}层[gold]墨痕[/gold]。",
   "SICHAR-SI_UNROLL.title": "展卷",
-  "SICHAR-SI_UNROLL.description": "每打出{Stacks:diff()}张[gold]化物牌[/gold]，回复1点[gold]能量[/gold]。",
+  "SICHAR-SI_UNROLL.description": "每打出{Stacks:diff()}张[gold]化物牌[/gold]，回复{Energy:energyIcons()}。",
   "SICHAR-SI_UNROLL.selectionScreenPrompt": "消耗1张[gold]息壤[/gold]，抽{Cards:diff()}张牌。",
   "SICHAR-SI_OFFERING.title": "献祭",
   "SICHAR-SI_OFFERING.description": "消耗手牌中的1张[gold]化物牌[/gold]，对所有敌人造成{Damage:diff()}点伤害，并给予{VulnerablePower:diff()}层[gold]易伤[/gold]。",
@@ -355,6 +355,6 @@
   "SICHAR-INKPOOL.description": "消耗墨痕时产生1层墨水。每名敌人累计5层墨水时，获得1层[gold]易伤[/gold]与1层[gold]虚弱[/gold]，并将1张[gold]墨壤[/gold]加入你的手牌。",
   "SICHAR-SI_SUBSTITUTE.description": "下一次你受到的伤害改由随机一名敌人承受。",
   "SICHAR-SI_WASTE_MY_INK.title": "还想浪费我的笔墨！",
-  "SICHAR-SI_WASTE_MY_INK.description": "对所有敌人造成{Damage:diff()}点伤害。\n本场战斗中每生成过1张牌，额外造成1次伤害。",
+  "SICHAR-SI_WASTE_MY_INK.description": "对所有敌人造成{Damage:diff()}点伤害。\n本场战斗中每生成过1张牌，额外造成1次伤害。{InCombat:\n本次造成{Hits:diff()}次伤害|}",
   "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "对全体造成{Damage:diff()}点伤害，本场每生成过1张牌多打1次。"
 }

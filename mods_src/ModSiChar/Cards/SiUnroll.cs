@@ -17,13 +17,21 @@ public sealed class SiUnroll : SiCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new IntVar("Stacks", 3m),
+        new EnergyVar(1),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiUnrollPower>() };
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await PowerCmd.Apply<SiUnrollPower>(choiceContext, Owner.Creature, DynamicVars["Stacks"].IntValue, Owner.Creature, this);
+        int threshold = DynamicVars["Stacks"].IntValue;
+        SiUnrollPower? power = await PowerCmd.Apply<SiUnrollPower>(
+            choiceContext, Owner.Creature, threshold, Owner.Creature, this);
+
+        if (power != null)
+        {
+            power.Threshold = threshold;
+        }
     }
 
     protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(-1m);   // 3 → 2

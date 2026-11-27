@@ -126,5 +126,5 @@
   "SICHAR-SI_FLOW_POWER.smartDescription": "接下来[blue]{Amount}[/blue]张化物牌费用为0。",
   "SICHAR-SI_UNROLL_POWER.title": "展卷",
   "SICHAR-SI_UNROLL_POWER.description": "每打出若干张化物牌，回复1点能量。",
-  "SICHAR-SI_UNROLL_POWER.smartDescription": "每打出[blue]{Amount}[/blue]张化物牌，回复1点能量。"
+  "SICHAR-SI_UNROLL_POWER.smartDescription": "再打出[blue]{Amount}[/blue]张化物牌，回复1点能量。"
 }
