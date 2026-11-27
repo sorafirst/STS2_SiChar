@@ -123,5 +123,8 @@
   "SICHAR-SI_MEND_POWER.smartDescription": "每触发1层墨痕，写意[blue]{Amount}[/blue]层。",
   "SICHAR-SI_FLOW_POWER.title": "一气呵成",
   "SICHAR-SI_FLOW_POWER.description": "接下来打出的化物牌费用为0。",
-  "SICHAR-SI_FLOW_POWER.smartDescription": "接下来[blue]{Amount}[/blue]张化物牌费用为0。"
+  "SICHAR-SI_FLOW_POWER.smartDescription": "接下来[blue]{Amount}[/blue]张化物牌费用为0。",
+  "SICHAR-SI_UNROLL_POWER.title": "展卷",
+  "SICHAR-SI_UNROLL_POWER.description": "每打出若干张化物牌，回复1点能量。",
+  "SICHAR-SI_UNROLL_POWER.smartDescription": "每打出[blue]{Amount}[/blue]张化物牌，回复1点能量。"
 }
