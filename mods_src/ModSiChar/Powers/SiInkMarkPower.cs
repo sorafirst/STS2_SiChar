@@ -141,6 +141,7 @@ public sealed class SiInkMarkPower : CustomPowerModel, IAddDumbVariablesToPowerD
         }
 
         _consumed = true;
+        MegaCrit.Sts2.Core.Logging.Log.Info($"[SiChar][ink] mark consumed on {Owner?.Name} by {cardSource?.Id?.Entry}");
         await ConsumeAndResolveWard(choiceContext, cardSource);
     }
 
