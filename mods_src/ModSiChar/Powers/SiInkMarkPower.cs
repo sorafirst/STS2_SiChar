@@ -172,6 +172,13 @@ public sealed class SiInkMarkPower : CustomPowerModel, IAddDumbVariablesToPowerD
             return;
         }
 
+        // 只处理「这张牌真的打过我」的情况：AfterCardPlayed 会派发给场上的每个墨痕能力，
+        // 不加这个判定的话，打 A 会让所有敌人各扣 1 层墨痕、各加 1 点墨水。
+        if (cardPlay.Target != Owner)
+        {
+            return;
+        }
+
         bool consumed = _consumed;
         CardModel? card = _latchedCard;
         _latchedCard = null;
