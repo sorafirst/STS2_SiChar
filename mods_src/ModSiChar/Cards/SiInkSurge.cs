@@ -22,13 +22,13 @@ public sealed class SiInkSurge : SiCardModel
 {
     public SiInkSurge() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
+    public override IEnumerable<CardKeyword> CanonicalKeywords => Array.Empty<CardKeyword>();
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
     private int _chooseUpgraded;
 
-    protected override bool IsPlayable => Owner == null || PileType.Discard.GetPile(Owner).Cards.Count > 0;
+    protected override bool IsPlayable => Owner == null || PileType.Hand.GetPile(Owner).Cards.Count > 0;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

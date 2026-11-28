@@ -133,7 +133,7 @@
   "SICHAR-SI_QUENCH.tip.2": "消耗时抽1张牌",
   "SICHAR-SI_QUENCH.tip.3": "首次消耗获1点能量",
   "SICHAR-SI_INK_SURGE.title": "墨涌",
-  "SICHAR-SI_INK_SURGE.description": "将弃牌堆的1张牌变化为{CreaChoose:任选|随机}[gold]化物牌[/gold]。",
+  "SICHAR-SI_INK_SURGE.description": "将手牌中的1张牌变化为随机[gold]化物牌[/gold]。",
   "SICHAR-SI_INK_ARRAY.title": "墨阵",
   "SICHAR-SI_INK_ARRAY.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]写意[/gold]{WriteIntent:diff()}。",
   "SICHAR-SI_SOIL_POUR.title": "灌壤",
@@ -241,7 +241,7 @@
   "SICHAR-SI_TRANSPLANT.description": "造成{Damage:diff()}点伤害。\n本回合你每对目标造成过1次伤害，[gold]写意[/gold]{WriteIntent:diff()}。",
   "SICHAR-SI_TRANSPLANT.selectionScreenPrompt": "造成{Damage:diff()}点伤害；本回合每次命中该目标写意{WriteIntent:diff()}。",
   "SICHAR-SI_CLEVER_FELLOW.title": "机灵的伙计",
-  "SICHAR-SI_CLEVER_FELLOW.description": "将抽牌堆的1张牌变化为任意[gold]化物牌[/gold]。",
+  "SICHAR-SI_CLEVER_FELLOW.description": "将抽牌堆的{Cards:diff()}张牌变化为任意[gold]化物牌[/gold]。",
   "SICHAR-SI_CLEVER_FELLOW.selectionScreenPrompt": "把弃牌堆的{Cards:diff()}张牌变成随机化物牌。",
   "SICHAR-SI_STOKE.title": "焚灶",
   "SICHAR-SI_STOKE.description": "造成{Damage:diff()}点伤害。\n若目标拥有[gold]易伤[/gold]，改为对所有敌人造成伤害。",
@@ -356,5 +356,6 @@
   "SICHAR-SI_SUBSTITUTE.description": "下一次你受到的伤害改由随机一名敌人承受。",
   "SICHAR-SI_WASTE_MY_INK.title": "还想浪费我的笔墨！",
   "SICHAR-SI_WASTE_MY_INK.description": "对所有敌人造成{Damage:diff()}点伤害。\n本场战斗中每生成过1张牌，额外造成1次伤害。{InCombat:\n（本次造成{Hits:diff()}次伤害）|}",
-  "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "对全体造成{Damage:diff()}点伤害，本场每生成过1张牌多打1次。"
+  "SICHAR-SI_WASTE_MY_INK.selectionScreenPrompt": "对全体造成{Damage:diff()}点伤害，本场每生成过1张牌多打1次。",
+  "SICHAR-SI_INK_SURGE.upgradeDescription": "将手牌中的1张牌变化为任选[gold]化物牌[/gold]。"
 }

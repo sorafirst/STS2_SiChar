@@ -23,7 +23,7 @@ public sealed class SiRedraw : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new IntVar("Stacks", 3m),
+        new IntVar("Stacks", 5m),
     };
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -57,5 +57,5 @@ public sealed class SiRedraw : SiCardModel
         await SiWriteIntent.Add(choiceContext, Owner, DynamicVars["Stacks"].IntValue, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 3 → 5
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(3m);   // 5 → 8
 }

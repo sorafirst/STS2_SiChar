@@ -15,14 +15,17 @@ using SiChar.Powers;
 namespace SiChar.Cards;
 
 /// <summary>
-/// 机灵的伙计：1 费 / 罕见 / 技能 / 消耗（升级去掉消耗）。
-/// 将抽牌堆的 1 张牌变化为随机化物牌。
+/// 机灵的伙计：1 费 / 罕见 / 技能。
+/// 将抽牌堆的 1（升级 2）张牌变化为任意化物牌。
 /// </summary>
 public sealed class SiCleverFellow : SiCardModel
 {
     public SiCleverFellow() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self) { }
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => new[] { CardKeyword.Exhaust };
+    protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
+    {
+        new CardsVar(1),
+    };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
 
@@ -30,29 +33,33 @@ public sealed class SiCleverFellow : SiCardModel
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        CardModel? original = (await CardSelectCmd.FromCombatPile(
-            choiceContext,
-            PileType.Draw.GetPile(Owner),
-            Owner,
-            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1))).FirstOrDefault();
-
-        if (original == null)
+        int count = Math.Min(DynamicVars.Cards.IntValue, PileType.Draw.GetPile(Owner).Cards.Count);
+        if (count <= 0)
         {
             return;
         }
 
-        CardModel? target = (await CardSelectCmd.FromSimpleGrid(
+        List<CardModel> picked = (await CardSelectCmd.FromCombatPile(
             choiceContext,
-            SiCreaUtil.Candidates(Owner),
+            PileType.Draw.GetPile(Owner),
             Owner,
-            new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+            new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, count))).ToList();
 
-        if (target is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
-        else if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
-        else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
-        else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
-        else await SiCreaUtil.TransformToRandomCrea(Owner, original);
+        foreach (CardModel original in picked)
+        {
+            CardModel? target = (await CardSelectCmd.FromSimpleGrid(
+                choiceContext,
+                SiCreaUtil.Candidates(Owner),
+                Owner,
+                new CardSelectorPrefs(new LocString("cards", "SICHAR-SI_CREA_TRANSFORM_PROMPT"), 1))).FirstOrDefault();
+
+            if (target is SiFortune) await CardCmd.TransformTo<SiFortune>(original);
+            else if (target is SiStratagem) await CardCmd.TransformTo<SiStratagem>(original);
+            else if (target is SiCadence) await CardCmd.TransformTo<SiCadence>(original);
+            else if (target is SiQuench) await CardCmd.TransformTo<SiQuench>(original);
+            else await SiCreaUtil.TransformToRandomCrea(Owner, original);
+        }
     }
 
-    protected override void OnUpgrade() => RemoveKeyword(CardKeyword.Exhaust);
+    protected override void OnUpgrade() => DynamicVars.Cards.UpgradeValueBy(1m);   // 1 → 2 张
 }

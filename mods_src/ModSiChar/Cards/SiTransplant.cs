@@ -20,7 +20,7 @@ public sealed class SiTransplant : SiCardModel
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
         new DamageVar(8m, ValueProp.Move),
-        new IntVar("WriteIntent", 2m),
+        new IntVar("WriteIntent", 4m),
     };
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[] { HoverTipFactory.FromPower<SiWriteIntentPower>() };
@@ -43,5 +43,5 @@ public sealed class SiTransplant : SiCardModel
             .Execute(choiceContext);
     }
 
-    protected override void OnUpgrade() => DynamicVars["WriteIntent"].UpgradeValueBy(1m);   // 2 → 3
+    protected override void OnUpgrade() => DynamicVars["WriteIntent"].UpgradeValueBy(2m);   // 4 → 6
 }
