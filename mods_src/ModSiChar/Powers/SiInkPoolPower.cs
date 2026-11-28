@@ -44,7 +44,7 @@ public sealed class SiInkPoolPower : CustomPowerModel, IAddDumbVariablesToPowerD
             return;
         }
 
-        MegaCrit.Sts2.Core.Logging.Log.Info($"[SiChar][ink] +{amount} ink -> {target.Name} (owner={(target == target.CombatState?.Players.FirstOrDefault()?.Creature ? "player" : "enemy")})");
+        MegaCrit.Sts2.Core.Logging.Log.Info($"[SiChar][ink] +{amount} ink -> {target.Name}");
         await PowerCmd.Apply<SiInkPoolPower>(choiceContext, target, amount, null, null);
 
         SiInkPoolPower? pool = target.GetPower<SiInkPoolPower>();
