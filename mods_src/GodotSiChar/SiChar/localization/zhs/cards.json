@@ -69,7 +69,7 @@
   "SICHAR-SI_FORTUNE.stackTier.2": "【固若金汤】回合结束的格挡改为2+层数×2。",
   "SICHAR-SI_FORTUNE.stackTier.3": "【金城汤池】回合结束时，保留格挡到下回合。",
   "SICHAR-SI_STRATAGEM.title": "用奇",
-  "SICHAR-SI_STRATAGEM.description": "造成{CalculatedDamage:diff()}点伤害。写意每累计3层额外造成1点伤害。",
+  "SICHAR-SI_STRATAGEM.description": "造成{CalculatedDamage:diff()}点伤害。写意每累计2层额外造成1点伤害。",
   "SICHAR-SI_STRATAGEM.selectionScreenPrompt": "造成{CalculatedDamage:diff()}点伤害。写意每累计3层额外造成1点伤害。",
   "SICHAR-SI_STRATAGEM.stackTier.1": "【锋芒初露】每次触发获得1点格挡。",
   "SICHAR-SI_STRATAGEM.stackTier.2": "【见血封喉】每回合第一次触发时，额外造成6点伤害。",

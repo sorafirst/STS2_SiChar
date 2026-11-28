@@ -19,7 +19,7 @@ public sealed class SiStratagem : SiCardModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => new List<DynamicVar>
     {
-        new CalculationBaseVar(15m),
+        new CalculationBaseVar(12m),
         new ExtraDamageVar(1m),
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier((card, _) => Steps(card)),
     };
@@ -28,7 +28,7 @@ public sealed class SiStratagem : SiCardModel
 
     private static decimal Steps(CardModel card)
     {
-        try { return card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / 3m); }
+        try { return card.Owner == null ? 0m : Math.Floor(SiWriteIntent.Of(card.Owner) / 2m); }
         catch { return 0m; }
     }
 

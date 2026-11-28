@@ -20,7 +20,7 @@ namespace SiChar.Cards;
 public sealed class SiMirror : SiCardModel
 {
     public SiMirror()
-        : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self)
+        : base(0, CardType.Skill, CardRarity.Rare, TargetType.Self)
     {
     }
 

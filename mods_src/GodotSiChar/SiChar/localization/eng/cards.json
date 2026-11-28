@@ -66,7 +66,7 @@
   "SICHAR-SI_FORTUNE.description": "Gain {CalculatedBlock:diff()} [gold]Block[/gold]. Gain 1 more [gold]Block[/gold] for every 5 Write Intent.",
   "SICHAR-SI_FORTUNE.selectionScreenPrompt": "Gain {CalculatedBlock:diff()} Block. +1 Block per 5 Write Intent.",
   "SICHAR-SI_STRATAGEM.title": "Stratagem",
-  "SICHAR-SI_STRATAGEM.description": "Deal {CalculatedDamage:diff()} damage. Deal 1 more damage for every 3 Write Intent.",
+  "SICHAR-SI_STRATAGEM.description": "Deal {CalculatedDamage:diff()} damage. Deal 1 more damage for every 2 Write Intent.",
   "SICHAR-SI_STRATAGEM.selectionScreenPrompt": "Deal {CalculatedDamage:diff()} damage. +1 damage per 3 Write Intent.",
   "SICHAR-EVOLUTION.allStages": "Stack thresholds:",
   "SICHAR-SI_QUENCH.title": "Quench",
