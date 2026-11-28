@@ -25,13 +25,17 @@ public sealed class SiUnroll : SiCardModel
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         int threshold = DynamicVars["Stacks"].IntValue;
+        SiUnrollPower? existing = Owner.Creature.GetPower<SiUnrollPower>();
+        if (existing != null)
+        {
+            existing.AddCounter(threshold);   // 已有一张展卷：叠加一个独立倒计时
+            return;
+        }
+
         SiUnrollPower? power = await PowerCmd.Apply<SiUnrollPower>(
             choiceContext, Owner.Creature, threshold, Owner.Creature, this);
 
-        if (power != null)
-        {
-            power.Threshold = threshold;
-        }
+        power?.AddCounter(threshold);
     }
 
     protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(-1m);   // 3 → 2

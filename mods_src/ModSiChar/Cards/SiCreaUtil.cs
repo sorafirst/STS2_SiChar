@@ -32,21 +32,15 @@ internal static class SiCreaUtil
     /// <summary>把一张牌变成随机的化物牌（用 CombatCardGeneration 保证联机一致）。</summary>
     internal static async Task TransformToRandomCrea(Player owner, CardModel card)
     {
-        int index = owner.RunState.Rng.CombatCardGeneration.NextInt(0, 4);
-        switch (index)
+        // 暂时只随机出「存禄 / 用奇」两种（解燥、行度停用获取）。
+        int index = owner.RunState.Rng.CombatCardGeneration.NextInt(0, 2);
+        if (index == 0)
         {
-            case 0:
-                await CardCmd.TransformTo<SiCadence>(card);
-                break;
-            case 1:
-                await CardCmd.TransformTo<SiFortune>(card);
-                break;
-            case 2:
-                await CardCmd.TransformTo<SiQuench>(card);
-                break;
-            default:
-                await CardCmd.TransformTo<SiStratagem>(card);
-                break;
+            await CardCmd.TransformTo<SiFortune>(card);
+        }
+        else
+        {
+            await CardCmd.TransformTo<SiStratagem>(card);
         }
     }
 }
