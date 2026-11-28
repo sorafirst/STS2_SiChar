@@ -26,5 +26,5 @@ public sealed class SiMend : SiCardModel
         await PowerCmd.Apply<SiMendPower>(choiceContext, Owner.Creature, DynamicVars["Stacks"].IntValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m)   // 6 → 8;
+    protected override void OnUpgrade() => DynamicVars["Stacks"].UpgradeValueBy(2m);   // 6 → 8
 }
