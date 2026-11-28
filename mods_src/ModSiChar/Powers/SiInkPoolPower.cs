@@ -44,7 +44,12 @@ public sealed class SiInkPoolPower : CustomPowerModel, IAddDumbVariablesToPowerD
             return;
         }
 
-        MegaCrit.Sts2.Core.Logging.Log.Info($"[SiChar][ink] +{amount} ink -> {target.Name}");
+        string caller = string.Join(" | ", System.Environment.StackTrace
+            .Split('\n')
+            .Where(l => l.Contains("SiChar") || l.Contains("AddInk"))
+            .Take(3)
+            .Select(l => l.Trim()));
+        MegaCrit.Sts2.Core.Logging.Log.Info($"[SiChar][ink] +{amount} ink -> {target.Name} :: {caller}");
         await PowerCmd.Apply<SiInkPoolPower>(choiceContext, target, amount, null, null);
 
         SiInkPoolPower? pool = target.GetPower<SiInkPoolPower>();
